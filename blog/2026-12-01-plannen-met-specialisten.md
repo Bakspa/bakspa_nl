@@ -104,7 +104,7 @@ In PI Planning is het hetzelfde, maar dan over vijf iteraties. Zit een specialis
 
 ## En als de analist de flessenhals is?
 
-Tot zover de theorie. Nu de situatie die ik het vaakst tegenkom: één analist, vier of vijf ontwikkelaars en een tester. De analist zit tot over zijn oren in het werk, maakt avonden, en de rest van het team wacht. Niet officieel natuurlijk. Officieel is iedereen druk.
+Tot zover de theorie. Nu een situatie als voorbeeld: één analist, vier of vijf ontwikkelaars en een tester. De analist zit tot over zijn oren in het werk, maakt avonden, en de rest van het team wacht. Niet officieel natuurlijk. Officieel is iedereen druk.
 
 Want dat is het verraderlijke: **wachten ziet er zelden uit als wachten.** Ontwikkelaars beginnen alvast aan een story die nog niet helemaal helder is, gaan "even" refactoren of pakken iets uit de technische backlog. Allemaal zinnig werk, maar het verbergt het echte probleem. Op papier is iedereen bezig, de analist werkt over, en niemand ziet dat het team structureel te weinig analysecapaciteit heeft.
 
