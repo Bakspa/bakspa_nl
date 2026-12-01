@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  body { width: 1200px; height: 627px; background: #18191b; font-family: Inter, sans-serif; color: #c9c9c9; overflow: hidden; position: relative; }
+  .glow { position: absolute; left: 700px; top: 120px; width: 560px; height: 560px; border-radius: 50%; background: radial-gradient(circle, rgba(242,140,40,.15), transparent 62%); }
+  .bar { position: absolute; left: 0; right: 0; bottom: 0; height: 10px; background: #f28c28; }
+  .logo { position: absolute; left: 64px; top: 48px; height: 46px; }
+  .eyebrow { position: absolute; left: 64px; top: 124px; color: #f28c28; font-weight: 600; font-size: 17px; letter-spacing: .14em; text-transform: uppercase; }
+  h1 { position: absolute; left: 64px; top: 152px; width: 1080px; color: #fff; font-size: 44px; line-height: 1.08; letter-spacing: -.025em; font-weight: 700; }
+  h1 span { color: #f28c28; }
+
+  .panel { position: absolute; top: 272px; width: 500px; height: 226px; border-radius: 16px; background: #202124; border: 1px solid #303236; padding: 18px 24px; }
+  .panel.left { left: 64px; }
+  .panel.right { left: 636px; border-color: rgba(242,140,40,.55); background: linear-gradient(180deg, rgba(242,140,40,.08), #202124 70%); }
+  .ptitle { font-size: 15px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: #9b9b9b; margin-bottom: 12px; }
+  .panel.right .ptitle { color: #f28c28; }
+  .row { display: flex; align-items: center; gap: 12px; height: 28px; margin-bottom: 6px; }
+  .who { width: 96px; font-size: 15.5px; color: #d6d6d6; }
+  .track { position: relative; flex: 1; height: 16px; border-radius: 8px; background: #2b2c30; }
+  .fill { position: absolute; left: 0; top: 0; bottom: 0; border-radius: 8px; background: #6b6d72; }
+  .fill.over { background: #f28c28; }
+  .fill.ok { background: #f28c28; opacity: .85; }
+  .fill.help { background: repeating-linear-gradient(135deg, rgba(242,140,40,.45) 0 6px, rgba(242,140,40,.15) 6px 12px); }
+  .line100 { position: absolute; top: -4px; bottom: -4px; width: 2px; background: #c9c9c9; opacity: .5; }
+  .pct { width: 48px; text-align: right; font-size: 15px; font-weight: 600; color: #e2e2e2; }
+  .pct.hot { color: #f28c28; }
+  .note { margin-top: 6px; font-size: 15px; color: #9b9b9b; }
+  .note b { color: #e2e2e2; font-weight: 600; }
+
+  .foot { position: absolute; left: 64px; top: 528px; font-size: 18px; color: #9b9b9b; }
+  .foot b { color: #e2e2e2; font-weight: 600; }
+</style></head>
+<body>
+  <div class="glow"></div>
+  <img class="logo" src="bakspa-logo-light.png">
+  <div class="eyebrow">Plannen in de praktijk</div>
+  <h1>Iedereen vol ingepland, en toch niets af<br><span>Plannen in een team met specialisten</span></h1>
+
+  <div class="panel left">
+    <div class="ptitle">Plannen op mensen</div>
+    <div class="row"><span class="who">Analist</span><div class="track"><div class="fill" style="width:83%"></div><div class="line100" style="left:83%"></div></div><span class="pct">100%</span></div>
+    <div class="row"><span class="who">Back-end</span><div class="track"><div class="fill" style="width:75%"></div><div class="line100" style="left:83%"></div></div><span class="pct">90%</span></div>
+    <div class="row"><span class="who">Front-end</span><div class="track"><div class="fill" style="width:79%"></div><div class="line100" style="left:83%"></div></div><span class="pct">95%</span></div>
+    <div class="row"><span class="who">Tester</span><div class="track"><div class="fill over" style="width:100%"></div><div class="line100" style="left:83%"></div></div><span class="pct hot">120%</span></div>
+    <div class="note">Iedereen druk. <b>Veel bijna af.</b></div>
+  </div>
+
+  <div class="panel right">
+    <div class="ptitle">Plannen op flow</div>
+    <div class="row"><span class="who">Analist</span><div class="track"><div class="fill" style="width:58%"></div><div class="fill help" style="left:58%;width:17%"></div><div class="line100" style="left:83%"></div></div><span class="pct">70%</span></div>
+    <div class="row"><span class="who">Back-end</span><div class="track"><div class="fill" style="width:58%"></div><div class="fill help" style="left:58%;width:17%"></div><div class="line100" style="left:83%"></div></div><span class="pct">70%</span></div>
+    <div class="row"><span class="who">Front-end</span><div class="track"><div class="fill" style="width:58%"></div><div class="fill help" style="left:58%;width:17%"></div><div class="line100" style="left:83%"></div></div><span class="pct">70%</span></div>
+    <div class="row"><span class="who">Tester</span><div class="track"><div class="fill ok" style="width:67%"></div><div class="line100" style="left:83%"></div></div><span class="pct hot">80%</span></div>
+    <div class="note">Plan rond de flessenhals; <b>de rest helpt.</b></div>
+  </div>
+
+  <div class="foot">Druk is geen opbrengst. <b>Plan het werk, niet de mensen.</b></div>
+  <div class="bar"></div>
+</body></html>
