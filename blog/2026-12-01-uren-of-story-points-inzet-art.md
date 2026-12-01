@@ -14,7 +14,7 @@ In bijna elke ART die ik tegenkom, leven twee werelden naast elkaar. De teams pl
 
 <!-- truncate -->
 
-Na een paar iteraties kun je best uitrekenen wat een story point kost en hoeveel tijd er gemiddeld in gaat. Maar dan beginnen de vragen pas. Geldt één story point voor het hele team, voor een groepje of voor één persoon? En waarom moet de externe elk uur verantwoorden, terwijl niemand vraagt waar de uren van de interne collega naast hem blijven? Ik zie zelfs externen die voor 120% zijn ingepland.
+Na een paar iteraties kun je best uitrekenen wat een story point kost en hoeveel tijd er gemiddeld in gaat. Maar dan beginnen de vragen pas. Geldt één story point voor het hele team, voor een groepje of voor één persoon? En waarom moet de externe elk uur verantwoorden, terwijl niemand vraagt waar de uren van de interne collega naast hem blijven? Ik zie zelfs bij bedrijven dat externen voor 120% worden ingepland. De reden: men schat meestal meer tijd in dan het daadwerkelijk kost, en "ik wil niet dat hij niks te doen heeft".
 
 Er is niet één goede oplossing. Wel een paar keuzes, en die kun je bewust maken. Daarover gaat dit artikel.
 
