@@ -83,7 +83,7 @@ Nu het lastigste deel. In veel organisaties zie ik dit patroon:
 
 </div>
 
-Begrijpelijk vanuit de kostenkant. Maar het werkt tegen je, om drie redenen.
+Begrijpelijk vanuit de kostenkant. Maar het werkt tegen je, om twee redenen.
 
 ### 1. Een team van 120% wordt langzamer, niet sneller
 
@@ -94,10 +94,6 @@ En wie over twee teams verdeeld is, verliest ook nog tijd aan schakelen. Gerald 
 ### 2. Je meet de verkeerde eenheid
 
 Een team levert waarde, niet een individu. Als de externe zijn uren per taak moet verantwoorden, gaat hij optimaliseren voor zijn eigen urenstaat. Helpen bij een story van een collega, pairen of een tester uit de brand helpen, past slecht in een taakcode. Precies het gedrag dat een team sterk maakt, wordt onzichtbaar of zelfs verdacht.
-
-### 3. Het kan juridisch gaan knellen
-
-Dit is geen juridisch advies, maar wel iets om bij stil te staan. Sinds 2025 handhaaft de Belastingdienst weer op de Wet DBA. Een van de vragen daarbij is of er sprake is van leiding en toezicht. Als opdrachtgever moet je onder andere kunnen laten zien dat [een zzp'er niet onder leiding en toezicht werkt en niet op dezelfde manier wordt aangestuurd als medewerkers in loondienst](https://www.randstad.nl/werkgevers/acties/wet-dba). In 2026 gold nog een zachte landing; [vanaf 1 januari 2027 vervalt die](https://ondernemenmetpersoneel.nl/orienteren/dienstverbanden/wet-dba-gevolgen-zzpers). Een hiring manager die per taak controleert hoeveel uur een zelfstandige ergens aan besteedt, schuift daarmee richting toezicht. Overleg dus met je juridische of HR-afdeling hoe je externen aanstuurt. Voor externen via een detacheerder gelden weer andere regels.
 
 ## De keuzes die je kunt maken
 
@@ -200,8 +196,6 @@ In de AI-Empowered SAFe® Release Train Engineer-training werken we aan capacite
 - [Ron Jeffries – Story Points Revisited](https://ronjeffries.com/articles/019-01ff/story-points/Index.html)
 - [SAFe® – Principle #6: Visualize and limit WIP, reduce batch sizes, and manage queue lengths](https://v5.scaledagileframework.com/?p=22083)
 - [Scrum.org – The Financial Cost of Task Switching (Weinberg)](https://www.scrum.org/node/47056)
-- [Randstad – Wet DBA in 2026](https://www.randstad.nl/werkgevers/acties/wet-dba)
-- [Ondernemen met Personeel – Wet DBA: gevolgen voor zzp'ers en opdrachtgevers](https://ondernemenmetpersoneel.nl/orienteren/dienstverbanden/wet-dba-gevolgen-zzpers)
 - [SAFe® – Lean Budgets](https://www.scaledagileframework.com/budgets/)
 - [Scrum.org – Agile Forecasting Techniques for the Next Decade](https://www.scrum.org/resources/blog/agile-forecasting-techniques-next-decade)
 - [SAFe® – Agile Contracts](https://www.scaledagileframework.com/agile-contracts)
