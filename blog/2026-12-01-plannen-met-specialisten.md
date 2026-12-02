@@ -5,7 +5,6 @@ date: 2026-12-01T12:00:00
 description: "Een analist, een tester, wat front-end en wat back-end. Dus geeft iedereen zijn eigen capaciteit op en plan je het werk per persoon vol. Herkenbaar, begrijpelijk, en precies de reden dat er aan het eind van de sprint zoveel bijna af is. Wat de SAFe®-trainingen zeggen, wat ik in de praktijk zie, en hoe je wél plant."
 image: /img/blog/plannen-met-specialisten.png
 hide_table_of_contents: true
-unlisted: true
 ---
 
 ![Illustratie: links een planning per persoon, waarin de analist, de front-end- en back-endontwikkelaars en de tester elk tot of over 100% zijn volgepland; de tester staat op 120%. Rechts een planning op flow: het team plant rond de flessenhals, met ruimte om elkaar te helpen. Daaronder: plan het werk, niet de mensen.](/img/blog/plannen-met-specialisten.png)
