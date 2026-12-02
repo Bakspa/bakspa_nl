@@ -87,7 +87,7 @@ Eliyahu Goldratt gaf met de Theory of Constraints een eenvoudig recept, de vijf 
 
 </div>
 
-## Zo plan ik een iteratie (of PI) met specialisten
+## Hoe plan je een iteratie (of PI) met specialisten
 
 <div className="selftest">
 
