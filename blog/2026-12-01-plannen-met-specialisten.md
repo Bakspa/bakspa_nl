@@ -2,7 +2,7 @@
 title: "Iedereen vol ingepland, en toch niets af: plannen in een team met specialisten"
 slug: plannen-met-specialisten
 date: 2026-12-01T12:00:00
-description: "Een analist, een tester, wat front-end en wat back-end. Dus geeft iedereen zijn eigen capaciteit op en plan je het werk per persoon vol. Herkenbaar, begrijpelijk, en precies de reden dat er aan het eind van de sprint zoveel bijna af is. Wat de SAFe®-trainingen zeggen, wat ik in de praktijk zie, hoe je wél plant, en hoe je zichtbaar maakt dat er analysecapaciteit bij moet."
+description: "Een analist, een tester, wat front-end en wat back-end. Dus geeft iedereen zijn eigen capaciteit op en plan je het werk per persoon vol. Herkenbaar, begrijpelijk, en precies de reden dat er aan het eind van de sprint zoveel bijna af is. Wat de SAFe®-trainingen zeggen, wat ik in de praktijk zie, en hoe je wél plant."
 image: /img/blog/plannen-met-specialisten.png
 hide_table_of_contents: true
 unlisted: true
@@ -144,102 +144,6 @@ Een paar aanvullingen die je in de praktijk kunt gebruiken:
 
 Werk je met een digitaal bord, dan kan het allemaal ook: extra kolommen, een markering voor geblokkeerd, en de meeste tools laten de "leeftijd" van een kaart zien. Maar begin desnoods met een fysiek bord of een whiteboard. **Het gaat om het gesprek dat het oplevert, niet om de tool**.
 
-## En als de analist de flessenhals is?
-
-Tot zover de theorie. Nu een situatie als voorbeeld: één analist, vier of vijf ontwikkelaars en een tester. De analist zit tot over zijn oren in het werk, maakt avonden, en de rest van het team wacht. Niet officieel natuurlijk. Officieel is iedereen druk.
-
-Want dat is het verraderlijke: **wachten ziet er zelden uit als wachten.** Ontwikkelaars beginnen alvast aan een story die nog niet helemaal helder is, gaan "even" refactoren of pakken iets uit de technische backlog. Allemaal zinnig werk, maar het verbergt het echte probleem. Op papier is iedereen bezig, de analist werkt over, en niemand ziet dat het team structureel te weinig analysecapaciteit heeft.
-
-De vraag is dus niet alleen "wat doen we nu?", maar ook: **hoe maak je zichtbaar dat de analist overloopt en de rest ruimte heeft, en hoe onderbouw je dat er analysecapaciteit bij moet?**
-
-### Eerst: help nu, en stop met verbergen
-
-Voordat je ook maar iets meet, twee dingen die je deze iteratie al kunt doen.
-
-<div className="checks">
-
-- **Laat de analist niet overwerken om het gat te dichten.** Overwerk lost niets op, het verstopt het probleem. Als de analist het met avonden net redt, ziet niemand ooit dat er capaciteit tekortkomt, tot hij uitvalt.
-- **Laat het team de analist helpen, niet omzeilen.** Ontwikkelaars en tester schuiven aan bij de refinement, schrijven een eerste versie van de acceptatiecriteria, zoeken technische vragen alvast uit. De PO neemt de functionele vragen voor zijn rekening die hij zelf kan beantwoorden. AI kan een eerste opzet van een analyse of de vragen voor de business maken. De analist controleert en beslist; hij hoeft niet alles zelf te typen.
-
-</div>
-
-### Maak het zichtbaar op het bord
-
-Een wachtrij die je niet ziet, bestaat niet. Dus zorg dat je hem wel ziet.
-
-<div className="checks">
-
-- **Kijk naar de kolommen rond de analist** op het bord van hierboven. Een volle kolom "in analyse" is de rij bij de analist. Een lege kolom "klaar voor bouw" betekent dat het team over een paar dagen zonder werk zit. En staan de magneten van de ontwikkelaars in "vrij om te helpen", dan is het zwart op wit.
-- **Zet een WIP-limiet op "in analyse".** Dan kan de analist niet tien dingen tegelijk half doen, en wordt de rij voor iedereen zichtbaar.
-- **Kijk naar het cumulative flow diagram.** De Advanced Scrum Master-training laat zien hoe je daarin een flessenhals vindt: een band die steeds breder wordt, betekent dat het werk zich daar ophoopt. Wordt de band "in analyse" elke iteratie dikker, dan heb je je bewijs in één plaatje.
-- **Meet wachttijd, niet bezetting.** Hoe lang staat een story gemiddeld te wachten voordat de analist eraan begint? En hoe vaak per iteratie staat een story stil op een open vraag aan de analist? Dat zijn cijfers die het team zelf kan bijhouden, zonder iemands uren te controleren.
-
-</div>
-
-### Maak het zichtbaar in de planning
-
-Bij de skill-check in Iteration Planning (stap 3 hierboven) schrijf je het verschil gewoon op. Bijvoorbeeld:
-
-<div className="compare">
-
-| Vak | Gevraagd deze iteratie | Beschikbaar | Verschil |
-|---|---|---|---|
-| Analyse | 14 dagen | 8 dagen | **6 dagen tekort** |
-| Ontwikkeling | 30 dagen | 36 dagen | 6 dagen ruimte |
-| Test | 9 dagen | 9 dagen | 0 |
-
-</div>
-
-Eén iteratie zegt weinig. Maar als je dit drie, vier iteraties achter elkaar bijhoudt, heb je geen gevoel meer maar een trend. "De analist heeft het druk" wordt dan "we vragen structureel zo'n 50% meer analyse dan we hebben, en ontwikkeling heeft elke iteratie ruimte over". Daar kan een manager iets mee.
-
-### Reken uit wat het wachten kost
-
-Wie extra capaciteit wil, moet laten zien wat het tekort kost. Een voorbeeld met verzonnen getallen:
-
-<div className="checks">
-
-- Door het analysetekort gaan er per iteratie zo'n **6 persoonsdagen** van ontwikkelaars verloren aan wachten, omzeilen of werk dat later over moet.
-- Reken met € 800 per persoonsdag. Dan kost dat **€ 4.800 per iteratie**.
-- Bij ruim twintig iteraties per jaar is dat **zo'n € 100.000 per jaar**, voor capaciteit die je al betaalt maar niet kunt benutten.
-- En dan heb je het nog niet over de features die later live gaan. Dat is je *cost of delay*, en die is vaak groter dan de wachttijd zelf.
-
-</div>
-
-Zet dat naast de kosten van een extra analist, ook al is het maar voor de helft van de tijd, en het gesprek wordt een stuk eenvoudiger. De RTE-training is er duidelijk over: de beste manier om een flessenhals op te lossen is de capaciteit op die plek vergroten, door de workflow anders in te richten of door er mensen of middelen bij te zetten. En investeringen horen bij de flessenhals, niet bij de stappen ervoor of erna. Nog een ontwikkelaar erbij maakt het probleem in dit voorbeeld alleen maar groter.
-
-### Leg het op tafel bij wie kan beslissen
-
-Een team kan zelf veel oplossen, maar geen analist aannemen. Zorg dus dat het signaal de goede route volgt.
-
-<div className="checks">
-
-- **In de retrospective** benoemt het team het: we wachten op analyse, en zo vaak.
-- **De Scrum Master of RTE** neemt het mee naar de ART: komt het bij meer teams voor? Dan is het geen teamprobleem meer.
-- **In PI Planning** komt het als risico op het ROAM-bord, met de cijfers erbij. In de management review is "mensen verschuiven" een van de vier knoppen.
-- **In de Inspect & Adapt** kan het de probleemoplossingsworkshop in, met de trend uit de planning en het CFD als onderbouwing.
-- **Business Owners** zijn de juiste mensen om het op te lossen als het buiten de ART ligt. De Business Owner-training zegt het letterlijk: Business Owners helpen flessenhalzen te vinden, begrijpen wat ze kosten, en lossen op wat buiten de invloed van de ART ligt. Aannemen en budget vallen daar meestal onder.
-
-</div>
-
-### Welke oplossing past?
-
-Meer analysecapaciteit hoeft niet altijd een nieuwe analist te zijn.
-
-<div className="compare">
-
-| Oplossing | Effect | Let op |
-|---|---|---|
-| Ontwikkelaar of tester groeit mee in analyse (pairen met de analist) | Duurzaam, het team wordt T-shaped | Kost een paar iteraties voordat het oplevert |
-| PO neemt meer functionele analyse op zich | Snel, kort lijntje met de business | De PO heeft vaak ook al weinig tijd |
-| Minder analyse per story: kleiner snijden, *just enough* | Minder vraag in plaats van meer aanbod | Te weinig analyse komt terug als rework |
-| AI als assistent van de analist | Snel inzetbaar | De analist blijft verantwoordelijk voor de inhoud |
-| Tijdelijk een analist lenen van een ander team | Snel en zichtbaar | Verschuift het probleem misschien alleen |
-| Een extra analist erbij | Lost het structureel op | Vraagt budget, en dus een onderbouwing |
-
-</div>
-
-Mijn advies: begin met de eerste drie, en meet ondertussen door. Blijft het tekort na een paar iteraties staan, dan heb je met de cijfers van hierboven precies de onderbouwing die je nodig hebt voor een extra analist.
-
 ## Tips en trucs uit de praktijk
 
 <div className="checks">
@@ -275,7 +179,7 @@ In SAFe® for Teams oefenen we Iteration Planning en PI Planning met echte capac
 
 ## Bronnen
 
-- Scaled Agile, Inc. – SAFe® for Teams, AI-Empowered SAFe® POPM, AI-Empowered SAFe® Advanced Scrum Master en AI-Empowered SAFe® Release Train Engineer en SAFe® Business Owner (cursusmateriaal: Iteration Planning, capaciteit, T-shaped skills, flessenhalzen, cumulative flow diagram, overdrachten, management review)
+- Scaled Agile, Inc. – SAFe® for Teams, AI-Empowered SAFe® POPM, AI-Empowered SAFe® Advanced Scrum Master en AI-Empowered SAFe® Release Train Engineer (cursusmateriaal: Iteration Planning, capaciteit, T-shaped skills, flessenhalzen, overdrachten, WIP en flow accelerators, management review)
 - [The Scrum Guide (2020)](https://www.scrumguides.org/scrum-guide.html)
 - [Mountain Goat Software – The Scrum Team](https://www.mountaingoatsoftware.com/scrum-team)
 - [Shortform – Samenvatting van *This is Lean* (Modig en Åhlström)](https://www.shortform.com/summary/this-is-lean-summary-niklas-modig-and-par-ahlstrom)
