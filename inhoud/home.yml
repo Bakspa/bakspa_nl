@@ -105,6 +105,11 @@ blog:
   intro: Artikelen over SAFe®-rollen en verantwoordelijkheden, ook te volgen via LinkedIn.
   # De artikelen die op de homepage staan (houd er drie aan). Nieuw artikel? Zet het bovenaan en haal de onderste weg.
   uitgelicht:
+    - titel: "Iedereen vol ingepland, en toch niets af: plannen in een team met specialisten"
+      categorie: Plannen in de praktijk
+      tekst: Een analist, een tester, wat front-end en back-end. Iedereen vol ingepland, en toch veel bijna af. Plan het werk, niet de mensen.
+      link: /blog/plannen-met-specialisten
+      afbeelding: img/blog/plannen-met-specialisten.png
     - titel: "Wat doet AI met de rollen in je ART? De RACI van nu en straks"
       categorie: Rollen in de AI-tijd
       tekst: Twee RACI's naast elkaar, volgens de trainingen en met AI vergaand toegepast. Welke rollen worden minder, welke veranderen, en waar blijft de A?
@@ -115,11 +120,6 @@ blog:
       tekst: "Is dat nou de PO of de PM? Een RACI van PM, PO, RTE, Scrum Master, team en Business Owners, gebaseerd op de officiële SAFe®-trainingen."
       link: /blog/raci-pm-po-rte-sm
       afbeelding: img/blog/raci-pm-po-rte-sm.png
-    - titel: "Een ART zonder Scrum Masters, maar met AI: wie doet dan wat?"
-      categorie: Rollen in de AI-tijd
-      tekst: AI levert de rapportages en inzichten, maar wie voert het gesprek? Wat het betekent voor het team, de PO, de RTE, de PM en de People Manager.
-      link: /blog/art-zonder-scrum-masters-ai
-      afbeelding: img/blog/art-zonder-scrum-masters-ai.png
 
 faq:
   eyebrow: Vragen
