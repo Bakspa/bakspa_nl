@@ -62,14 +62,14 @@ De Scrum Guide is nog strenger: [binnen een Scrum Team zijn er geen subteams of 
 
 Niklas Modig en Pär Åhlström noemen dit de efficiëntieparadox. Ze onderscheiden [*resource efficiency*, zo goed mogelijk benutten van mensen en middelen, en *flow efficiency*, het werk zo snel en soepel mogelijk door het proces krijgen](https://www.shortform.com/summary/this-is-lean-summary-niklas-modig-and-par-ahlstrom). Hun waarschuwing: [wie te veel stuurt op benutting, krijgt flessenhalzen en minder output van het hele systeem](https://www.shortform.com/summary/this-is-lean-summary-niklas-modig-and-par-ahlstrom).
 
-In de praktijk zie ik vier patronen:
+In de praktijk zie ik regelmatig de volgende vier patronen:
 
 <div className="checks">
 
 - **De tester als vuilnisbak van de sprint.** Alles komt in week twee tegelijk binnen. Wat niet getest is, rolt door, en de volgende sprint begint met een achterstand.
 - **Iedereen begint, niemand maakt af.** Wie klaar is met zijn deel, pakt het volgende eigen taakje in plaats van een collega te helpen. Het bord loopt vol in de middelste kolommen.
 - **De schaarse specialist wordt een wachtrij.** Hoe voller hij gepland staat, hoe langer het werk op hem wacht. Dat is geen gebrek aan inzet, dat is wachtrijtheorie.
-- **Lucht voelt als falen.** Een back-ender met twee dagen "over" krijgt er snel iets bij, terwijl die twee dagen precies nodig waren om de tester te ontlasten.
+- **Minder werk voelt als falen.** Een back-ender met twee dagen "lucht" krijgt er snel iets bij, terwijl die twee dagen precies nodig waren om de tester te ontlasten.
 
 </div>
 
