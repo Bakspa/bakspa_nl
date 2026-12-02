@@ -20,7 +20,7 @@ Mijn standpunt is simpel: **plan het werk, niet de mensen.** Beschikbaarheid per
 
 ## Waarom we toch per persoon plannen
 
-Eerst eerlijk, ik heb dit ook zo gedaan en dat gaf zeker richting hiring managers een goed gevoel van een mooie volle bezetting. Maar goed was het niet. Immers specialisten bestaan. Een back-ender test niet zomaar een release, en een tester bouwt niet even een API. Mike Cohn zegt het ook: [cross-functioneel betekent niet dat iedereen alles kan; op elk team zitten specialisten](https://www.mountaingoatsoftware.com/scrum-team).
+Ik zal eerlijk zijn.... Ja, ik heb dit ook zo gedaan en dat gaf een goed gevoel van een mooie volle bezetting, maar effectief was het niet. Immers specialisten bestaan. Een back-ender test niet zomaar een release, en een tester bouwt niet even een API. Mike Cohn zegt het ook: [cross-functioneel betekent niet dat iedereen alles kan; op elk team zitten specialisten](https://www.mountaingoatsoftware.com/scrum-team).
 
 Daarbij voelt plannen per persoon veilig. Je ziet in één oogopslag of iedereen "genoeg" te doen heeft. Voor een manager of hiring manager is dat geruststellend. En dan is de stap naar "iedereen vol" snel gezet.
 
