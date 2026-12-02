@@ -16,7 +16,13 @@ Je herkent het beeld vast. PI Planning, dag één, team breakout. Op het bord ee
 
 Twee weken later, aan het eind van de eerste iteratie en iedereen heeft keihard gewerkt. Er staan acht stories in Progress en zijn "bijna klaar", en twee zijn er geaccepteerd. De tester heeft overgewerkt, de analist zat de tweede week met zijn handen in het haar omdat er niets meer te analyseren was, en de PO vraagt zich af waar de velocity gebleven is.
 
-Mijn standpunt is simpel: **plan het werk, niet de mensen.** Beschikbaarheid per persoon is nuttige input. Maar wie het werk per persoon volplant, optimaliseert voor drukte, niet voor wat er af is.
+Mijn standpunt is simpel: **plan het werk, niet de mensen.**
+
+<div className="citaat">
+
+Beschikbaarheid per persoon is nuttige input. Maar wie het werk per persoon volplant, optimaliseert voor drukte, niet voor wat er af is.
+
+</div>
 
 ## Waarom we toch per persoon plannen
 
@@ -102,6 +108,44 @@ Eliyahu Goldratt gaf met de Theory of Constraints een eenvoudig recept, de vijf 
 
 In PI Planning is het hetzelfde, maar dan over vijf iteraties. Zit een specialisme over meerdere teams heen krap, bijvoorbeeld één security-expert voor de hele ART, dan is dat een risico voor het ART-bord. ROAM het, en bespreek het in de management review. Daar mag je volgens de trainingen vier dingen doen: prioriteiten veranderen, de visie aanpassen, scope veranderen en *mensen verschuiven*.
 
+## Maak wachten en lucht zichtbaar op het bord
+
+Plannen is één ding. Zien wat er tijdens de iteratie gebeurt, is iets anders. En daar schiet het standaardbord tekort.
+
+Een bord met *To Do*, *In Progress* en *Done* laat vooral zien dat er veel "in progress" staat. Maar het vertelt niet of er aan die stories gewerkt wordt, of dat ze liggen te wachten. Een story die al drie dagen op de tester wacht, ziet er precies hetzelfde uit als een story waar de tester nu hard aan werkt. En de ontwikkelaar die eigenlijk niets te doen heeft, zie je helemaal niet.
+
+De oplossing: **geef wachten een eigen plek op het bord.** Na elke overdracht van het ene vak naar het andere komt een wachtkolom. Bijvoorbeeld:
+
+<div className="compare">
+
+| Kolom | Soort | Wat het je vertelt |
+|---|---|---|
+| Backlog | | Wat er klaarstaat voor de iteratie |
+| In analyse | werk | Waar de analist nu mee bezig is |
+| **Klaar voor bouw** | **wachten** | Vol = de ontwikkelaars kunnen door. Leeg = over een paar dagen zit het team zonder werk |
+| In bouw | werk | Waar de ontwikkelaars nu mee bezig zijn |
+| **Klaar voor test** | **wachten** | Vol = de tester is de flessenhals. Hier stapelt het werk zich op |
+| In test | werk | Waar de tester nu mee bezig is |
+| **Klaar voor acceptatie** | **wachten** | Vol = de PO komt niet aan accepteren toe |
+| Done | | Geaccepteerd door de PO |
+
+</div>
+
+Met zo'n bord zie je in de Team Sync in één oogopslag twee dingen: **vertraging** (een volle wachtkolom) en **lucht die eraan komt** (een lege wachtkolom vóór iemand). En dat zie je dagen voordat het misgaat, niet pas bij de review.
+
+Een paar aanvullingen die ik in de praktijk veel gebruik:
+
+<div className="checks">
+
+- **Een stip per dag.** Zet elke ochtend een stip op elke kaart die niet af is. Een kaart met zes stippen in "klaar voor test" hoeft niemand uit te leggen. Het is ook de eenvoudigste manier om flow time te meten.
+- **Een geblokkeerd-markering.** Een rode sticker of vlag op een kaart die vastzit, met de datum erbij. Tel aan het eind van de iteratie hoeveel dagen kaarten geblokkeerd waren, en waarop.
+- **Een magneet of avatar per persoon.** Iedereen heeft er één of twee, en plakt die op de kaart waar hij aan werkt. Wie geen kaart heeft, zet zijn magneet in het vak **"vrij om te helpen"**. Dan is lucht geen geheim meer, maar een uitnodiging: kijk rechts op het bord waar je kunt helpen.
+- **WIP-limieten op de wachtkolommen.** Zit "klaar voor test" vol, dan begint niemand aan nieuwe bouw, maar helpt iedereen eerst testen. De SAFe®-trainingen noemen zichtbaar maken en beperken van onderhanden werk niet voor niets als eerste van de acht *flow accelerators*.
+
+</div>
+
+Werk je met een digitaal bord, dan kan het allemaal ook: extra kolommen, een markering voor geblokkeerd, en de meeste tools laten de "leeftijd" van een kaart zien. Maar begin desnoods met een fysiek bord of een whiteboard. Het gaat om het gesprek dat het oplevert, niet om de tool.
+
 ## En als de analist de flessenhals is?
 
 Tot zover de theorie. Nu een situatie als voorbeeld: één analist, vier of vijf ontwikkelaars en een tester. De analist zit tot over zijn oren in het werk, maakt avonden, en de rest van het team wacht. Niet officieel natuurlijk. Officieel is iedereen druk.
@@ -127,7 +171,7 @@ Een wachtrij die je niet ziet, bestaat niet. Dus zorg dat je hem wel ziet.
 
 <div className="checks">
 
-- **Geef analyse een eigen plek op het bord**, met twee kolommen: *in analyse* en *klaar voor bouw*. Een volle kolom "in analyse" is de rij bij de analist. Een lege kolom "klaar voor bouw" betekent dat het team over een paar dagen zonder werk zit. Dat zie je in de Team Sync in één oogopslag, ruim voordat het misgaat.
+- **Kijk naar de kolommen rond de analist** op het bord van hierboven. Een volle kolom "in analyse" is de rij bij de analist. Een lege kolom "klaar voor bouw" betekent dat het team over een paar dagen zonder werk zit. En staan de magneten van de ontwikkelaars in "vrij om te helpen", dan is het zwart op wit.
 - **Zet een WIP-limiet op "in analyse".** Dan kan de analist niet tien dingen tegelijk half doen, en wordt de rij voor iedereen zichtbaar.
 - **Kijk naar het cumulative flow diagram.** De Advanced Scrum Master-training laat zien hoe je daarin een flessenhals vindt: een band die steeds breder wordt, betekent dat het werk zich daar ophoopt. Wordt de band "in analyse" elke iteratie dikker, dan heb je je bewijs in één plaatje.
 - **Meet wachttijd, niet bezetting.** Hoe lang staat een story gemiddeld te wachten voordat de analist eraan begint? En hoe vaak per iteratie staat een story stil op een open vraag aan de analist? Dat zijn cijfers die het team zelf kan bijhouden, zonder iemands uren te controleren.
