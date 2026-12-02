@@ -16,11 +16,9 @@ Je herkent het beeld vast. PI Planning, dag één, team breakout. Op het bord ee
 
 Twee weken later, aan het eind van de eerste iteratie en iedereen heeft keihard gewerkt. Er staan acht stories in Progress en zijn "bijna klaar", en twee zijn er geaccepteerd. De tester heeft overgewerkt, de analist zat de tweede week met zijn handen in het haar omdat er niets meer te analyseren was, en de PO vraagt zich af waar de velocity gebleven is.
 
-Mijn standpunt is simpel: **plan het werk, niet de mensen.**
-
 <div className="citaat">
 
-Beschikbaarheid per persoon is nuttige input. Maar wie het werk per persoon volplant, optimaliseert voor drukte, niet voor wat er af is.
+plan het werk, niet de mensen.
 
 </div>
 
@@ -108,7 +106,7 @@ Eliyahu Goldratt gaf met de Theory of Constraints een eenvoudig recept, de vijf 
 
 In PI Planning is het hetzelfde, maar dan over vijf iteraties. Zit een specialisme over meerdere teams heen krap, bijvoorbeeld één security-expert voor de hele ART, dan is dat een risico voor het ART-bord. ROAM het, en bespreek het in de management review. Daar mag je volgens de trainingen vier dingen doen: prioriteiten veranderen, de visie aanpassen, scope veranderen en *mensen verschuiven*.
 
-## Maak wachten en lucht zichtbaar op het bord
+## Maak wachten en ruimte zichtbaar op het bord
 
 Plannen is één ding. Zien wat er tijdens de iteratie gebeurt, is iets anders. En daar schiet het standaardbord tekort.
 
@@ -131,9 +129,9 @@ De oplossing: **geef wachten een eigen plek op het bord.** Na elke overdracht va
 
 </div>
 
-Met zo'n bord zie je in de Team Sync in één oogopslag twee dingen: **vertraging** (een volle wachtkolom) en **lucht die eraan komt** (een lege wachtkolom vóór iemand). En dat zie je dagen voordat het misgaat, niet pas bij de review.
+Met zo'n bord zie je in de Team Sync in één oogopslag twee dingen: **vertraging** (een volle wachtkolom) en **ruimte die eraan komt** (een lege wachtkolom vóór iemand). En dat zie je dagen voordat het misgaat, niet pas bij de review.
 
-Een paar aanvullingen die ik in de praktijk veel gebruik:
+Een paar aanvullingen die je in de praktijk kunt gebruiken:
 
 <div className="checks">
 
@@ -144,7 +142,7 @@ Een paar aanvullingen die ik in de praktijk veel gebruik:
 
 </div>
 
-Werk je met een digitaal bord, dan kan het allemaal ook: extra kolommen, een markering voor geblokkeerd, en de meeste tools laten de "leeftijd" van een kaart zien. Maar begin desnoods met een fysiek bord of een whiteboard. Het gaat om het gesprek dat het oplevert, niet om de tool.
+Werk je met een digitaal bord, dan kan het allemaal ook: extra kolommen, een markering voor geblokkeerd, en de meeste tools laten de "leeftijd" van een kaart zien. Maar begin desnoods met een fysiek bord of een whiteboard. **Het gaat om het gesprek dat het oplevert, niet om de tool**.
 
 ## En als de analist de flessenhals is?
 
