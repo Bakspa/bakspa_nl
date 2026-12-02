@@ -36,7 +36,7 @@ De SAFe®-trainingen zijn hier opvallend helder, al lezen veel mensen eroverheen
 - **Maar de velocity van het team is het startpunt.** De gemiddelde velocity van de laatste iteraties, bijgesteld met die beschikbaarheid. Het team trekt stories tot de *gezamenlijke* capaciteit bereikt is, en daarna niet meer.
 - **Een skill-check mag.** SAFe® for Teams noemt het letterlijk: sommige teams breken stories op in taken met uren, *om te controleren of ze de capaciteit én de vaardigheden hebben*. Een controle dus, geen verdeelsleutel.
 - **Het hele team committeert zich.** Niet de tester aan zijn testwerk en de analist aan zijn analyses, maar het team aan de iteratiedoelen.
-- **T-shaped skills en collectief eigenaarschap** zijn een kwaliteitspraktijk: diepe kennis in één vak, en brede vaardigheden daarnaast, zodat iedereen aan elk onderdeel kan werken.
+- **T-shaped skills en collectief eigenaarschap** zijn een bewezen werkwijze: diepe kennis in één vak, en brede vaardigheden daarnaast, zodat iedereen aan elk onderdeel kan werken.
 - **Een flessenhals is vaak een schaars vak.** De RTE-training noemt als voorbeeld letterlijk een tekort aan een specialistische vaardigheid, zoals een data scientist. Werk stapelt zich daar op, en de rest van het systeem staat te wachten.
 - **Overdrachten tussen teamleden zijn ook afhankelijkheden.** Ook als het team alle vaardigheden heeft, kan een reeks overdrachten van persoon naar persoon de flow ongezond maken.
 
