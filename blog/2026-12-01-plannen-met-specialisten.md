@@ -42,7 +42,7 @@ De SAFe®-trainingen zijn hier opvallend helder, al lezen veel mensen eroverheen
 
 </div>
 
-De Advanced Scrum Master-training heeft er zelfs een oefening voor: de "Sarah-flessenhals". Sarah is de enige die de oude logica kent, ze is met verlof en het team staat stil. De vraag aan de cursisten: hoe had collectief eigenaarschap dit voorkomen? Pairing en peer review gaan volgens dezelfde training niet alleen over fouten vinden, maar over kennis delen en het risico verkleinen dat één persoon de flessenhals wordt.
+De Advanced Scrum Master-training heeft er zelfs een examenvraag over: de "Sarah-flessenhals". Sarah is de enige die de oude logica kent, ze is met verlof en het team staat stil. De vraag aan de cursisten: hoe had collectief eigenaarschap dit voorkomen? Het antwoord: Pairing en peer review gaan volgens dezelfde training niet alleen over fouten vinden, maar over kennis delen en het risico verkleinen dat één persoon de flessenhals wordt.
 
 De Scrum Guide is nog strenger: [binnen een Scrum Team zijn er geen subteams of hiërarchieën](https://www.scrumguides.org/scrum-guide.html), en het team beslist zelf wie wat doet, wanneer en hoe. Een kolom per specialisme op het bord is, eerlijk gezegd, een subteam in vermomming.
 
