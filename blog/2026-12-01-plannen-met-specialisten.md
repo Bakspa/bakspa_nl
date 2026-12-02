@@ -92,7 +92,7 @@ Eliyahu Goldratt gaf met de Theory of Constraints een eenvoudig recept, de vijf 
 <div className="selftest">
 
 1. **Bepaal de teamcapaciteit** uit de gemiddelde velocity, bijgesteld met de beschikbaarheid van iedereen. Per persoon dus alleen: hoeveel dagen ben je er?
-2. **Trek werk tot die teamcapaciteit**, in volgorde van de PO, met kleine, verticale stories.
+2. **Trek werk tot die teamcapaciteit**, in volgorde van de PO, met kleine stories die elk iets werkends opleveren.
 3. **Doe één skill-check per vak**, grof: analyse, front-end, back-end, test. Zit een vak boven de 80%? Dan is dat je flessenhals voor deze iteratie.
 4. **Plan rond de flessenhals.** Zet de stories zo op volgorde dat het werk gespreid bij de flessenhals aankomt, niet allemaal in week twee. Spreek af wie helpt: wie test mee, wie pakt de voorbereiding van de analist op.
 5. **Laat bewust lucht bij de andere vakken.** Die lucht is niet voor nieuw werk, maar om de flessenhals te ontlasten en het vak van een ander te leren.
@@ -205,7 +205,7 @@ Mijn advies: begin met de eerste drie, en meet ondertussen door. Blijft het teko
 - **Loop het bord van rechts naar links** in de Team Sync. Begin bij wat bijna af is: wat is er nodig om dit vandaag klaar te krijgen? Niet: wat heb jij gisteren gedaan?
 - **Stop met beginnen, begin met afmaken.** Een WIP-limiet op de kolom "in test" maakt de flessenhals zichtbaar, en dwingt anderen om te helpen in plaats van iets nieuws te starten.
 - **Haal de tester naar voren.** Laat analist, ontwikkelaar en tester samen de acceptatiecriteria maken vóórdat er gebouwd wordt. Wat je vooraf bespreekt, hoef je achteraf niet af te keuren.
-- **Snij verticaal.** Een story "back-end voor X" en een story "front-end voor X" zijn geen stories, maar taken met een overdracht ertussen.
+- **Knip stories op naar functionaliteit, niet naar vak.** Eén story bevat het werk van iedereen (analyse, front-end, back-end, test) en levert iets op wat een gebruiker kan gebruiken, bijvoorbeeld "als klant wil ik mijn bestelling annuleren". Taken per vak binnen de story zijn prima. Maar een story "back-end voor X" en een story "front-end voor X" zijn geen stories: het zijn taken met een overdracht ertussen, en niemand heeft er iets aan tot alle delen klaar zijn.
 - **Maak een skills matrix.** Teamleden en hun vaardigheden, met per vak een niveau. Een simpele regel helpt: [voor elk onderdeel minstens twee mensen die het kunnen](https://scandiweb.com/blog/scrum-team-skill-matrix/). Vraag ook wie wat wil leren; dat [maakt de matrix pas echt bruikbaar](https://www.infoq.com/news/2016/12/skill-matrix-teams).
 - **Pair op de flessenhals.** De specialist werkt samen met iemand die het vak wil leren. Dat lijkt in de eerste iteratie duur, maar het is goedkoper dan een team dat stilstaat als Sarah op vakantie is.
 - **Gebruik AI als extra handen bij de flessenhals.** Een eerste versie van testgevallen, een samenvatting van eisen, een opzet voor acceptatiecriteria. De specialist controleert, maar hoeft niet bij nul te beginnen.
