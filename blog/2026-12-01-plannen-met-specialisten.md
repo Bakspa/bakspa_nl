@@ -10,17 +10,17 @@ unlisted: true
 
 ![Illustratie: links een planning per persoon, waarin de analist, de front-end- en back-endontwikkelaars en de tester elk tot of over 100% zijn volgepland; de tester staat op 120%. Rechts een planning op flow: het team plant rond de flessenhals, met ruimte om elkaar te helpen. Daaronder: plan het werk, niet de mensen.](/img/blog/plannen-met-specialisten.png)
 
-Je kent het beeld vast. PI Planning, dag één, team breakout. Op het bord een kolom per persoon: de analist, twee back-enders, een front-ender, de tester. Iedereen geeft zijn beschikbaarheid op, en daarna wordt het werk ingepland tot elke kolom vol zit. De analist op 100%, de back-enders op 90%, de tester op 120%. "Dat lukt wel, we zijn er nu toch."
+Je herkent het beeld vast. PI Planning, dag één, team breakout. Op het bord een matrix getekend met een kolom per persoon: de analist, twee back-enders, een front-ender, de tester en verticaal de verschillende stories. Iedereen geeft zijn beschikbaarheid op, en daarna wordt het werk ingepland tot elke kolom vol zit. De analist op 100%, de back-enders op 90%, de tester op 120%. "Dat lukt wel, we zijn er nu toch.". Nu heb je een mooie matrix dat inzicht geeft in de stories die je kunt afronden en of de teamleden "vol" zitten of niet.
 
 <!-- truncate -->
 
-Twee weken later, aan het eind van de iteratie. Iedereen heeft keihard gewerkt. Er staan acht stories in "bijna klaar", en twee zijn er geaccepteerd. De tester heeft overgewerkt, de analist zat de tweede week met zijn handen in het haar omdat er niets meer te analyseren was, en de PO vraagt zich af waar de velocity gebleven is.
+Twee weken later, aan het eind van de eerste iteratie en iedereen heeft keihard gewerkt. Er staan acht stories in Progress en zijn "bijna klaar", en twee zijn er geaccepteerd. De tester heeft overgewerkt, de analist zat de tweede week met zijn handen in het haar omdat er niets meer te analyseren was, en de PO vraagt zich af waar de velocity gebleven is.
 
 Mijn standpunt is simpel: **plan het werk, niet de mensen.** Beschikbaarheid per persoon is nuttige input. Maar wie het werk per persoon volplant, optimaliseert voor drukte, niet voor wat er af is.
 
 ## Waarom we toch per persoon plannen
 
-Eerst eerlijk: het is niet gek dat teams dit doen. Specialisten bestaan. Een back-ender test niet zomaar een release, en een tester bouwt niet even een API. Mike Cohn zegt het ook: [cross-functioneel betekent niet dat iedereen alles kan; op elk team zitten specialisten](https://www.mountaingoatsoftware.com/scrum-team).
+Eerst eerlijk, ik heb dit ook zo gedaan en dat gaf zeker richting hiring managers een goed gevoel van een mooie volle bezetting. Maar goed was het niet. Immers specialisten bestaan. Een back-ender test niet zomaar een release, en een tester bouwt niet even een API. Mike Cohn zegt het ook: [cross-functioneel betekent niet dat iedereen alles kan; op elk team zitten specialisten](https://www.mountaingoatsoftware.com/scrum-team).
 
 Daarbij voelt plannen per persoon veilig. Je ziet in één oogopslag of iedereen "genoeg" te doen heeft. Voor een manager of hiring manager is dat geruststellend. En dan is de stap naar "iedereen vol" snel gezet.
 
