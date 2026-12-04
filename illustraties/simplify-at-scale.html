@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  body { width: 1200px; height: 627px; background: #18191b; font-family: Inter, sans-serif; color: #c9c9c9; overflow: hidden; position: relative; }
+  .glow { position: absolute; left: 340px; top: 140px; width: 520px; height: 520px; border-radius: 50%; background: radial-gradient(circle, rgba(242,140,40,.12), transparent 62%); }
+  .bar { position: absolute; left: 0; right: 0; bottom: 0; height: 10px; background: #f28c28; }
+  .logo { position: absolute; left: 64px; top: 48px; height: 46px; }
+  .eyebrow { position: absolute; left: 64px; top: 124px; color: #f28c28; font-weight: 600; font-size: 17px; letter-spacing: .14em; text-transform: uppercase; }
+  h1 { position: absolute; left: 64px; top: 152px; color: #fff; font-size: 42px; line-height: 1.05; letter-spacing: -.025em; font-weight: 700; }
+  h1 span { color: #f28c28; }
+  .col { position: absolute; top: 236px; width: 340px; height: 300px; border-radius: 18px; padding: 22px 24px; background: #202124; border: 1px solid #3a3c40; }
+  .a { left: 64px; border-color: rgba(242,140,40,.55); box-shadow: 0 0 40px rgba(242,140,40,.1); }
+  .b { left: 430px; }
+  .c { left: 796px; }
+  .name { font-size: 28px; font-weight: 700; color: #fff; letter-spacing: -.01em; }
+  .a .name { color: #f28c28; }
+  .sub { font-size: 15px; color: #9b9b9b; margin-top: 4px; }
+  .rows { margin-top: 18px; display: grid; gap: 12px; }
+  .r b { display: block; color: #9b9b9b; font-weight: 500; font-size: 13px; text-transform: uppercase; letter-spacing: .07em; margin-bottom: 2px; }
+  .r span { font-size: 17px; color: #e2e2e2; line-height: 1.3; }
+</style></head>
+<body>
+  <div class="glow"></div>
+  <img class="logo" src="bakspa-logo-light.png">
+  <div class="eyebrow">Frameworks vergeleken</div>
+  <h1><span>Simplify@Scale</span> naast SAFe® en LeSS</h1>
+
+  <div class="col a">
+    <div class="name">Simplify@Scale</div>
+    <div class="sub">Eigen model van de Rabobank</div>
+    <div class="rows">
+      <div class="r"><b>Structuur</b><span>Squads, areas, tribes, chapters</span></div>
+      <div class="r"><b>Ritme</b><span>Heartbeat van 2 en 4 weken, QBR per kwartaal</span></div>
+      <div class="r"><b>Leiderschap</b><span>Driehoek: business, architectuur, IT</span></div>
+    </div>
+  </div>
+
+  <div class="col b">
+    <div class="name">SAFe®</div>
+    <div class="sub">Scaled Agile Framework</div>
+    <div class="rows">
+      <div class="r"><b>Structuur</b><span>Agile Teams in een ART van 50–125 mensen</span></div>
+      <div class="r"><b>Ritme</b><span>PI Planning elke 8–12 weken</span></div>
+      <div class="r"><b>Leiderschap</b><span>RTE, Product Management, Business Owners</span></div>
+    </div>
+  </div>
+
+  <div class="col c">
+    <div class="name">LeSS</div>
+    <div class="sub">Large-Scale Scrum</div>
+    <div class="rows">
+      <div class="r"><b>Structuur</b><span>2–8 teams op één product</span></div>
+      <div class="r"><b>Ritme</b><span>Eén sprint voor alle teams</span></div>
+      <div class="r"><b>Leiderschap</b><span>Eén Product Owner, één backlog, zo min mogelijk rollen</span></div>
+    </div>
+  </div>
+  <div class="bar"></div>
+</body></html>
