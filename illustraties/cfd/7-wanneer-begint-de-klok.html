@@ -1,0 +1,34 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+* { box-sizing:border-box; margin:0; }
+body { width:1000px; height:560px; background:#1d1e21; font-family:Inter,sans-serif; color:#d6d6d6; position:relative; overflow:hidden; }
+.eb { position:absolute; left:70px; top:24px; color:#f28c28; font-size:15px; font-weight:600; letter-spacing:.12em; text-transform:uppercase; }
+h1 { position:absolute; left:70px; top:46px; color:#fff; font-size:25px; font-weight:700; letter-spacing:-.015em; }
+.seg { position:absolute; top:206px; height:34px; border-radius:6px; display:flex; align-items:center; justify-content:center; }
+.seg span { font-size:13.5px; font-weight:600; color:#fff; white-space:nowrap; text-shadow:0 1px 2px rgba(0,0,0,.6); }
+.pt { position:absolute; top:214px; width:18px; height:18px; border-radius:50%; background:#fff; border:3px solid #1d1e21; z-index:2; }
+.pt-o { background:#f28c28; width:22px; height:22px; top:212px; margin-left:-2px; }
+.ml { position:absolute; top:104px; display:flex; gap:8px; width:205px; }
+.ml::after { content:""; position:absolute; left:6px; top:62px; height:40px; border-left:1.5px dashed #6b6e75; }
+.ml strong { display:block; color:#fff; font-size:15.5px; font-weight:600; line-height:1.25; }
+.ml small { display:block; color:#9b9b9b; font-size:13.5px; margin-top:3px; }
+.ml-o strong { color:#f28c28; }
+.ml-o::after { border-color:#f28c28; }
+.nr { flex:none; width:22px; height:22px; border-radius:50%; background:#3a3c41; color:#fff; font-size:13px; display:flex; align-items:center; justify-content:center; }
+.ml-o .nr { background:#f28c28; color:#18191b; }
+.bg { position:absolute; height:12px; border:2px solid #6b6e75; border-top:none; border-radius:0 0 6px 6px; }
+.bt { position:absolute; text-align:center; }
+.bt strong { display:block; font-size:15.5px; color:#fff; font-weight:600; }
+.bt small { display:block; font-size:13.5px; color:#9b9b9b; margin-top:2px; }
+.b-sprint.bg { border-style:dashed; border-top-style:none; }
+.b-cycle.bg { border-color:#f28c28; border-width:3px; }
+.b-cycle strong { color:#f28c28; }
+.cols { position:absolute; left:490px; top:250px; width:415px; display:flex; font-size:12px; color:#9b9b9b; }
+.leg2 { position:absolute; left:70px; top:262px; display:flex; gap:14px; font-size:12.5px; color:#9b9b9b; }
+.leg2 i { display:inline-block; width:12px; height:12px; border-radius:3px; margin-right:5px; vertical-align:-1px; }
+</style></head><body>
+<div class="eb">Wanneer begint de klok?</div>
+<h1>Drie momenten, drie verschillende metingen</h1>
+<div class="seg" style="left:70px;width:197px;background:repeating-linear-gradient(90deg,#4b4f57 0 10px,transparent 10px 16px)"><span>Product Backlog</span></div><div class="seg" style="left:270px;width:217px;background:#4b4f57"><span>To Do</span></div><div class="seg" style="left:490px;width:147px;background:#338ced"><span>In Progress</span></div><div class="seg" style="left:640px;width:77px;background:repeating-linear-gradient(135deg,#d28e05 0 4px,#f6c453 4px 6px)"><span></span></div><div class="seg" style="left:720px;width:97px;background:#00a888"><span>In Test</span></div><div class="seg" style="left:820px;width:82px;background:repeating-linear-gradient(135deg,#9887ef 0 4px,#c9c0ff 4px 6px)"><span></span></div><div class="pt" style="left:61px"></div><div class="ml" style="left:64px"><b class="nr">1</b><div><strong>Story aangemaakt</strong><small>Created</small></div></div><div class="pt" style="left:261px"></div><div class="ml" style="left:264px"><b class="nr">2</b><div><strong>In de sprint gesleept</strong><small>status blijft To Do</small></div></div><div class="pt pt-o" style="left:481px"></div><div class="ml ml-o" style="left:484px"><b class="nr">3</b><div><strong>To Do → In Progress</strong><small>het team begint</small></div></div><div class="pt" style="left:896px"></div><div class="ml" style="left:899px"><div><strong>Done</strong><small></small></div></div>
+<div class="leg2"><span><i style="background:repeating-linear-gradient(135deg,#d28e05 0 4px,#f6c453 4px 6px)"></i>Ready for Test</span><span><i style="background:repeating-linear-gradient(135deg,#9887ef 0 4px,#c9c0ff 4px 6px)"></i>Ready for Acceptance</span></div>
+<div class="bg b-lead" style="left:70px;width:835px;top:300px"></div><div class="bt b-lead" style="left:70px;width:835px;top:314px"><strong>Lead time</strong><small>wat de klant en de PO ervaren, inclusief wachten in de backlog</small></div><div class="bg b-sprint" style="left:270px;width:635px;top:372px"></div><div class="bt b-sprint" style="left:270px;width:635px;top:386px"><strong>Tijd in de sprint</strong><small>geen statuswissel, dus tools meten dit niet vanzelf</small></div><div class="bg b-cycle" style="left:490px;width:415px;top:444px"></div><div class="bt b-cycle" style="left:490px;width:415px;top:458px"><strong>Cycle time · doorlooptijd · SAFe: flow time</strong><small>hier zie je de flessenhalzen</small></div>
+</body></html>
