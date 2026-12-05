@@ -36,9 +36,13 @@ Dat maakt het een van de grootste agile organisaties van Nederland, en het gaat 
 
 ## Hoe het werkt
 
+Eerst het hele plaatje. Zoals SAFe® zijn Big Picture heeft, heb ik Simplify@Scale in één plaat gezet: van strategie en kwartaalplanning, via domein, tribe en area, tot de squad en het ritme waarin iedereen werkt. Het is mijn eigen weergave op basis van openbare bronnen, geen officiële plaat van de Rabobank.
+
+![Overzichtsplaat van Simplify@Scale. Bovenaan drie blokken: strategie via één geprioriteerde backlog, elk kwartaal een Quarterly Business Review en elk kwartaal een Big Room Planning. Daaronder een domein met daarin een tribe van 5 tot 7 areas, geleid door een driehoek van tribe lead, tribe architect en IT domain lead. In de tribe twee areas van 8 tot 10 squads, elk met een eigen driehoek van area lead, area architect en senior IT lead. Gekleurde stippen in de squads tonen de chapters: IT, data, design, architectuur, marketing en HR. Onderaan links een ingezoomde squad van 7 tot 10 mensen met product owner, squad architect, IT lead, scrum master en teamleden, in sprints van twee weken. Rechts de heartbeat over één kwartaal: zes sprints voor de squad, drie blokken van vier weken voor area en tribe, en per kwartaal QBR, Big Room Planning, tribe review en In Control. Helemaal onderaan het fundament: zeven uitgangspunten.](/img/blog/simplify-at-scale/plaat.png)
+
 ### De bouwstenen
 
-De structuur lijkt op wat veel mensen het "Spotify-model" noemen, en op het model dat ING gebruikt:
+De structuur lijkt op wat veel mensen het "Spotify-model" noemen, en op het model dat ING gebruikt (daarover hieronder meer):
 
 | Bouwsteen | Wat het is |
 |---|---|
@@ -49,6 +53,12 @@ De structuur lijkt op wat veel mensen het "Spotify-model" noemen, en op het mode
 | **Chapter** | Mensen met hetzelfde vak, over squads heen. Het chapter gaat over het *hoe* en over vakmanschap; de tribe bepaalt *wat* er gebeurt. |
 
 De aantallen per squad, area en tribe komen uit de [casestudie van IMD](https://www.imd.org/ibyimd/human-resources/agility-takes-the-lead-at-rabobank/).
+
+### En ING?
+
+Wie Simplify@Scale ziet, denkt al snel aan ING. Die bank richtte zich rond 2015 ook in met squads, tribes en chapters: volgens [McKinsey](https://www.mckinsey.com/industries/financial-services/our-insights/ings-agile-transformation) ging het om zo'n 350 squads van negen mensen in 13 tribes. Ook ING werkt met een QBR, waarin elke tribe terugkijkt op het afgelopen kwartaal en doelen stelt voor het volgende.
+
+Er is één groot verschil. ING haalde de Scrum Master [uit het model](http://paulovermars.nl/agile-werken/): de taken gingen naar het team en de agile coach. De Rabobank houdt een scrum master per squad. Wat er gebeurt met de taken van de Scrum Master als de rol verdwijnt, beschreef ik in [Een ART zonder Scrum Masters, maar met AI: wie doet dan wat?](/blog/art-zonder-scrum-masters-ai)
 
 ### Leiderschap in driehoeken
 
@@ -92,17 +102,17 @@ Nu de vergelijking. Eerst kort de andere twee.
 
 **LeSS** is [Scrum, toegepast op meerdere teams die aan één product werken](https://less.works/less/framework/introduction). Er is [één Product Owner en één Product Backlog](https://conference.less.works/less/rules) voor het hele product, voor 2 tot 8 teams. Boven de acht teams komt LeSS Huge, met *Requirement Areas* en een Area Product Owner per area. De filosofie: zo min mogelijk extra rollen, artefacten en lagen.
 
+Zet je de drie naast elkaar, dan zie je per niveau wie wie is:
+
+![Vergelijking van Simplify@Scale, SAFe® en LeSS per niveau. Grootste eenheid: domein, portfolio, bij LeSS geen laag erboven. Groep van groepen: tribe, Solution Train, product in LeSS Huge. Teams van teams: area van 8 tot 10 squads, ART van 50 tot 125 mensen, product of Requirement Area van 2 tot 8 teams. Team: squad, Agile Team, feature team. Wie bepaalt het wat: product owner per squad, Product Owner per team met Product Management per ART, één Product Owner met een Area Product Owner per area. Leiderschap: driehoek van business, architectuur en IT; trio van Product Management, System Architect en RTE; zo min mogelijk rollen. Samen plannen: Big Room Planning en QBR elk kwartaal, PI Planning elke 8 tot 12 weken, Sprint Planning elke sprint met alle teams.](/img/blog/simplify-at-scale/naast-safe-less.png)
+
+Een paar verschillen passen niet in die plaat:
+
 <div className="compare">
 
 |   | Simplify@Scale | SAFe® | LeSS |
 |---|---|---|---|
 | Wat is het? | Eigen model van de Rabobank | Publiek framework van Scaled Agile | Publiek framework van Larman en Vodde |
-| Team | Squad, 7–10 mensen | Agile Team | Scrum Team (feature team) |
-| Teams van teams | Area (8–10 squads), tribe, domein | ART (50–125 mensen), Solution Train, portfolio | Product (2–8 teams); LeSS Huge: Requirement Areas |
-| Ritme | Heartbeat: squad 2 weken, area en tribe 4 weken, QBR per kwartaal | Iteraties van 2 weken, PI van 8–12 weken | Eén gezamenlijke sprint voor alle teams |
-| Gezamenlijk plannen | Big Room Planning en QBR per kwartaal | PI Planning, met confidence vote | Sprint Planning per sprint, met alle teams |
-| Wie bepaalt het *wat*? | Product owner per squad; area lead en tribe lead daarboven | Product Owner per team, Product Management per ART | Eén Product Owner voor het hele product |
-| Leiderschap | Driehoek business, architectuur, IT op elk niveau | Trio RTE, Product Management, System Architect | Zo min mogelijk; managers als leraar |
 | Vakmanschap | Chapters | Communities of Practice | Communities, feature teams |
 | Risico en compliance | Eigen event: In Control | Guidance voor compliance, geen vast event | Geen apart event |
 | Training en certificering | Intern | Ja, wereldwijd | Ja, wereldwijd |
@@ -179,6 +189,8 @@ Ik geef de AI-Empowered Leading SAFe®-training in-house of privé, met jullie e
 - [Consultancy.eu – Rabobank's journey towards a leading agile and digital bank (2021)](https://www.consultancy.eu/news/amp/7179/rabobanks-journey-towards-a-leading-agile-and-digital-bank)
 - [Charlie Knows – Interview met Klaas van Beurden, tribe lead Rabobank (2021)](https://charlieknows.nl/agile-kennis-is-gewoon-een-voorwaarde/)
 - [Bas Brouwers (LinkedIn) – start Simplify@Scale bij Finance & Risk](https://www.linkedin.com/posts/bas-brouwers_agile-activity-6977694842524995584-Dwli)
+- [McKinsey – ING's agile transformation (2017)](https://www.mckinsey.com/industries/financial-services/our-insights/ings-agile-transformation)
+- [PaulOvermars.nl – Agile werken (ING zonder Scrum Masters)](http://paulovermars.nl/agile-werken/)
 - [M.A. Gerritse – Inter-team coordination in large-scale agile software development, Tilburg University (2023)](http://arno.uvt.nl/show.cgi?fid=161945)
 - [LeSS – Introduction to LeSS](https://less.works/less/framework/introduction) en [LeSS Rules](https://conference.less.works/less/rules)
 - [Scrum.org – How we used Large-Scale Scrum to improve a Spotify-inspired model at a large Dutch bank (Cesario Ramos, 2020)](https://www.scrum.org/resources/blog/how-we-used-large-scale-scrum-improve-spotify-inspired-model-large-dutch-bank)

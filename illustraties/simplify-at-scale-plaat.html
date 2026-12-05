@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<!-- Overzichtsplaat Simplify@Scale. Render op 1400×1030, 2× scherp (zie render.py). Eigen weergave op basis van openbare bronnen. -->
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { width: 1400px; height: 1030px; background: #18191b; font-family: Inter, sans-serif; color: #c9c9c9; overflow: hidden; position: relative; }
+  .bar { position: absolute; left: 0; right: 0; bottom: 0; height: 10px; background: #f28c28; }
+  .wrap { position: absolute; inset: 40px 48px 30px 48px; }
+  .kop { display: flex; align-items: flex-end; justify-content: space-between; }
+  .eyebrow { color: #f28c28; font-weight: 600; font-size: 15px; letter-spacing: .14em; text-transform: uppercase; }
+  h1 { color: #fff; font-size: 34px; letter-spacing: -.02em; font-weight: 700; margin-top: 6px; }
+  h1 span { color: #f28c28; }
+  .logo { height: 38px; }
+
+  .lab { font-size: 12px; text-transform: uppercase; letter-spacing: .09em; color: #9b9b9b; font-weight: 600; }
+  .oranje { color: #f28c28; }
+  .wit { color: #fff; }
+
+  /* bovenste rij: strategie */
+  .strategie { margin-top: 22px; display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 14px; }
+  .kaart { background: #202124; border: 1px solid #303236; border-radius: 12px; padding: 12px 16px; }
+  .kaart .t { color: #fff; font-weight: 700; font-size: 17px; margin-top: 3px; }
+  .kaart .s { font-size: 14px; color: #b5b5b5; margin-top: 3px; line-height: 1.35; }
+  .kaart.acc { border-color: rgba(242,140,40,.6); }
+
+  .pijl { text-align: center; color: #f28c28; font-size: 20px; line-height: 1; margin: 6px 0; }
+
+  /* domein en tribe */
+  .domein { border: 1px dashed #4a4c51; border-radius: 18px; padding: 14px 16px 16px; }
+  .domein > .kopregel { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 10px; }
+  .tribe { border: 1.5px solid rgba(242,140,40,.65); border-radius: 16px; padding: 14px 16px 16px; background: rgba(242,140,40,.03); }
+  .tribekop { display: grid; grid-template-columns: 1fr auto; gap: 16px; align-items: center; margin-bottom: 12px; }
+  .tribekop .naam { color: #fff; font-weight: 700; font-size: 22px; }
+  .tribekop .naam small { color: #9b9b9b; font-weight: 500; font-size: 15px; margin-left: 8px; }
+
+  /* driehoek */
+  .drie { display: flex; align-items: center; gap: 10px; }
+  .drie svg { flex: none; }
+  .drie .rollen { font-size: 13px; line-height: 1.45; color: #d6d6d6; }
+  .drie .rollen b { color: #f28c28; font-weight: 600; }
+
+  .areas { display: grid; grid-template-columns: 1fr 1fr 150px; gap: 14px; }
+  .area { background: #202124; border: 1px solid #3a3c40; border-radius: 14px; padding: 12px 14px 14px; }
+  .area .ak { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; margin-bottom: 10px; }
+  .area .an { color: #fff; font-weight: 700; font-size: 17px; }
+  .area .an small { display: block; color: #9b9b9b; font-weight: 500; font-size: 13px; margin-top: 2px; }
+  .squads { display: grid; grid-template-columns: repeat(5, 1fr); gap: 8px; }
+  .sq { height: 50px; border-radius: 9px; background: #26282c; border: 1px solid #3a3c40; padding: 6px 7px; display: flex; flex-direction: column; justify-content: space-between; }
+  .sq .n { font-size: 10px; color: #9b9b9b; letter-spacing: .05em; text-transform: uppercase; }
+  .dots { display: flex; gap: 4px; flex-wrap: wrap; }
+  .dot { width: 9px; height: 9px; border-radius: 50%; }
+  .c1 { background: #338ced; } .c2 { background: #00a888; } .c3 { background: #9887ef; } .c4 { background: #d28e05; } .c0 { background: #f28c28; }
+  .sq.zoom { border-color: #f28c28; box-shadow: 0 0 0 3px rgba(242,140,40,.18); }
+  .meer { display: grid; place-items: center; border: 1px dashed #4a4c51; border-radius: 14px; color: #9b9b9b; font-size: 14px; text-align: center; line-height: 1.4; }
+
+  /* chapters */
+  .chapters { margin-top: 12px; display: grid; grid-template-columns: 210px 1fr; gap: 14px; align-items: center; }
+  .chlist { display: flex; gap: 10px; flex-wrap: wrap; }
+  .ch { display: flex; align-items: center; gap: 7px; font-size: 13.5px; color: #d6d6d6; background: #202124; border: 1px solid #303236; border-radius: 999px; padding: 5px 12px; }
+  .chapters .uitleg { font-size: 13.5px; color: #b5b5b5; line-height: 1.35; }
+
+  /* onderste deel: squad-zoom, heartbeat */
+  .onder { margin-top: 16px; display: grid; grid-template-columns: 430px 1fr; gap: 16px; }
+  .squadzoom .rij { display: grid; grid-template-columns: 14px 1fr; gap: 8px; align-items: center; font-size: 14px; margin-top: 6px; color: #d6d6d6; }
+  .squadzoom .rij span.d { width: 11px; height: 11px; border-radius: 50%; }
+
+  .hb { position: relative; }
+  .tl { position: relative; margin-top: 12px; height: 150px; }
+  .lane { position: absolute; left: 112px; right: 6px; height: 30px; border-radius: 6px; }
+  .lname { position: absolute; left: 0; width: 104px; font-size: 13px; color: #d6d6d6; font-weight: 600; text-align: right; }
+  .seg { position: absolute; top: 0; bottom: 0; border-radius: 6px; display: grid; place-items: center; font-size: 11.5px; color: #fff; font-weight: 600; letter-spacing: .02em; }
+  .q { position: absolute; top: -4px; bottom: -4px; width: 3px; background: #f28c28; border-radius: 2px; }
+  .qlab { position: absolute; font-size: 12px; color: #f28c28; font-weight: 600; white-space: nowrap; }
+  .hbnoot { font-size: 13px; color: #b5b5b5; margin-top: 4px; line-height: 1.4; }
+
+  .fundament { margin-top: 14px; border-top: 1px solid #303236; padding-top: 12px; display: grid; grid-template-columns: 210px 1fr; gap: 14px; align-items: center; }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; }
+  .chip { font-size: 13.5px; color: #e2e2e2; border: 1px solid rgba(242,140,40,.45); border-radius: 999px; padding: 5px 12px; }
+  .bron { position: absolute; left: 48px; right: 48px; bottom: 22px; font-size: 12px; color: #7d7f84; }
+</style></head>
+<body>
+<div class="wrap">
+  <div class="kop">
+    <div>
+      <div class="eyebrow">Simplify@Scale in één plaat</div>
+      <h1>Hoe de Rabobank <span>agile werkt op schaal</span></h1>
+    </div>
+    <img class="logo" src="bakspa-logo-light.png">
+  </div>
+
+  <div class="strategie">
+    <div class="kaart acc"><div class="lab oranje">Strategie</div><div class="t">Eén geprioriteerde backlog</div><div class="s">Van strategie via domein en tribe naar area en squad</div></div>
+    <div class="kaart"><div class="lab">Elk kwartaal</div><div class="t">Quarterly Business Review (QBR)</div><div class="s">Prioriteiten afwegen, doelen, mijlpalen en KPI's per tribe</div></div>
+    <div class="kaart"><div class="lab">Elk kwartaal</div><div class="t">Big Room Planning</div><div class="s">Squads plannen ±3 maanden vooruit en maken afhankelijkheden zichtbaar</div></div>
+  </div>
+  <div class="pijl">▼</div>
+
+  <div class="domein">
+    <div class="kopregel"><div class="lab">Domein <span class="wit" style="text-transform:none;letter-spacing:0;font-weight:500">· bijvoorbeeld Retail, Wholesale &amp; Rural, Finance &amp; Risk</span></div><div class="lab">2025: 4 domeinen · 27 tribes · 1.200+ squads</div></div>
+
+    <div class="tribe">
+      <div class="tribekop">
+        <div class="naam">Tribe <small>5–7 areas rond een bedrijfsonderdeel of productgebied</small></div>
+        <div class="drie">
+          <svg width="44" height="40" viewBox="0 0 44 40"><polygon points="22,3 41,37 3,37" fill="rgba(242,140,40,.15)" stroke="#f28c28" stroke-width="2"/></svg>
+          <div class="rollen"><b>Business</b> tribe lead · <b>Architectuur</b> tribe architect<br><b>IT</b> IT domain lead</div>
+        </div>
+      </div>
+
+      <div class="areas">
+        <div class="area">
+          <div class="ak">
+            <div class="an">Area<small>8–10 squads · ±56–100 mensen</small></div>
+            <div class="drie">
+              <svg width="30" height="27" viewBox="0 0 44 40"><polygon points="22,3 41,37 3,37" fill="rgba(242,140,40,.15)" stroke="#f28c28" stroke-width="2.5"/></svg>
+              <div class="rollen" style="font-size:12px">area lead · area architect<br>senior IT lead</div>
+            </div>
+          </div>
+          <div class="squads">
+            <div class="sq zoom"><div class="n">Squad</div><div class="dots"><i class="dot c0"></i><i class="dot c1"></i><i class="dot c1"></i><i class="dot c2"></i><i class="dot c3"></i></div></div>
+            <div class="sq"><div class="n">Squad</div><div class="dots"><i class="dot c0"></i><i class="dot c1"></i><i class="dot c2"></i><i class="dot c4"></i></div></div>
+            <div class="sq"><div class="n">Squad</div><div class="dots"><i class="dot c0"></i><i class="dot c1"></i><i class="dot c1"></i><i class="dot c3"></i></div></div>
+            <div class="sq"><div class="n">Squad</div><div class="dots"><i class="dot c0"></i><i class="dot c1"></i><i class="dot c2"></i><i class="dot c2"></i></div></div>
+            <div class="sq"><div class="n">Squad</div><div class="dots"><i class="dot c0"></i><i class="dot c1"></i><i class="dot c4"></i><i class="dot c3"></i></div></div>
+            <div class="sq"><div class="n">Squad</div><div class="dots"><i class="dot c0"></i><i class="dot c1"></i><i class="dot c1"></i><i class="dot c2"></i></div></div>
+            <div class="sq"><div class="n">Squad</div><div class="dots"><i class="dot c0"></i><i class="dot c2"></i><i class="dot c3"></i><i class="dot c4"></i></div></div>
+            <div class="sq"><div class="n">Squad</div><div class="dots"><i class="dot c0"></i><i class="dot c1"></i><i class="dot c1"></i><i class="dot c3"></i></div></div>
+            <div class="sq"><div class="n">Squad</div><div class="dots"><i class="dot c0"></i><i class="dot c1"></i><i class="dot c2"></i><i class="dot c4"></i></div></div>
+            <div class="sq"><div class="n">Squad</div><div class="dots"><i class="dot c0"></i><i class="dot c1"></i><i class="dot c3"></i></div></div>
+          </div>
+        </div>
+        <div class="area">
+          <div class="ak">
+            <div class="an">Area<small>8–10 squads · ±56–100 mensen</small></div>
+            <div class="drie">
+              <svg width="30" height="27" viewBox="0 0 44 40"><polygon points="22,3 41,37 3,37" fill="rgba(242,140,40,.15)" stroke="#f28c28" stroke-width="2.5"/></svg>
+              <div class="rollen" style="font-size:12px">area lead · area architect<br>senior IT lead</div>
+            </div>
+          </div>
+          <div class="squads">
+            <div class="sq"><div class="n">Squad</div><div class="dots"><i class="dot c0"></i><i class="dot c1"></i><i class="dot c2"></i><i class="dot c3"></i></div></div>
+            <div class="sq"><div class="n">Squad</div><div class="dots"><i class="dot c0"></i><i class="dot c1"></i><i class="dot c1"></i><i class="dot c4"></i></div></div>
+            <div class="sq"><div class="n">Squad</div><div class="dots"><i class="dot c0"></i><i class="dot c2"></i><i class="dot c2"></i><i class="dot c3"></i></div></div>
+            <div class="sq"><div class="n">Squad</div><div class="dots"><i class="dot c0"></i><i class="dot c1"></i><i class="dot c4"></i></div></div>
+            <div class="sq"><div class="n">Squad</div><div class="dots"><i class="dot c0"></i><i class="dot c1"></i><i class="dot c1"></i><i class="dot c2"></i></div></div>
+            <div class="sq"><div class="n">Squad</div><div class="dots"><i class="dot c0"></i><i class="dot c1"></i><i class="dot c3"></i><i class="dot c4"></i></div></div>
+            <div class="sq"><div class="n">Squad</div><div class="dots"><i class="dot c0"></i><i class="dot c1"></i><i class="dot c2"></i></div></div>
+            <div class="sq"><div class="n">Squad</div><div class="dots"><i class="dot c0"></i><i class="dot c1"></i><i class="dot c1"></i><i class="dot c3"></i></div></div>
+          </div>
+        </div>
+        <div class="meer">+ nog<br>3 tot 5<br>areas</div>
+      </div>
+
+      <div class="chapters">
+        <div><div class="lab oranje">Chapters</div><div class="uitleg" style="margin-top:3px">Vakgenoten over squads heen: het <i>hoe</i> en vakmanschap</div></div>
+        <div class="chlist">
+          <div class="ch"><i class="dot c1"></i>IT / engineering</div>
+          <div class="ch"><i class="dot c2"></i>Data</div>
+          <div class="ch"><i class="dot c3"></i>Design en UX</div>
+          <div class="ch"><i class="dot c4"></i>Architectuur, marketing, HR, …</div>
+          <div class="ch" style="border-style:dashed"><i class="dot c0"></i>stip = product owner van de squad</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="onder">
+    <div class="kaart squadzoom acc">
+      <div class="lab oranje">Squad, ingezoomd</div>
+      <div class="t" style="color:#fff;font-weight:700;font-size:17px;margin-top:3px">7–10 mensen, één eigen doel</div>
+      <div class="rij"><span class="d c0"></span><span><b class="wit">Driehoek:</b> product owner · squad architect · IT lead</span></div>
+      <div class="rij"><span class="d" style="background:#c9c9c9"></span><span><b class="wit">Scrum master</b> per squad</span></div>
+      <div class="rij"><span class="d c1"></span><span><b class="wit">Teamleden</b> uit verschillende chapters</span></div>
+      <div class="rij"><span class="d" style="background:transparent;border:2px solid #f28c28"></span><span><b class="wit">Sprints</b> van 2 weken</span></div>
+    </div>
+
+    <div class="kaart hb">
+      <div class="lab oranje">De heartbeat: één ritme voor squad, area en tribe (één kwartaal)</div>
+      <div class="tl">
+        <!-- squad: 6 sprints -->
+        <div class="lname" style="top:6px">Squad</div>
+        <div class="lane" style="top:0">
+          <div class="seg" style="left:0%;width:16.2%;background:#338ced">sprint</div>
+          <div class="seg" style="left:16.8%;width:16.2%;background:#338ced">sprint</div>
+          <div class="seg" style="left:33.6%;width:16.2%;background:#338ced">sprint</div>
+          <div class="seg" style="left:50.4%;width:16.2%;background:#338ced">sprint</div>
+          <div class="seg" style="left:67.2%;width:16.2%;background:#338ced">sprint</div>
+          <div class="seg" style="left:84%;width:16%;background:#338ced">sprint</div>
+        </div>
+        <div class="lname" style="top:46px">Area en tribe</div>
+        <div class="lane" style="top:40px">
+          <div class="seg" style="left:0%;width:32.9%;background:#00a888">4 weken</div>
+          <div class="seg" style="left:33.6%;width:32.9%;background:#00a888">4 weken</div>
+          <div class="seg" style="left:67.2%;width:32.8%;background:#00a888">4 weken</div>
+        </div>
+        <div class="lname" style="top:86px">Kwartaal</div>
+        <div class="lane" style="top:80px">
+          <div class="seg" style="left:0%;width:100%;background:#2a2c30;border:1px solid #3a3c40;color:#d6d6d6;font-weight:500">Per kwartaal: QBR · Big Room Planning · tribe review · In Control</div>
+        </div>
+        <div class="q" style="left:112px;top:-4px;height:122px"></div>
+        <div class="q" style="right:6px;top:-4px;height:122px"></div>
+      </div>
+      <div class="hbnoot" style="margin-top:-28px">
+        <b class="wit">Squad:</b> dagelijkse stand-up, planning en retro per sprint, review elke 2 of 4 weken ·
+        <b class="wit">Area en tribe:</b> wekelijkse stand-up, planning en retro elke 4 weken ·
+        <b class="oranje">In Control</b>: risico en compliance op elk niveau (squad doorlopend)
+      </div>
+    </div>
+  </div>
+
+  <div class="fundament">
+    <div><div class="lab oranje">Fundament</div><div class="uitleg" style="font-size:13.5px;color:#b5b5b5;margin-top:3px">Zeven uitgangspunten</div></div>
+    <div class="chips">
+      <span class="chip">Gedeelde visie en roadmap</span><span class="chip">Klantgericht</span><span class="chip">Eigenaarschap</span><span class="chip">Resultaat halen en leren</span><span class="chip">Samenwerken</span><span class="chip">Besluiten op feiten</span><span class="chip">Eén agile manier van werken</span>
+    </div>
+  </div>
+</div>
+<div class="bron">Eigen weergave van bakspa.nl op basis van openbare bronnen (Rabobank, IMD, Agile Business Consortium, Tilburg University 2023). Geen officiële plaat van de Rabobank; aantallen en frequenties zijn indicatief.</div>
+<div class="bar"></div>
+</body></html>
