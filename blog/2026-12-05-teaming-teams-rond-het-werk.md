@@ -53,7 +53,7 @@ Binnen een waardestroom of ART betekent teaming voor mij dit:
 <div className="checks">
 
 - **De ART is het vaste team.** De mensen, de cadans, de werkwijze, de Definition of Done en de code zijn van de ART als geheel.
-- **Teams vorm je rond het belangrijkste werk.** Per PI kijk je welke features bovenaan staan, en welke mix van kennis daarvoor nodig is. Daar vorm je de teams omheen.
+- **Teams vorm je rond het belangrijkste werk.** Per PI kijk je welke features bovenaan staan, en welke mix van kennis daarvoor nodig is. Daar vormen de mensen van de ART de teams omheen.
 - **Meerdere teams bouwen aan dezelfde applicaties.** Niet "team X doet applicatie X", maar "team 1 doet feature 1, in welke applicatie die ook landt".
 - **Binnen een PI blijft het team stabiel.** Teaming is geen elke week schuiven. Het natuurlijke moment om opnieuw te vormen is de PI Planning.
 
@@ -158,21 +158,6 @@ Maar niet iedereen wil dat even graag, en dat is ook prima. De T heeft een diep 
 
 </div>
 
-## Hoe begin je?
-
-Je hoeft niet morgen alles om te gooien. Zo zou ik het aanpakken:
-
-<div className="selftest">
-
-1. **Meet hoe diep je teams grijpen.** Leg bij de volgende PI Planning de geplande features naast de ART-backlog. Welk prio-nummer heeft het laagste werk dat elk team oppakt? Werkt een team aan prio 40 terwijl prio 3 niet gepland is, dan weet je genoeg.
-2. **Maak de ART-backlog leidend.** Teams trekken werk van bovenaf, niet uit "hun" deel van de backlog. Past het werk niet bij een team, dan is dat informatie, geen reden om iets lagers te pakken.
-3. **Begin klein.** Laat twee teams samen eigenaar worden van twee applicaties. Ze plannen apart, maar mogen in elkaars code werken, met het fundament team als vangnet.
-4. **Vorm teams opnieuw bij de PI Planning.** Kijk naar de top-features, de skills matrix en wat mensen willen leren. Laat mensen zoveel mogelijk zelf kiezen, binnen de grenzen van een gezonde mix. Binnen de PI blijft de indeling staan.
-5. **Leg het fundament.** Wijs per applicatie een fundament team aan en spreek af hoe incidenten lopen, vóórdat je breder gaat schuiven. Investeer in continuous integration, tests, gedeelde standaarden en herleidbare releases. Anders krijg je snelheid ten koste van kwaliteit.
-6. **Meet het effect.** Minder afhankelijkheden op het ART-bord, een kortere flow time voor de top-features, en een prio-lijst die van boven af leegloopt. En vraag in de I&A wat mensen ervan vinden.
-
-</div>
-
 ## Wie doet wat?
 
 <div className="checks">
@@ -181,7 +166,8 @@ Je hoeft niet morgen alles om te gooien. Zo zou ik het aanpakken:
 - **De RTE** faciliteert het opnieuw vormen van teams in de PI Planning, maakt afhankelijkheden zichtbaar en houdt in de gaten wanneer teams te vaak wisselen.
 - **De fundament teams** zijn het vaste adres van hun applicaties in productie, reviewen wijzigingen en zorgen dat kennis gedeeld wordt.
 - **De architect** bewaakt samen met de fundament teams de architectuur over de applicaties heen.
-- **De teams** kiezen mee in welk team ze gaan, committeren zich op de PI-doelen en leren van elkaar.
+- **De mensen in de ART** kiezen zelf in welk team ze gaan, op basis van hun kennis en kunde en het werk dat bovenaan staat. Daarna committeren ze zich als team op de PI-doelen.
+- **De Scrum Master, de PO, de RTE en de People Manager** zorgen samen dat er goed gemengd wordt: niet elke PI dezelfde groepjes, wel steeds de kennis die het werk nodig heeft.
 - **De People Manager** kijkt naar de ontwikkeling van mensen over de teams heen: wie wil wat leren, en wie heeft juist rust nodig.
 
 </div>
