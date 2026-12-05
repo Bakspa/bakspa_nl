@@ -105,6 +105,11 @@ blog:
   intro: Artikelen over SAFe®-rollen en verantwoordelijkheden, ook te volgen via LinkedIn.
   # De artikelen die op de homepage staan (houd er drie aan). Nieuw artikel? Zet het bovenaan en haal de onderste weg.
   uitgelicht:
+    - titel: "Waar loopt het vast? Zes patronen in je Cumulative Flow Diagram"
+      categorie: Flow in de praktijk
+      tekst: Je bord is een foto van vandaag, de CFD is de film. Zes patronen om bottlenecks te herkennen in het standaardrapport van Jira of Azure DevOps.
+      link: /blog/cfd-zes-patronen
+      afbeelding: img/blog/cfd-lezen-zes-patronen.png
     - titel: "Iedereen vol ingepland, en toch niets af: plannen in een team met specialisten"
       categorie: Plannen in de praktijk
       tekst: Een analist, een tester, wat front-end en back-end. Iedereen vol ingepland, en toch veel bijna af. Plan het werk, niet de mensen.
@@ -115,11 +120,6 @@ blog:
       tekst: Twee RACI's naast elkaar, volgens de trainingen en met AI vergaand toegepast. Welke rollen worden minder, welke veranderen, en waar blijft de A?
       link: /blog/ai-effect-rollen-raci
       afbeelding: img/blog/ai-effect-rollen-raci.png
-    - titel: "Wie doet wat? PM, PO, RTE en SM in één RACI"
-      categorie: Rollen en verantwoordelijkheden
-      tekst: "Is dat nou de PO of de PM? Een RACI van PM, PO, RTE, Scrum Master, team en Business Owners, gebaseerd op de officiële SAFe®-trainingen."
-      link: /blog/raci-pm-po-rte-sm
-      afbeelding: img/blog/raci-pm-po-rte-sm.png
 
 faq:
   eyebrow: Vragen

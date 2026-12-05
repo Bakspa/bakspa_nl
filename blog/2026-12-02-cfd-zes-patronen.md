@@ -5,7 +5,6 @@ date: 2026-12-02T18:00:00
 description: "Je bord laat zien hoe het er vandaag voor staat. Het Cumulative Flow Diagram laat de film zien: waar het werk zich opstapelt, waar straks lucht ontstaat en of je meer start dan je afmaakt. Zes patronen om bottlenecks te herkennen in het standaardrapport van Jira of Azure DevOps."
 image: /img/blog/cfd-lezen-zes-patronen.png
 hide_table_of_contents: true
-unlisted: true
 ---
 
 ![Illustratie: een Cumulative Flow Diagram waarin de geel gearceerde band "Ready for Test" steeds breder wordt. Bijschrift: hier stapelt het werk zich op, de stap erna is de bottleneck. Titel: Waar loopt het vast? Zes patronen in je Cumulative Flow Diagram.](/img/blog/cfd-lezen-zes-patronen.png)
