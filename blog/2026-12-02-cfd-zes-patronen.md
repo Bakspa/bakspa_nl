@@ -16,11 +16,11 @@ Dat is precies wat een **Cumulative Flow Diagram** (CFD) doet. Het is de film va
 
 <!-- truncate -->
 
-Dit is het eerste deel van een korte reeks over flow zichtbaar maken. Steeds met eenvoudige metrics die je zelf kunt uitrekenen in Excel, of die je met de standaardrapporten van Jira en Azure DevOps op het scherm krijgt. Een AI-tool die gekoppeld is aan je bord is mooi, maar in de praktijk is die koppeling er lang niet altijd. Deze grafieken kun je morgen maken.
+Dit is het eerste deel van een korte reeks over flow zichtbaar maken. Steeds met eenvoudige metrics die je zelf kunt uitrekenen in Excel, of die je met de standaardrapporten van Jira en Azure DevOps op het scherm krijgt. Een AI-tool die gekoppeld is aan je bord is mooi, maar in de praktijk is die koppeling er lang niet altijd. Deze grafieken kan je morgen maken.
 
 ## Wat is een Cumulative Flow Diagram?
 
-Het idee is simpel. Je telt elke dag hoeveel kaarten er in elke kolom van je bord staan. Die aantallen stapel je op elkaar, met *Done* onderop en *To Do* bovenaan. Elke kolom wordt zo een gekleurde band. Omdat wat klaar is klaar blijft, kan de onderste lijn alleen maar stijgen.
+Het idee is simpel. Je telt elke dag hoeveel kaarten er in elke kolom van je bord staan. Die aantallen stapel je op elkaar, met *Done* onderop en *To Do* bovenaan. Elke kolom wordt zo een gekleurde band. Omdat wat "Done" is klaar blijft, kan de onderste lijn alleen maar stijgen.
 
 Twee leesregels, en dan kun je hem lezen:
 
