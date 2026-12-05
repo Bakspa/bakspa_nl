@@ -174,7 +174,7 @@ In SAFe® for Teams oefenen we Iteration Planning en PI Planning met echte capac
 
 <DeelOpLinkedIn tekst="Herkenbaar?" />
 
-*Lees ook:* [Wie doet wat? PM, PO, RTE en SM in één RACI](/blog/raci-pm-po-rte-sm) · [Een ART zonder Scrum Masters, maar met AI](/blog/art-zonder-scrum-masters-ai)
+*Lees ook:* [Waar loopt het vast? Zes patronen in je Cumulative Flow Diagram](/blog/cfd-zes-patronen) · [Wie doet wat? PM, PO, RTE en SM in één RACI](/blog/raci-pm-po-rte-sm) · [Een ART zonder Scrum Masters, maar met AI](/blog/art-zonder-scrum-masters-ai)
 
 ## Bronnen
 
