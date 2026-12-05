@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  body { width: 1200px; height: 627px; background: #18191b; font-family: Inter, sans-serif; color: #c9c9c9; overflow: hidden; position: relative; }
+  .glow { position: absolute; left: 700px; top: 120px; width: 560px; height: 560px; border-radius: 50%; background: radial-gradient(circle, rgba(242,140,40,.15), transparent 62%); }
+  .bar { position: absolute; left: 0; right: 0; bottom: 0; height: 10px; background: #f28c28; }
+  .logo { position: absolute; left: 64px; top: 48px; height: 46px; }
+  .eyebrow { position: absolute; left: 64px; top: 124px; color: #f28c28; font-weight: 600; font-size: 17px; letter-spacing: .14em; text-transform: uppercase; }
+  h1 { position: absolute; left: 64px; top: 152px; width: 1080px; color: #fff; font-size: 44px; line-height: 1.08; letter-spacing: -.025em; font-weight: 700; }
+  h1 span { color: #f28c28; }
+
+  .panel { position: absolute; top: 272px; width: 500px; height: 226px; border-radius: 16px; background: #202124; border: 1px solid #303236; padding: 18px 24px; }
+  .panel.left { left: 64px; }
+  .panel.right { left: 636px; border-color: rgba(242,140,40,.55); background: linear-gradient(180deg, rgba(242,140,40,.08), #202124 70%); }
+  .ptitle { font-size: 15px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: #9b9b9b; margin-bottom: 12px; }
+  .panel.right .ptitle { color: #f28c28; }
+  .row { display: flex; align-items: center; gap: 10px; height: 32px; margin-bottom: 6px; }
+  .team { width: 104px; font-size: 15.5px; color: #d6d6d6; }
+  .apps { display: flex; gap: 5px; width: 150px; }
+  .app { height: 26px; min-width: 26px; padding: 0 7px; border-radius: 6px; border: 1px solid #44464b; font-size: 13.5px; font-weight: 600; color: #bdbdbd; display: flex; align-items: center; justify-content: center; }
+  .arrow { color: #6b6d72; font-size: 17px; width: 20px; text-align: center; }
+  .prios { display: flex; gap: 5px; }
+  .prio { height: 26px; padding: 0 9px; border-radius: 13px; font-size: 13.5px; font-weight: 600; display: flex; align-items: center; background: #2b2c30; color: #9b9b9b; }
+  .prio.top { background: #f28c28; color: #18191b; }
+  .prio.wait { background: transparent; border: 1px dashed #f28c28; color: #f28c28; }
+  .prio.low { background: #2b2c30; color: #8a8c91; }
+  .note { margin-top: 8px; font-size: 15px; color: #9b9b9b; }
+  .note b { color: #e2e2e2; font-weight: 600; }
+
+  .foot { position: absolute; left: 64px; top: 528px; font-size: 18px; color: #9b9b9b; }
+  .foot b { color: #e2e2e2; font-weight: 600; }
+</style></head>
+<body>
+  <div class="glow"></div>
+  <img class="logo" src="bakspa-logo-light.png">
+  <div class="eyebrow">Organiseren rond waarde</div>
+  <h1>Teaming: waarom jouw team aan prio 40 werkt<br><span>Vorm teams rond het werk, niet rond de applicatie</span></h1>
+
+  <div class="panel left">
+    <div class="ptitle">Team rond de applicatie</div>
+    <div class="row"><span class="team">Team X</span><div class="apps"><span class="app">X</span></div><span class="arrow">→</span><div class="prios"><span class="prio top">1</span><span class="prio top">2</span><span class="prio wait">3 wacht</span></div></div>
+    <div class="row"><span class="team">Team Y</span><div class="apps"><span class="app">Y</span></div><span class="arrow">→</span><div class="prios"><span class="prio low">prio 17</span></div></div>
+    <div class="row"><span class="team">Team Z</span><div class="apps"><span class="app">Z</span></div><span class="arrow">→</span><div class="prios"><span class="prio low">prio 40</span></div></div>
+    <div class="note">Iedereen druk. <b>De top wacht op één team.</b></div>
+  </div>
+
+  <div class="panel right">
+    <div class="ptitle">Teaming in de waardestroom</div>
+    <div class="row"><span class="team">Team 1</span><div class="apps"><span class="app">X</span><span class="app">Y</span></div><span class="arrow">→</span><div class="prios"><span class="prio top">prio 1</span></div></div>
+    <div class="row"><span class="team">Team 2</span><div class="apps"><span class="app">X</span><span class="app">Z</span></div><span class="arrow">→</span><div class="prios"><span class="prio top">prio 2</span></div></div>
+    <div class="row"><span class="team">Team 3</span><div class="apps"><span class="app">X</span><span class="app">Y</span><span class="app">Z</span></div><span class="arrow">→</span><div class="prios"><span class="prio top">prio 3</span></div></div>
+    <div class="note">De ART is het vaste team; <b>teams vormen zich rond de top.</b></div>
+  </div>
+
+  <div class="foot">Niet het werk naar het team, niet het team naar het werk. <b>Vorm het team rond het werk.</b></div>
+  <div class="bar"></div>
+</body></html>
