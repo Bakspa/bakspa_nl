@@ -166,7 +166,7 @@ def grafiek_svg(reeks, focus=(), extra="", titel="", eyebrow="", ymax=None, focu
     s.append(f'<text x="{L+PW}" y="{B+30}" class="ax" text-anchor="end">dagen →</text>')
     # legenda (boven = links op het bord)
     lx, ly = L + PW + 30, T + 6
-    s.append(f'<text x="{lx}" y="{ly}" class="lg-k">Kolom op het bord</text>')
+    s.append(f'<text x="{lx}" y="{ly}" class="lg-k">Band = bordkolom</text>')
     for j, k in enumerate(KOLOMMEN):
         yy = ly + 22 + j * 30
         aan = (not focus and not focus_alles) or k in focus or (focus_alles and k not in ("To Do", "Done"))
@@ -275,7 +275,7 @@ def maak_alle():
     x, y, lg = c["x"], c["y"], c["lagen"]
     lo, hi = lg["Ready for Test"]
     s.append(label(x(25), y((lo[25] + hi[25]) / 2), x(23), y(10),
-                   [("an-o", "Hier stapelt het werk zich op"), ("an-s", "De stap erna (test) is de flessenhals")], anker="end"))
+                   [("an-o", "Hier stapelt het werk zich op"), ("an-s", "De stap erna (test) is de bottleneck")], anker="end"))
     banen["1-band-breder"] = s
 
     # 2. Een band wordt dunner
@@ -283,7 +283,7 @@ def maak_alle():
     s, c = grafiek_svg(r, focus={"Ready for Test", "In Progress"}, eyebrow="Patroon 2", titel="Een band wordt dunner of verdwijnt")
     x, y, lg = c["x"], c["y"], c["lagen"]
     lo, hi = lg["In Progress"]
-    s.append(tekstblok(x(29), y((lo[27] + hi[27]) / 2) - 4, [("an", "Hier zit de flessenhals"), ("an-s", "In Progress groeit")], anker="end"))
+    s.append(tekstblok(x(29), y((lo[27] + hi[27]) / 2) - 4, [("an", "Hier zit de bottleneck"), ("an-s", "In Progress groeit")], anker="end"))
     lo, hi = lg["Ready for Test"]
     s.append(label(x(17), y(hi[17]) + 1, x(17) + 40, y(hi[17]) + 70,
                    [("an-o", "Lege wachtkolom: lucht"), ("an-s", "De tester heeft straks niets te doen")]))
@@ -363,8 +363,8 @@ DEFS = '<svg width="0" height="0" style="position:absolute">' + patronen(6) + '<
 
 def overzicht():
     items = [
-        ("1", "Een band wordt breder", "De stap erna is de flessenhals", mini(simuleer(SCENARIO["breder"]), {"Ready for Test"})),
-        ("2", "Een band wordt dunner", "Lucht, net na de flessenhals", mini(simuleer(SCENARIO["lucht"]), {"Ready for Test", "In Progress"})),
+        ("1", "Een band wordt breder", "De stap erna is de bottleneck", mini(simuleer(SCENARIO["breder"]), {"Ready for Test"})),
+        ("2", "Een band wordt dunner", "Lucht, net na de bottleneck", mini(simuleer(SCENARIO["lucht"]), {"Ready for Test", "In Progress"})),
         ("3", "Meer starten dan afmaken", "Doorlooptijd gaat oplopen", mini(simuleer(SCENARIO["meer-starten"]), focus_alles=True)),
         ("4", "Done loopt in trapjes", "Accepteren in één batch", mini(simuleer(SCENARIO["trapjes"]), {"Ready for Acceptance"})),
         ("5", "Alles loopt plat", "Blokkade, of bord niet bijgewerkt", mini(simuleer(SCENARIO["plat"]), markeer=(13, 18))),
@@ -431,7 +431,7 @@ def klok():
                 f'<div class="bt {cls}" style="left:{X[a]}px;width:{X[b]-X[a]}px;top:{top+14}px"><strong>{titel}</strong><small>{uitleg}</small></div>')
     beugels = (beugel("aangemaakt", "done", 300, "b-lead", "Lead time", "wat de klant en de PO ervaren, inclusief wachten in de backlog")
                + beugel("sprint", "done", 372, "b-sprint", "Tijd in de sprint", "geen statuswissel, dus tools meten dit niet vanzelf")
-               + beugel("start", "done", 444, "b-cycle", "Cycle time · doorlooptijd · SAFe: flow time", "hier zie je de flessenhalzen"))
+               + beugel("start", "done", 444, "b-cycle", "Cycle time · doorlooptijd · SAFe: flow time", "hier zie je de bottlenecks"))
     return f"""<!DOCTYPE html><html><head><meta charset="utf-8"><style>
 * {{ box-sizing:border-box; margin:0; }}
 body {{ width:{W}px; height:{H}px; background:#1d1e21; font-family:Inter,sans-serif; color:#d6d6d6; position:relative; overflow:hidden; }}
@@ -503,7 +503,7 @@ def kop():
     {svg}
     <div class="leg">{legenda_html()}</div><div style="display:none"><span><i style="background:{ORANJE}"></i>Ready for Test</span><span><i style="background:rgba(242,140,40,.25);border:1px solid {ORANJE}"></i>Done</span><span><i style="background:#8d9096"></i>Werk</span><span><i style="background:#45474c"></i>Wachten</span></div>
   </div>
-  <div class="call">Hier stapelt het werk zich op<small>de stap erna is de flessenhals</small></div>
+  <div class="call">Hier stapelt het werk zich op<small>de stap erna is de bottleneck</small></div>
   <div class="bar"></div>
 </body></html>"""
 

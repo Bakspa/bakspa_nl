@@ -117,13 +117,13 @@ De oplossing: **geef wachten een eigen plek op het bord.** Na elke overdracht va
 
 | Kolom | Soort | Wat het je vertelt |
 |---|---|---|
-| Backlog | | Wat er klaarstaat voor de iteratie |
-| In analyse | werk | Waar de analist nu mee bezig is |
-| **Klaar voor bouw** | **wachten** | Vol = de ontwikkelaars kunnen door. Leeg = over een paar dagen zit het team zonder werk |
-| In bouw | werk | Waar de ontwikkelaars nu mee bezig zijn |
-| **Klaar voor test** | **wachten** | Vol = de tester is de flessenhals. Hier stapelt het werk zich op |
-| In test | werk | Waar de tester nu mee bezig is |
-| **Klaar voor acceptatie** | **wachten** | Vol = de PO komt niet aan accepteren toe |
+| To Do | | Wat er klaarstaat voor de iteratie |
+| In Analysis | werk | Waar de analist nu mee bezig is |
+| **Ready for Development** | **wachten** | Vol = de ontwikkelaars kunnen door. Leeg = over een paar dagen zit het team zonder werk |
+| In Progress | werk | Waar de ontwikkelaars nu mee bezig zijn |
+| **Ready for Test** | **wachten** | Vol = de tester is de flessenhals. Hier stapelt het werk zich op |
+| In Test | werk | Waar de tester nu mee bezig is |
+| **Ready for Acceptance** | **wachten** | Vol = de PO komt niet aan accepteren toe |
 | Done | | Geaccepteerd door de PO |
 
 </div>
@@ -134,10 +134,10 @@ Een paar aanvullingen die je in de praktijk kunt gebruiken:
 
 <div className="checks">
 
-- **Een stip per dag.** Zet elke ochtend een stip op elke kaart die niet af is. Een kaart met zes stippen in "klaar voor test" hoeft niemand uit te leggen. Het is ook de eenvoudigste manier om flow time te meten.
+- **Een stip per dag.** Zet elke ochtend een stip op elke kaart die niet af is. Een kaart met zes stippen in *Ready for Test* hoeft niemand uit te leggen. Het is ook de eenvoudigste manier om flow time te meten.
 - **Een geblokkeerd-markering.** Een rode sticker of vlag op een kaart die vastzit, met de datum erbij. Tel aan het eind van de iteratie hoeveel dagen kaarten geblokkeerd waren, en waarop.
 - **Een magneet of avatar per persoon.** Iedereen heeft er één of twee, en plakt die op de kaart waar hij aan werkt. Wie geen kaart heeft, zet zijn magneet in het vak **"vrij om te helpen"**. Dan is lucht geen geheim meer, maar een uitnodiging: kijk rechts op het bord waar je kunt helpen.
-- **WIP-limieten op de wachtkolommen.** Zit "klaar voor test" vol, dan begint niemand aan nieuwe bouw, maar helpt iedereen eerst testen. De SAFe®-trainingen noemen zichtbaar maken en beperken van onderhanden werk niet voor niets als eerste van de acht *flow accelerators*.
+- **WIP-limieten op de wachtkolommen.** Zit *Ready for Test* vol, dan begint niemand aan nieuwe bouw, maar helpt iedereen eerst testen. De SAFe®-trainingen noemen zichtbaar maken en beperken van onderhanden werk niet voor niets als eerste van de acht *flow accelerators*.
 
 </div>
 
@@ -148,7 +148,7 @@ Werk je met een digitaal bord, dan kan het allemaal ook: extra kolommen, een mar
 <div className="checks">
 
 - **Loop het bord van rechts naar links** in de Team Sync. Begin bij wat bijna af is: wat is er nodig om dit vandaag klaar te krijgen? Niet: wat heb jij gisteren gedaan?
-- **Stop met beginnen, begin met afmaken.** Een WIP-limiet op de kolom "in test" maakt de flessenhals zichtbaar, en dwingt anderen om te helpen in plaats van iets nieuws te starten.
+- **Stop met beginnen, begin met afmaken.** Een WIP-limiet op de kolom *In Test* maakt de flessenhals zichtbaar, en dwingt anderen om te helpen in plaats van iets nieuws te starten.
 - **Haal de tester naar voren.** Laat analist, ontwikkelaar en tester samen de acceptatiecriteria maken vóórdat er gebouwd wordt. Wat je vooraf bespreekt, hoef je achteraf niet af te keuren.
 - **Knip stories op naar functionaliteit, niet naar vak.** Eén story bevat het werk van iedereen (analyse, front-end, back-end, test) en levert iets op wat een gebruiker kan gebruiken, bijvoorbeeld "als klant wil ik mijn bestelling annuleren". Taken per vak binnen de story zijn prima. Maar een story "back-end voor X" en een story "front-end voor X" zijn geen stories: het zijn taken met een overdracht ertussen, en niemand heeft er iets aan tot alle delen klaar zijn.
 - **Maak een skills matrix.** Teamleden en hun vaardigheden, met per vak een niveau. Een simpele regel helpt: [voor elk onderdeel minstens twee mensen die het kunnen](https://scandiweb.com/blog/scrum-team-skill-matrix/). Vraag ook wie wat wil leren; dat [maakt de matrix pas echt bruikbaar](https://www.infoq.com/news/2016/12/skill-matrix-teams).
