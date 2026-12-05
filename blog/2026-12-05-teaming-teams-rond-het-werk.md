@@ -24,7 +24,7 @@ Breng het werk niet naar het team, en het team niet naar het werk. **Vorm het te
 
 ## Werk naar het team, of het team naar het werk?
 
-Je hoort het vaak in agile land: *breng het werk naar het team, niet de mensen naar het werk*. Dat was een reactie op de projectwereld. Daar werden mensen per project bij elkaar gezocht, voor 40% hier en 60% daar, en na de oplevering weer uit elkaar gehaald. Elke keer opnieuw kennismaken, elke keer opnieuw leren samenwerken.
+Je hoort het vaak in agile land: *breng het werk naar het team, niet de mensen naar het werk*. Dat was een reactie op de projectwereld. Daar werden mensen per project bij elkaar gezocht en na de oplevering weer uit elkaar gehaald. Elke keer opnieuw kennismaken, elke keer opnieuw leren samenwerken.
 
 SAFe® koos daarom expliciet voor het eerste. In de oudere versie van het framework staat het letterlijk: [door het werk naar de teams en ART's te brengen in plaats van mensen naar het werk, kun je het projectmodel grotendeels loslaten](https://v5.scaledagileframework.com/?p=3470), met langlevende teams die steeds beter worden in leveren.
 
@@ -40,7 +40,7 @@ Een team rond een applicatie heet in de literatuur een *component team*. Het hee
 - **De rest werkt aan lagere prio's.** Niet uit onwil, maar omdat er in hun eigen applicatie niets belangrijkers ligt. LeSS beschrijft precies dit: [component teams kiezen vaker makkelijk werk met minder waarde, feature teams kiezen voor de hoogste waarde](https://less.works/less/structure/feature-teams).
 - **Afhankelijkheden worden de norm.** Een feature die drie applicaties raakt, gaat langs drie teams. Op het ART-planningsbord zie je dat terug als een web van rode draadjes.
 - **Kennis zit op slot.** Na een paar jaar weet één team alles van één applicatie, en niemand anders iets. Gaat daar iemand weg, dan heb je een probleem.
-- **Het werk wordt eentonig.** Acht jaar dezelfde applicatie is voor sommigen prima. Voor veel anderen is het de reden om te vertrekken.
+- **Het werk wordt eentonig.** Een aantal jaar dezelfde applicatie is voor sommigen prima. Voor veel anderen is het de reden om te vertrekken.
 
 </div>
 
