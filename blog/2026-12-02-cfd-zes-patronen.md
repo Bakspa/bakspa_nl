@@ -147,7 +147,7 @@ Op ART-niveau werkt het hetzelfde, met features op de ART-kanban: *Funnel*, *Ana
 
 ## Tot slot
 
-Een bord vertelt je wie er druk is. Een Cumulative Flow Diagram vertelt je of het werk stroomt en waar de bottleneck zit. Het rapport zit al in Jira en Azure DevOps; je hoeft alleen te leren kijken. Een AI-tool kan hem straks voor je samenvatten, maar het gesprek over wat je eraan doet, blijft van het team. De volgende keer: hoe oud is het werk dat nu loopt?
+Een bord vertelt je wie er druk is. Een Cumulative Flow Diagram vertelt je of het werk stroomt en waar de bottleneck zit. Het rapport zit al in Jira en Azure DevOps; je hoeft alleen te leren kijken. Een AI-tool kan hem straks voor je samenvatten, maar het gesprek over wat je eraan doet, blijft van het team.
 
 Welke van de zes patronen zie jij terug in je eigen bord?
 
