@@ -1,8 +1,8 @@
 ---
-title: "Teaming: waarom jouw team aan prio 40 werkt, en hoe je teams rond het werk vormt"
+title: "Teaming: waarom in jouw ART het ene team aan prio 17 werkt en het andere aan prio 40"
 slug: teaming-teams-rond-het-werk
 date: 2026-12-05T12:00:00
-description: "Werk naar het team brengen, of het team naar het werk? In de praktijk betekent een vast team rond een applicatie vaak dat het team oppakt wat in zijn eigen applicatie zit, ook als dat prio 40 is. Teaming draait het om: binnen de waardestroom vorm je teams rond het belangrijkste werk. Wat dat vraagt, wat de SAFe®-trainingen zeggen, en hoe je begint."
+description: "Werk naar het team brengen, of het team naar het werk? In de praktijk betekent een vast team rond een applicatie vaak dat het team oppakt wat in zijn eigen applicatie zit, ook als dat prio 40 is. Bij Teaming draait het om: binnen de waardestroom vorm je teams rond het belangrijkste werk. Wat dat vraagt, wat de SAFe®-trainingen zeggen, en hoe je begint."
 image: /img/blog/teaming-teams-rond-het-werk.png
 hide_table_of_contents: true
 unlisted: true
@@ -14,11 +14,11 @@ PI Planning, de ART-backlog staat op volgorde. Bovenaan vijf features waar de Bu
 
 <!-- truncate -->
 
-Aan het eind van de PI heeft iedereen hard gewerkt. Alle teams hebben hun PI-doelen grotendeels gehaald. En toch is de helft van wat de business het belangrijkst vond, niet af. Niemand heeft iets fout gedaan. Het zit in hoe de teams gevormd zijn.
+Aan het eind van de PI heeft iedereen hard gewerkt. Alle teams hebben hun PI-doelen grotendeels gehaald. En toch is de helft van wat de business belangrijk vond, niet af. Niemand heeft iets fout gedaan. Het zit in hoe de teams gevormd zijn.
 
 <div className="citaat">
 
-Breng het werk niet naar het team, en het team niet naar het werk. Vorm het team rond het werk.
+Breng het werk niet naar het team, en het team niet naar het werk. **Vorm het team rond het werk**.
 
 </div>
 
