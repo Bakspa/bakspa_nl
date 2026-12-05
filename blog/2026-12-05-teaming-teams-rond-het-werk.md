@@ -8,7 +8,7 @@ hide_table_of_contents: true
 unlisted: true
 ---
 
-![Illustratie: links teams die elk rond een eigen applicatie zijn gevormd. Het team van applicatie X heeft prio 1, 2 en 3 op zijn bord en de rest wacht; de andere teams werken aan prio 17 en prio 40. Rechts teaming: drie teams gevormd rond prio 1, 2 en 3, die samen aan applicaties X, Y en Z bouwen. Daaronder: vorm het team rond het werk.](/img/blog/teaming-teams-rond-het-werk.png)
+![Illustratie: links teams die elk rond een eigen applicatie zijn gevormd. Het team van applicatie X heeft prio 1, 2 en 3 op zijn bord en de rest wacht; de andere teams werken aan prio 17 en prio 40. Rechts teaming: drie teams gevormd rond prio 1, 2 en 3, die samen aan applicaties X, Y en Z bouwen. Bovenaan: Teaming, vorm teams rond het werk, niet rond de applicatie. Daaronder: vorm het team rond het werk.](/img/blog/teaming-teams-rond-het-werk.png)
 
 PI Planning, de ART-backlog staat op volgorde. Bovenaan vijf features waar de Business Owners op zitten te wachten. Vier daarvan raken de betaalapplicatie. En die betaalapplicatie is van één team. Dat team pakt er twee op, meer past niet. De andere teams kijken naar hun eigen applicatie en zoeken daar het hoogste werk dat ze kunnen doen. Bij het ene team is dat prio 17, bij het andere prio 40.
 
@@ -52,7 +52,7 @@ Binnen een waardestroom of ART betekent teaming voor mij dit:
 
 <div className="checks">
 
-- **De ART is het vaste team.** De mensen, de cadans, de werkwijze, de Definition of Done en de applicaties zijn van de ART als geheel.
+- **De ART is het vaste team.** De mensen, de cadans, de werkwijze, de Definition of Done en de code zijn van de ART als geheel.
 - **Teams vorm je rond het belangrijkste werk.** Per PI kijk je welke features bovenaan staan, en welke mix van kennis daarvoor nodig is. Daar vorm je de teams omheen.
 - **Meerdere teams bouwen aan dezelfde applicaties.** Niet "team X doet applicatie X", maar "team 1 doet feature 1, in welke applicatie die ook landt".
 - **Binnen een PI blijft het team stabiel.** Teaming is geen elke week schuiven. Het natuurlijke moment om opnieuw te vormen is de PI Planning.
@@ -88,17 +88,47 @@ Daarnaast zie je in de trainingen genoeg ruimte voor teaming:
 
 Er is ook een serieus tegengeluid, en dat wil ik niet wegmoffelen. Team Topologies, waar SAFe® zelf naar verwijst, stelt dat elk stuk software van precies één team moet zijn. Andere teams mogen voorstellen doen, maar niet zelf wijzigen. De reden is *cognitive load*: een team kan maar een beperkte hoeveelheid systemen echt begrijpen. Martin Fowler noemt dat [het belangrijkste inzicht van het boek](https://martinfowler.com/bliki/TeamTopologies.html).
 
-Ik denk dat beide waar zijn. Een team kan niet alles kennen. Maar binnen één waardestroom, met een beperkt aantal applicaties en goede afspraken, kan de ART als geheel eigenaar zijn. Dan ligt de grens van eigenaarschap om de ART heen, niet om elk team.
+Ik denk dat beide waar zijn. Een team kan niet alles kennen. Maar binnen één waardestroom, met een beperkt aantal applicaties en goede afspraken, kan de ART als geheel het *bouwen* delen. Het eigenaarschap van een applicatie *in productie* hoort wel bij één vast team. Dat is het fundament team.
 
-## Meerdere teams, één applicatie: wat er dan nodig is
+## Het fundament team: wie is eigenaar als iedereen bouwt?
 
-Teaming werkt niet zonder fundament. Zonder de techniek eronder krijg je teams die elkaars code kapotmaken. Dit is wat ik minimaal zou regelen:
+DevOps heeft een heldere regel. Werner Vogels, CTO van Amazon, zei het in 2006 al: [er is geen aparte beheerafdeling, wie het bouwt, draait het ook](https://queue.acm.org/detail.cfm?id=1142065). *You build it, you run it.* Het team dat de software maakt, voelt ook de pijn als die 's nachts omvalt. Dat maakt teams zorgvuldiger.
+
+Maar wie is "you" als drie teams aan dezelfde applicatie hebben gebouwd, en de teams na de PI weer anders zijn ingedeeld? Dan gaat er om twee uur 's nachts een alarm af, en weet niemand bij wie hij moet zijn. Dat is het eerlijke nadeel van teaming, en je lost het niet op met goede bedoelingen.
+
+Mijn antwoord: **maak het bouwen gedeeld, maar het eigenaarschap in productie niet.** Elke applicatie, of een kleine groep samenhangende applicaties, heeft één vast fundament team. Dat team doet niet mee aan het schuiven per PI. Het is het vaste adres van de applicatie:
+
+<div className="checks">
+
+- **Eén adres bij incidenten.** Monitoring, alerts en de eerste lijn bij storingen komen bij het fundament team binnen. Wie een incident meldt, hoeft niet te weten welk featureteam wat heeft gebouwd.
+- **Het geheugen van de applicatie.** De mensen met de diepste kennis zitten hier. Zij reviewen wijzigingen van de featureteams, bewaken de architectuur en leggen uit. Geen poortwachter die alles zelf doet, wel het diepe been van de T.
+- **De techniek eronder.** Pipeline, testautomatisering, technische schuld en de standaarden die alle teams gebruiken.
+- **Klein, maar meebewegend.** Het fundament team is geen beheerafdeling op afstand. Het is een team binnen de ART, met dezelfde cadans en hetzelfde bord.
+
+</div>
+
+Het lijkt op wat Microsoft binnen zijn teams doet met twee crews. De ene crew bouwt features en wordt afgeschermd van storingen: [krijgt een lid toch een urgent probleem, dan geeft hij dat door aan de customer crew en gaat terug naar het featurewerk](https://learn.microsoft.com/en-us/devops/plan/building-productive-teams). De andere crew zet [de gezondheid van de live-omgeving op één](https://learn.microsoft.com/en-us/devops/plan/building-productive-teams), en werkt aan monitoring en rapportages als het rustig is. In SAFe® kun je het fundament team zien als familie van het System Team, en in Team Topologies van het platform team: een team dat de featureteams ontlast.
+
+Maar met alleen een fundament team ben je er niet. Dan wordt het alsnog "over de muur gooien", alleen nu binnen de ART. Daarom drie afspraken erbij:
+
+<div className="checks">
+
+- **Wie bouwt, ruimt mee op.** Het featureteam dat een wijziging heeft opgeleverd, blijft daar aanspreekbaar voor tot het eind van de volgende iteratie, ook als het team inmiddels anders is ingedeeld. Het fundament team vangt het incident op; het featureteam helpt het oplossen. Zo blijft *you build it, you run it* gelden voor de wijziging, ook als het niet meer voor de hele applicatie kan.
+- **Elke wijziging is herleidbaar.** Elke release is gekoppeld aan een feature en een team. Bij een incident zie je in een paar minuten wat er recent is veranderd en wie je erbij haalt. Zonder die koppeling wordt elk incident een zoektocht.
+- **Iedereen draait mee.** Laat mensen uit de featureteams rouleren door het fundament team, bijvoorbeeld een PI per jaar. Microsoft wisselt zelfs [elke week, waarbij wie het langst op een crew zit het eerst wisselt](https://learn.microsoft.com/en-us/devops/plan/building-productive-teams). Wie productie zelf heeft gevoeld, bouwt anders.
+
+</div>
+
+En na elk groot incident een korte, schuldvrije terugblik met het fundament team én het featureteam erbij. Niet om te zoeken wie het deed, maar om te zien wat de ART ervan leert.
+
+## Meerdere teams, één applicatie: wat er verder nodig is
+
+Naast het fundament team is er meer nodig. Zonder de techniek eronder krijg je teams die elkaars code kapotmaken. Dit is wat ik minimaal zou regelen:
 
 <div className="checks">
 
 - **Continuous integration en geautomatiseerde tests.** LeSS noemt dit niet voor niets een voorwaarde: [gedeeld eigenaarschap van code kan alleen als meerdere teams tegelijk op hetzelfde onderdeel continu integreren](https://less.works/less/structure/feature-teams).
 - **Eén Definition of Done en één set standaarden voor de ART.** Niet per team, want het werk van team 1 komt in dezelfde applicatie als dat van team 2.
-- **Een hoeder per applicatie.** Iemand met diepe kennis die meekijkt bij wijzigingen, reviewt en uitlegt. Geen poortwachter die alles zelf doet, wel het geheugen van de applicatie. Dit is het diepe been van de T.
 - **Kennis bewust spreiden.** Pairing en peer review, en bij een nieuwe indeling minstens één persoon in elk team die de applicatie al kent. Edmondson en Valentine noemen zulke afspraken [*scaffolds*: steigers die tijdelijke teams helpen snel samen te werken](https://www.library.hbs.edu/working-knowledge/build-scaffolds-to-improve-performance-of-temporary-teams).
 - **Een skills matrix op ART-niveau.** Wie kent welke applicatie, en wie wil wat leren? Daarmee vorm je in de PI Planning snel een team met de juiste mix.
 - **Grenzen aan de breedte.** Een waardestroom met dertig applicaties is te veel om met teaming te bedienen. Houd het overzichtelijk, of maak voor een echt complex onderdeel een vast specialistisch team.
@@ -120,8 +150,10 @@ Maar niet iedereen wil dat even graag, en dat is ook prima. De T heeft een diep 
 | Wie bepaalt wat het team doet? | De applicatie | De ART-backlog |
 | Hoe diep in de prio-lijst werk je? | Zo diep als nodig om je team vol te krijgen | Zo dicht mogelijk bij de top |
 | Afhankelijkheden | Tussen teams, op het ART-bord | Zoveel mogelijk binnen het team |
-| Eigenaarschap van code | Per team | Per ART, met een hoeder per applicatie |
-| Kennis | Diep en smal, op slot bij één team | Diep bij de hoeder, breed in de ART |
+| Eigenaarschap van code | Per team | Per ART: iedereen mag bouwen |
+| Eigenaarschap in productie | Het team van de applicatie | Het fundament team, met het bouwende team erbij |
+| Bij een incident | Je weet bij wie je moet zijn | Eén adres: het fundament team |
+| Kennis | Diep en smal, op slot bij één team | Diep in het fundament team, breed in de ART |
 | Voor de mensen | Vertrouwd, maar soms eentonig | Uitdagend, maar vraagt leren |
 
 </div>
@@ -134,9 +166,9 @@ Je hoeft niet morgen alles om te gooien. Zo zou ik het aanpakken:
 
 1. **Meet hoe diep je teams grijpen.** Leg bij de volgende PI Planning de geplande features naast de ART-backlog. Welk prio-nummer heeft het laagste werk dat elk team oppakt? Werkt een team aan prio 40 terwijl prio 3 niet gepland is, dan weet je genoeg.
 2. **Maak de ART-backlog leidend.** Teams trekken werk van bovenaf, niet uit "hun" deel van de backlog. Past het werk niet bij een team, dan is dat informatie, geen reden om iets lagers te pakken.
-3. **Begin klein.** Laat twee teams samen eigenaar worden van twee applicaties. Ze plannen apart, maar mogen in elkaars code werken, met de hoeder als vangnet.
+3. **Begin klein.** Laat twee teams samen eigenaar worden van twee applicaties. Ze plannen apart, maar mogen in elkaars code werken, met het fundament team als vangnet.
 4. **Vorm teams opnieuw bij de PI Planning.** Kijk naar de top-features, de skills matrix en wat mensen willen leren. Laat mensen zoveel mogelijk zelf kiezen, binnen de grenzen van een gezonde mix. Binnen de PI blijft de indeling staan.
-5. **Bescherm de techniek.** Investeer eerst in continuous integration, tests en gedeelde standaarden, voordat je breder gaat schuiven. Anders krijg je snelheid ten koste van kwaliteit.
+5. **Leg het fundament.** Wijs per applicatie een fundament team aan en spreek af hoe incidenten lopen, vóórdat je breder gaat schuiven. Investeer in continuous integration, tests, gedeelde standaarden en herleidbare releases. Anders krijg je snelheid ten koste van kwaliteit.
 6. **Meet het effect.** Minder afhankelijkheden op het ART-bord, een kortere flow time voor de top-features, en een prio-lijst die van boven af leegloopt. En vraag in de I&A wat mensen ervan vinden.
 
 </div>
@@ -147,7 +179,8 @@ Je hoeft niet morgen alles om te gooien. Zo zou ik het aanpakken:
 
 - **De Product Manager** houdt één ART-backlog op volgorde en bewaakt dat de top echt de top is.
 - **De RTE** faciliteert het opnieuw vormen van teams in de PI Planning, maakt afhankelijkheden zichtbaar en houdt in de gaten wanneer teams te vaak wisselen.
-- **De architect en de hoeders** bewaken de kwaliteit van de applicaties en zorgen dat kennis gedeeld wordt.
+- **De fundament teams** zijn het vaste adres van hun applicaties in productie, reviewen wijzigingen en zorgen dat kennis gedeeld wordt.
+- **De architect** bewaakt samen met de fundament teams de architectuur over de applicaties heen.
 - **De teams** kiezen mee in welk team ze gaan, committeren zich op de PI-doelen en leren van elkaar.
 - **De People Manager** kijkt naar de ontwikkeling van mensen over de teams heen: wie wil wat leren, en wie heeft juist rust nodig.
 
@@ -157,7 +190,7 @@ Je hoeft niet morgen alles om te gooien. Zo zou ik het aanpakken:
 
 Een vast team rond een applicatie voelt overzichtelijk. Iedereen weet waar hij thuishoort. Maar als de top van de backlog op één team wacht terwijl de rest aan prio 40 werkt, betaal je die overzichtelijkheid met tempo, met kennis die op slot zit, en soms met mensen die zich vervelen.
 
-Teaming betekent niet dat je elke week opnieuw begint. Het betekent dat de ART het vaste team is, en dat je binnen die ART de teams vormt rond het werk dat er het meest toe doet. Dat vraagt goede techniek, gedeelde standaarden en mensen die breder willen worden. Het levert op dat het belangrijkste werk ook echt als eerste af is.
+Teaming betekent niet dat je elke week opnieuw begint. Het betekent dat de ART het vaste team is, en dat je binnen die ART de teams vormt rond het werk dat er het meest toe doet. Dat vraagt goede techniek, gedeelde standaarden, een vast fundament team per applicatie zodat iedereen weet waar hij bij een incident moet zijn, en mensen die breder willen worden. Het levert op dat het belangrijkste werk ook echt als eerste af is.
 
 Aan welk prio-nummer werkt jouw team deze PI, en hoe hoog staat het werk dat blijft liggen?
 
@@ -185,5 +218,7 @@ In de AI-Empowered SAFe® Release Train Engineer-training gaat het over het inri
 - [Jade Rubick – A detailed look at FAST agile](https://rubick.com/fast-agile)
 - [LeSS – Feature Teams](https://less.works/less/structure/feature-teams)
 - [Martin Fowler – Team Topologies](https://martinfowler.com/bliki/TeamTopologies.html)
+- [ACM Queue – A Conversation with Werner Vogels (2006)](https://queue.acm.org/detail.cfm?id=1142065)
+- [Microsoft – Building productive teams (F-crew en C-crew)](https://learn.microsoft.com/en-us/devops/plan/building-productive-teams)
 - Amy C. Edmondson – *Teaming: How Organizations Learn, Innovate, and Compete in the Knowledge Economy* (2012)
 - Matthew Skelton en Manuel Pais – *Team Topologies* (2019)
