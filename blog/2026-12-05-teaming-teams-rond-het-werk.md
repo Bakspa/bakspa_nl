@@ -1,5 +1,5 @@
 ---
-title: "Teaming: waarom in jouw ART het ene team aan prio 17 werkt en het andere aan prio 40"
+title: "Teaming: wanneer het ene team aan prio 17 werkt en het andere aan prio 40"
 slug: teaming-teams-rond-het-werk
 date: 2026-12-05T12:00:00
 description: "Werk naar het team brengen, of het team naar het werk? In de praktijk betekent een vast team rond een applicatie vaak dat het team oppakt wat in zijn eigen applicatie zit, ook als dat prio 40 is. Bij Teaming draait het om: binnen de waardestroom vorm je teams rond het belangrijkste werk. Wat dat vraagt, wat de SAFe®-trainingen zeggen, en wie er eigenaar is als iedereen aan dezelfde applicatie bouwt."
