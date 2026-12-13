@@ -16,6 +16,14 @@ const FILTERS = [
 ];
 const isJa = (v) => v === true || v === 'ja' || v === 'Ja';
 
+
+// Anker per training, zodat blogs kunnen linken naar /#training-<naam>.
+// Voorbeeld: "AI-Empowered SAFe® Product Owner / Product Manager"
+//   -> "training-ai-empowered-safe-product-owner-product-manager"
+function trainingId(titel) {
+  return 'training-' + titel.toLowerCase().replace(/®/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
+}
+
 function Kop({eyebrow, titel, intro, as: H = 'h2'}) {
   return (
     <header className="section-head">
@@ -79,7 +87,7 @@ function Trainingen({t, lijst, onKies}) {
         </div>
         <div className="course-grid" aria-live="polite">
           {zichtbaar.map((c) => (
-            <article key={c.titel} className={'course' + (isJa(c.ai) ? ' is-ai' : '')}>
+            <article key={c.titel} id={trainingId(c.titel)} className={'course' + (isJa(c.ai) ? ' is-ai' : '')}>
               <div className="course-top">
                 <span className="tags">
                   <span className="tag">{LABELS[c.categorie] || c.categorie}</span>

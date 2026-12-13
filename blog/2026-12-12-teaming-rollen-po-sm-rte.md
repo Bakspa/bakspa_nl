@@ -5,12 +5,11 @@ date: 2026-12-12T12:00:00
 description: "Als mensen zich per PI rond het werk vormen in nieuwe of aangepaste teams, wie is dan de PO van een team? En de Scrum Master? Bij teaming hangen rollen niet meer aan een team, maar aan het werk of aan de ART. Wat dat betekent voor de PO, de Scrum Master, de RTE en de People Manager, en wie de PO is van het fundament team."
 image: /img/blog/teaming-rollen-po-sm-rte.png
 hide_table_of_contents: true
-unlisted: true
 ---
 
-![Illustratie: links een vast team met een eigen PO en Scrum Master, vastgeplakt aan één applicatie. Rechts teaming: de PO's horen bij features en schuiven mee met het werk, de Scrum Master, RTE en People Manager werken voor de hele ART, en onderaan een fundament team met een vaste kern en roulerende leden. Bovenaan: teams wisselen, rollen niet.](/img/blog/teaming-rollen-po-sm-rte.png)
+![Illustratie: links een vast team met een eigen PO en Scrum Master, vastgeplakt aan één applicatie. Rechts teaming: de PO's horen bij features en schuiven mee met het werk, de Scrum Master, RTE en People Manager werken voor de hele ART, en onderaan een fundament team met een vaste kern en roulerende leden. Bovenaan: mensen wisselen, teams vormen, rollen blijven.](/img/blog/teaming-rollen-po-sm-rte.png)
 
-Na het artikel over [teaming](/blog/teaming-teams-rond-het-werk) kreeg ik vooral één vraag: "Leuk, teams die per PI rond het werk worden gevormd. Maar wie is dan mijn PO?" Een terechte vraag. In SAFe® horen de Product Owner en de Scrum Master bij het team (lees ook eens [ART zonder scrum masters](/blog/art-zonder-scrum-masters-ai/). Als het team elke PI anders is samengesteld, wat gebeurt er dan met die rollen?
+Na het artikel over [teaming](/blog/teaming-teams-rond-het-werk) kreeg ik vooral één vraag: "Leuk, teams die per PI rond het werk worden gevormd. Maar wie is dan mijn PO?" Een terechte vraag. In SAFe® horen de Product Owner en de Scrum Master bij het team (lees ook eens [Een ART zonder Scrum Masters](/blog/art-zonder-scrum-masters-ai)). Als mensen zich elke PI in nieuwe of aangepaste teams vormen, wat gebeurt er dan met die rollen?
 
 <!-- truncate -->
 
@@ -54,7 +53,7 @@ Twee dingen om op te letten:
 
 Een beetje wel. En dat is geen slecht nieuws.
 
-De AI-Empowered POPM-training noemt vijf verantwoordelijkheden van de PO: verbinding met de klant, bijdragen aan visie en roadmap, de teambacklog beheren en op volgorde zetten, het team helpen waarde te leveren, en feedback ophalen en gebruiken. Kijk je daar met teaming naar, dan verschuift het gewicht:
+De [AI-Empowered SAFe® Product Owner / Product Manager-training](/#training-ai-empowered-safe-product-owner-product-manager) (POPM) noemt vijf verantwoordelijkheden van de PO: verbinding met de klant, bijdragen aan visie en roadmap, de teambacklog beheren en op volgorde zetten, het team helpen waarde te leveren, en feedback ophalen en gebruiken. Kijk je daar met teaming naar, dan verschuift het gewicht:
 
 <div className="checks">
 
@@ -89,7 +88,8 @@ Wat er wel bij komt: **teams beginnen vaker opnieuw.** Elke nieuwe samenstelling
 - **Goed mengen.** De mensen in de ART kiezen zelf hun team, op basis van kennis en kunde. De Scrum Master zorgt samen met de PO, de RTE en de People Manager dat er niet elke PI dezelfde groepjes ontstaan.
 
 </div>
-Belangrijk is wel dat als een ART net is gestart, dat hier veel tijd aan besteed dient te worden, maar na verloop van tijd ontstaat ook ART volwassenheid met de mensen die de ART vormen. Afspraken zijn generiek en duidelijk, dus het vormen van nieuwe teams, die snel up and running zijn zal steeds sneller gaan. Hierbij is het zorgen voor duidelijke en generieke werkafspraken, standaardisatie in de Way of Working heel belangrijk en een mooi samenspel tussen RTE en Scrum Master.
+
+Bij een ART die net gestart is, kost dit veel tijd. Maar na verloop van tijd groeit de volwassenheid van de ART, met de mensen die de ART vormen. De afspraken zijn dan duidelijk en voor iedereen hetzelfde, dus nieuwe teams zijn steeds sneller op gang. Duidelijke, generieke werkafspraken en één gestandaardiseerde Way of Working zijn daarbij heel belangrijk, net als een goed samenspel tussen RTE en Scrum Master.
 
 ## De RTE: regisseur van het teamvormen
 
@@ -102,13 +102,23 @@ De RTE krijgt er bij teaming een taak bij: het opnieuw vormen van de teams in de
 - **De spelregels voor de mix bewaken,** zodat elk team de kennis heeft die het werk vraagt.
 - **In de gaten houden hoe vaak er gewisseld wordt.** Te vaak, en teams komen nooit voorbij *storming*. Te weinig, en je hebt ongemerkt weer vaste teams rond een applicatie.
 - **De capaciteit van de fundament teams meenemen** in de PI Planning (zie hieronder).
-- **Standaardisatie en goede werkafspraken** draagt zorg voor generieke werkafspraken en Way Of Working. Hiermee is samenwerking altijd duidelijk en kunnen teams snel van start.
+- **Zorgen voor generieke werkafspraken en één Way of Working,** zodat de samenwerking altijd duidelijk is en nieuwe teams snel van start kunnen.
 
 </div>
 
-## De People Manager: het vaste anker voor de mens
+## Wie helpt mensen kiezen?
 
-Als de teams wisselen, wie houdt dan de ontwikkeling van de mensen in de gaten? Dat is de People Manager, de rol die ik in [Een ART zonder Scrum Masters](/blog/art-zonder-scrum-masters-ai) beschreef. Bij teaming wordt die rol belangrijker: wie wil wat leren, wie heeft juist even rust nodig, en wie is aan de beurt om mee te draaien in een fundament team? De People Manager kiest niet voor mensen, maar helpt ze wel kiezen.
+De mensen kiezen zelf hun team. Maar een goede keuze maak je niet alleen. Wie helpt daarbij? Ik zie drie blikken, en die horen bij verschillende rollen:
+
+<div className="checks">
+
+- **Het werk: de RTE samen met de PO's.** Welke features staan bovenaan, en welke kennis is daarvoor nodig? Zij weten wat het werk vraagt.
+- **Het team: de Scrum Master.** Is de mix goed, zitten niet steeds dezelfde mensen bij elkaar, en hoe staat het met de samenwerking? Zij zien de dynamiek in en tussen de teams.
+- **De mens: de People Manager.** Wie wil wat leren, wie heeft juist even rust nodig, en wie is aan de beurt om mee te draaien in een fundament team? De rol die ik in [Een ART zonder Scrum Masters](/blog/art-zonder-scrum-masters-ai) beschreef, kijkt verder dan één PI.
+
+</div>
+
+Moet dat dan per se de People Manager zijn, voor dat laatste? Nee. Heeft je ART geen People Manager, dan kan de Scrum Master, of de RTE samen met de PO's, dit gesprek ook voeren. Er zit zelfs een voordeel aan. Een People Manager beoordeelt vaak ook, en niet iedereen is even open over zijn wensen tegen degene die zijn beoordeling schrijft. Het belangrijkste is dat iemand het gesprek voert, en dat de drie blikken samenkomen. Geen van hen kiest voor de mensen. Ze helpen wel kiezen.
 
 ## Het fundament team: wie zit erin, en wie is de PO?
 
@@ -157,10 +167,10 @@ Wat ik niet zou doen: een PO van een featureteam het fundament team erbij laten 
 | Rol | Bij een vast team | Bij teaming |
 |---|---|---|
 | Product Owner | Hoort bij het team | Hoort bij het werk, schuift mee op basis van expertise; meer analistenwerk, de A voor accepteren blijft |
-| Scrum Master | Per team | Voor de ART; helpt nieuwe teams snel op gang |
-| RTE | Faciliteert de ART | Plus: faciliteert het teamvormen in de PI Planning en bewaakt het tempo van wisselen |
+| Scrum Master | Per team | Voor de ART; helpt nieuwe teams snel op gang en bewaakt de mix |
+| RTE | Faciliteert de ART | Plus: faciliteert het teamvormen in de PI Planning, bewaakt het tempo van wisselen en zorgt voor één Way of Working |
 | Product Manager | Ordent de ART-backlog | Hetzelfde, en de top wordt nog belangrijker: daar vormen de teams zich omheen |
-| People Manager | Ontwikkeling van mensen | Het vaste anker; helpt mensen kiezen, ook voor een periode in een fundament team |
+| People Manager | Ontwikkeling van mensen | Het vaste anker voor de mens; helpt kiezen vanuit ontwikkeling, ook voor een periode in een fundament team. Zonder People Manager kan de Scrum Master of de RTE met de PO's dit doen |
 | System Architect | Ontwerp over de teams heen | Plus: spreekt met de PM de capaciteit voor het fundament af |
 | Fundament team | Bestaat niet (elk team beheert zijn eigen applicatie) | Vaste kern plus roulerende leden; eerst zonder eigen PO, later met een technische PO |
 
@@ -180,13 +190,13 @@ Wat ik niet zou doen: een PO van een featureteam het fundament team erbij laten 
 
 ## Tot slot
 
-Teaming haalt de rollen niet weg. Het maakt ze los van één team. De PO hoort bij het werk, de Scrum Master en de RTE bij de ART, de People Manager bij de mens, en het fundament team bij de applicatie. Dat vraagt dat je de rollen bewust opnieuw beschrijft, in plaats van ze stilzwijgend mee te nemen uit de tijd van vaste teams.
+Mensen wisselen, teams vormen zich, en de rollen blijven. Teaming maakt ze alleen los van één team. De PO hoort bij het werk, de Scrum Master en de RTE bij de ART, de People Manager bij de mens, en het fundament team bij de applicatie. Dat vraagt dat je de rollen bewust opnieuw beschrijft, in plaats van ze stilzwijgend mee te nemen uit de tijd van vaste teams.
 
 Hoe is het in jouw ART: hoort de PO bij het team, of bij het werk?
 
 <Cta titel="Rollen opnieuw beschrijven in jullie ART?">
 
-In AI-Empowered SAFe® Product Owner / Product Manager gaat het over de rol van PO en PM, van feature tot geaccepteerde story. In AI-Empowered SAFe® Advanced Scrum Master staan high-performing teams en de fasen van teamvorming centraal, en in AI-Empowered SAFe® Release Train Engineer het inrichten van ART's, teams en de PI Planning. In-house of privé, met jullie eigen ART en rollen als casus.
+In [AI-Empowered SAFe® Product Owner / Product Manager](/#training-ai-empowered-safe-product-owner-product-manager) gaat het over de rol van PO en PM, van feature tot geaccepteerde story. In AI-Empowered SAFe® Advanced Scrum Master staan high-performing teams en de fasen van teamvorming centraal, en in AI-Empowered SAFe® Release Train Engineer het inrichten van ART's, teams en de PI Planning. In-house of privé, met jullie eigen ART en rollen als casus.
 
 </Cta>
 
