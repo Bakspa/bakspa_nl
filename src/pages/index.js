@@ -1,4 +1,5 @@
 import React, {useState} from 'react';
+import useBrokenLinks from '@docusaurus/useBrokenLinks';
 import Layout from '@theme/Layout';
 import Link from '@docusaurus/Link';
 import useBaseUrl from '@docusaurus/useBaseUrl';
@@ -75,6 +76,9 @@ function Hero({h}) {
 
 function Trainingen({t, lijst, onKies}) {
   const [filter, setFilter] = useState('all');
+  // Ankers per training aanmelden bij Docusaurus, zodat links als /#training-… niet als 'broken anchor' gelden.
+  const brokenLinks = useBrokenLinks();
+  lijst.forEach((c) => brokenLinks.collectAnchor(trainingId(c.titel)));
   const zichtbaar = lijst.filter((c) => filter === 'all' || (filter === 'ai' ? isJa(c.ai) : c.categorie === filter));
   return (
     <section id="trainingen" className="section">
