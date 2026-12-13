@@ -10,34 +10,34 @@ unlisted: true
 
 ![Illustratie: links een vast team met een eigen PO en Scrum Master, vastgeplakt aan één applicatie. Rechts teaming: de PO's horen bij features en schuiven mee met het werk, de Scrum Master, RTE en People Manager werken voor de hele ART, en onderaan een fundament team met een vaste kern en roulerende leden. Bovenaan: teams wisselen, rollen niet.](/img/blog/teaming-rollen-po-sm-rte.png)
 
-Na het artikel over [teaming](/blog/teaming-teams-rond-het-werk) kreeg ik vooral één vraag: "Leuk, teams die per PI rond het werk worden gevormd. Maar wie is dan mijn PO?" Een terechte vraag. In SAFe® horen de Product Owner en de Scrum Master bij het team. Als het team elke PI anders is samengesteld, wat gebeurt er dan met die rollen?
+Na het artikel over [teaming](/blog/teaming-teams-rond-het-werk) kreeg ik vooral één vraag: "Leuk, teams die per PI rond het werk worden gevormd. Maar wie is dan mijn PO?" Een terechte vraag. In SAFe® horen de Product Owner en de Scrum Master bij het team (lees ook eens [ART zonder scrum masters](/blog/art-zonder-scrum-masters-ai/). Als het team elke PI anders is samengesteld, wat gebeurt er dan met die rollen?
 
 <!-- truncate -->
 
-Mijn antwoord in één zin: de rollen blijven, maar ze hangen ergens anders aan.
+Mijn antwoord in één zin: de rollen blijven, maar ze zijn anders "opgehangen".
 
 <div className="citaat">
 
-Bij teaming hangen rollen niet meer aan een team, maar aan het werk of aan de ART.
+Bij teaming zijn rollen niet meer aan een team verbonden, maar aan het werk of aan de ART.
 
 </div>
 
-## Eerst: wat blijft er vast?
+## Eerst: wat beweegt niet?
 
-Teaming klinkt als "alles beweegt". Dat is niet zo. Er blijft genoeg vast, en juist dat maakt het wisselen mogelijk:
+Teaming klinkt als "alles beweegt". Dat is niet zo. Er blijft genoeg "vast", en juist dat maakt het wisselen mogelijk:
 
 <div className="checks">
 
 - **De ART.** Dezelfde mensen, dezelfde cadans, dezelfde Definition of Done. De ART is het vaste team.
 - **De fundament teams.** Het vaste adres van elke applicatie in productie.
 - **De People Manager.** Het vaste anker voor de mens, wat er ook met de teams gebeurt.
-- **De rollen zelf.** Er is nog steeds een PO, een Scrum Master, een RTE en een Product Manager. Alleen de koppeling aan één team verdwijnt.
+- **De rollen zelf.** Er is nog steeds een Product Owner (PO), een Scrum Master, een RTE en een Product Manager. Alleen de koppeling aan één team verdwijnt.
 
 </div>
 
 ## De PO schuift mee met het werk
 
-In een vast team is de PO de PO van dat team. Bij teaming draai ik dat om: **de PO hoort bij het werk, en schuift mee met het werk.** Welke PO bij welke feature hoort, hangt af van zijn expertise. De PO met kennis van betalen neemt de betaalfeature, de PO die het klantportaal door en door kent de portalfeature. Het team dat zich deze PI rond die feature vormt, krijgt die PO erbij.
+In een vast team is de PO de Product Owner van dat team. Bij teaming draai ik dat om: **de PO hoort bij het werk, en schuift mee met het werk.** Welke PO bij welke feature hoort, hangt af van zijn expertise. De PO met kennis van betalen neemt de betaalfeature, de PO die het klantportaal door en door kent de portalfeature. Het team dat zich deze PI rond die feature vormt, krijgt die PO erbij.
 
 Eigenlijk is de PO zo het stuk van het team dat het dichtst bij het werk blijft. De mensen wisselen, de PO komt met de feature mee.
 
@@ -89,6 +89,7 @@ Wat er wel bij komt: **teams beginnen vaker opnieuw.** Elke nieuwe samenstelling
 - **Goed mengen.** De mensen in de ART kiezen zelf hun team, op basis van kennis en kunde. De Scrum Master zorgt samen met de PO, de RTE en de People Manager dat er niet elke PI dezelfde groepjes ontstaan.
 
 </div>
+Belangrijk is wel dat als een ART net is gestart, dat hier veel tijd aan besteed dient te worden, maar na verloop van tijd ontstaat ook ART volwassenheid met de mensen die de ART vormen. Afspraken zijn generiek en duidelijk, dus het vormen van nieuwe teams, die snel up and running zijn zal steeds sneller gaan. Hierbij is het zorgen voor duidelijke en generieke werkafspraken, standaardisatie in de Way of Working heel belangrijk en een mooi samenspel tussen RTE en Scrum Master.
 
 ## De RTE: regisseur van het teamvormen
 
@@ -101,12 +102,13 @@ De RTE krijgt er bij teaming een taak bij: het opnieuw vormen van de teams in de
 - **De spelregels voor de mix bewaken,** zodat elk team de kennis heeft die het werk vraagt.
 - **In de gaten houden hoe vaak er gewisseld wordt.** Te vaak, en teams komen nooit voorbij *storming*. Te weinig, en je hebt ongemerkt weer vaste teams rond een applicatie.
 - **De capaciteit van de fundament teams meenemen** in de PI Planning (zie hieronder).
+- **Standaardisatie en goede werkafspraken** draagt zorg voor generieke werkafspraken en Way Of Working. Hiermee is samenwerking altijd duidelijk en kunnen teams snel van start.
 
 </div>
 
 ## De People Manager: het vaste anker voor de mens
 
-Als de teams wisselen, wie houdt dan de ontwikkeling van mensen in de gaten? Dat is de People Manager, de rol die ik in [Een ART zonder Scrum Masters](/blog/art-zonder-scrum-masters-ai) beschreef. Bij teaming wordt die rol belangrijker: wie wil wat leren, wie heeft juist even rust nodig, en wie is aan de beurt om mee te draaien in een fundament team? De People Manager kiest niet voor mensen, maar helpt ze wel kiezen.
+Als de teams wisselen, wie houdt dan de ontwikkeling van de mensen in de gaten? Dat is de People Manager, de rol die ik in [Een ART zonder Scrum Masters](/blog/art-zonder-scrum-masters-ai) beschreef. Bij teaming wordt die rol belangrijker: wie wil wat leren, wie heeft juist even rust nodig, en wie is aan de beurt om mee te draaien in een fundament team? De People Manager kiest niet voor mensen, maar helpt ze wel kiezen.
 
 ## Het fundament team: wie zit erin, en wie is de PO?
 
