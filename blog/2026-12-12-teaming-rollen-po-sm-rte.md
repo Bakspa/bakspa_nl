@@ -1,8 +1,8 @@
 ---
-title: "Teams wisselen, rollen niet: de PO, Scrum Master en RTE bij teaming"
+title: "Mensen wisselen, teams vormen, rollen blijven: de PO, Scrum Master en RTE bij teaming"
 slug: teaming-rollen-po-sm-rte
 date: 2026-12-12T12:00:00
-description: "Als teams zich per PI rond het werk vormen, wie is dan de PO van een team? En de Scrum Master? Bij teaming hangen rollen niet meer aan een team, maar aan het werk of aan de ART. Wat dat betekent voor de PO, de Scrum Master, de RTE en de People Manager, en wie de PO is van het fundament team."
+description: "Als mensen zich per PI rond het werk vormen in nieuwe of aangepaste teams, wie is dan de PO van een team? En de Scrum Master? Bij teaming hangen rollen niet meer aan een team, maar aan het werk of aan de ART. Wat dat betekent voor de PO, de Scrum Master, de RTE en de People Manager, en wie de PO is van het fundament team."
 image: /img/blog/teaming-rollen-po-sm-rte.png
 hide_table_of_contents: true
 unlisted: true
