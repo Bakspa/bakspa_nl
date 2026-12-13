@@ -105,7 +105,7 @@ blog:
   intro: Artikelen over SAFe®-rollen en verantwoordelijkheden, ook te volgen via LinkedIn.
   # De artikelen die op de homepage staan (houd er drie aan). Nieuw artikel? Zet het bovenaan en haal de onderste weg.
   uitgelicht:
-    - titel: "Teaming: waarom jouw team aan prio 40 werkt, en hoe je teams rond het werk vormt"
+    - titel: "Teaming: wanneer het ene team aan prio 17 werkt en het andere aan prio 40"
       categorie: Organiseren rond waarde
       tekst: Prio 1 wacht op één team, de rest werkt aan prio 40. Vorm teams rond het werk, niet rond de applicatie, met een vast fundament team als eigenaar in productie.
       link: /blog/teaming-teams-rond-het-werk
