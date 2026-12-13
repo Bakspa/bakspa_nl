@@ -143,6 +143,8 @@
 .chip.is-active { background: var(--orange); color: #18191b; border-color: var(--orange); }
 .course-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1.2rem; }
 .course { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 1.4rem; display: flex; flex-direction: column; transition: border-color .2s, background .2s, transform .2s; }
+.course { scroll-margin-top: calc(var(--ifm-navbar-height) + 1rem); }
+.course:target { border-color: var(--ifm-color-primary, #f28c28); box-shadow: 0 0 0 2px rgba(242, 140, 40, 0.45); }
 .course:hover { border-color: rgba(242, 140, 40, 0.62); background: var(--surface-hover); transform: translateY(-2px); }
 .course-top { display: flex; justify-content: space-between; margin-bottom: .8rem; font-size: .8rem; }
 .tags { display: flex; gap: .35rem; flex-wrap: wrap; }

@@ -187,7 +187,7 @@ In de AI-Empowered SAFe® Release Train Engineer-training gaat het over het inri
 
 <DeelOpLinkedIn tekst="Herkenbaar?" />
 
-*Lees ook:* [Iedereen vol ingepland, en toch niets af](/blog/plannen-met-specialisten) · [Een ART zonder Scrum Masters, maar met AI](/blog/art-zonder-scrum-masters-ai)
+*Lees ook:* [Mensen wisselen, teams vormen, rollen blijven](/blog/teaming-rollen-po-sm-rte) · [Iedereen vol ingepland, en toch niets af](/blog/plannen-met-specialisten) · [Een ART zonder Scrum Masters, maar met AI](/blog/art-zonder-scrum-masters-ai)
 
 ## Bronnen
 
