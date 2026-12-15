@@ -2,7 +2,7 @@
 title: "Eerst KOFFIE, dan advies: zes vragen waarmee je team zelf de oplossing vindt"
 slug: eerst-koffie-dan-advies
 date: 2026-12-15T12:00:00
-description: "Elke keer dat jij het antwoord geeft, leert je team wachten op jouw antwoord. KOFFIE is een geheugensteun voor coachende vragen die wél blijft plakken: Koers, Observatie, Frictie, Focus, Idee en Eerste stap. Met een voorbeeldgesprek bij het bord, en wanneer je beter géén vragen stelt."
+description: "Soms sta je te popelen om het antwoord te geven, maar dan leert je team wachten op jouw antwoord. KOFFIE is een geheugensteun voor coachende vragen die wél blijft plakken: Koers, Observatie, Frictie, Focus, Idee en Eerste stap. Met een voorbeeldgesprek bij het bord, en wanneer je beter géén vragen stelt."
 image: /img/blog/eerst-koffie-dan-advies.png
 hide_table_of_contents: true
 unlisted: true
@@ -10,7 +10,7 @@ unlisted: true
 
 ![Illustratie: zes koffiekopjes op een rij met de letters K, O, F, F, I en E. Onder elk kopje staat de betekenis met een vraag: Koers, Observatie, Frictie, Focus, Idee en Eerste stap. Daaronder: stel je vraag en neem een slok.](/img/blog/eerst-koffie-dan-advies.png)
 
-Stel: je staat met je team bij het bord. De kolom *Ready for Test* zit vol en iedereen kijkt ernaar. Jij weet al wat er moet gebeuren. Dus je zegt het. Het team knikt, het probleem is opgelost en iedereen gaat weer aan het werk.
+Stel: je staat met je team bij het (OBEYA) bord. De kolom *Ready for Test* zit vol en iedereen kijkt ernaar. Jij weet al wat er moet gebeuren. Dus je zegt het. Het team knikt, het probleem is opgelost en iedereen gaat weer aan het werk.
 
 En volgende week sta je er weer, met een andere volle kolom. Het team kijkt niet naar het bord. Het team kijkt naar jou.
 
@@ -24,7 +24,7 @@ Veel coaches werken met [GROW](https://hetnieuweteamwerken.be/tools/coaching-van
 
 Toch mis ik iets als ik met een team voor een vol bord sta. Daar draait het gesprek om wat er in de weg zit, en om wat je als eerste oppakt. In GROW kun je daar best naar vragen, maar het zijn geen eigen stappen. Dan sla je ze makkelijk over.
 
-En dan is er nog [OMA](https://www.hogeschoolrotterdam.nl/contentassets/b28e63cab88943d28a281f963ae290a6/laat-oma-thuis.pdf). "Laat OMA thuis": je oordelen, meningen en adviezen. Wie dat één keer hoort, vergeet het niet meer. Alleen vertelt OMA je vooral wat je níet moet doen. Voor wat je wél doet, bedacht ik een afkorting die net zo goed blijft plakken.
+En dan is er nog [OMA](https://www.hogeschoolrotterdam.nl/contentassets/b28e63cab88943d28a281f963ae290a6/laat-oma-thuis.pdf). "Laat OMA thuis": je Oordelen, Meningen en Adviezen. Wie dat één keer hoort, vergeet het niet meer. Alleen vertelt OMA je vooral wat je níet moet doen. Voor wat je wél doet, bedacht ik een afkorting die net zo goed blijft plakken.
 
 **Je laat OMA thuis, en je zet KOFFIE.**
 
