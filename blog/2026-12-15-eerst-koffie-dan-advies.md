@@ -5,7 +5,6 @@ date: 2026-12-15T12:00:00
 description: "Soms sta je te popelen om het antwoord te geven, maar dan leert je team wachten op jouw antwoord. KOFFIE is een geheugensteun voor coachende vragen die wél blijft plakken: Koers, Observatie, Frictie, Focus, Idee en Eerste stap. Met een voorbeeldgesprek bij het bord, en wanneer je beter géén vragen stelt."
 image: /img/blog/eerst-koffie-dan-advies.png
 hide_table_of_contents: true
-unlisted: true
 ---
 
 ![Illustratie: zes koffiekopjes op een rij met de letters K, O, F, F, I en E. Onder elk kopje staat de betekenis met een vraag: Koers, Observatie, Frictie, Focus, Idee en Eerste stap. Daaronder: stel je vraag en neem een slok.](/img/blog/eerst-koffie-dan-advies.png)

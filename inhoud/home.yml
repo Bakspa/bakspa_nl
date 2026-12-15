@@ -105,6 +105,11 @@ blog:
   intro: Artikelen over SAFe®-rollen en verantwoordelijkheden, ook te volgen via LinkedIn.
   # De artikelen die op de homepage staan (houd er drie aan). Nieuw artikel? Zet het bovenaan en haal de onderste weg.
   uitgelicht:
+    - titel: "Eerst KOFFIE, dan advies: zes vragen waarmee je team zelf de oplossing vindt"
+      categorie: Coachen met vragen
+      tekst: Geef jij steeds het antwoord, dan leert je team wachten op jou. KOFFIE is een geheugensteun met zes coachende vragen. Stel je vraag en neem een slok.
+      link: /blog/eerst-koffie-dan-advies
+      afbeelding: img/blog/eerst-koffie-dan-advies.png
     - titel: "Mensen wisselen, teams vormen, rollen blijven: de PO, Scrum Master en RTE bij teaming"
       categorie: Organiseren rond waarde
       tekst: Als teams zich per PI rond het werk vormen, wie is dan de PO? De PO schuift mee met het werk, de Scrum Master en RTE werken voor de ART, en het fundament team krijgt een vaste kern.
@@ -115,11 +120,6 @@ blog:
       tekst: Prio 1 wacht op één team, de rest werkt aan prio 40. Vorm teams rond het werk, niet rond de applicatie, met een vast fundament team als eigenaar in productie.
       link: /blog/teaming-teams-rond-het-werk
       afbeelding: img/blog/teaming-teams-rond-het-werk.png
-    - titel: "Waar loopt het vast? Zes patronen in je Cumulative Flow Diagram"
-      categorie: Flow in de praktijk
-      tekst: Je bord is een foto van vandaag, de CFD is de film. Zes patronen om bottlenecks te herkennen in het standaardrapport van Jira of Azure DevOps.
-      link: /blog/cfd-zes-patronen
-      afbeelding: img/blog/cfd-lezen-zes-patronen.png
 
 faq:
   eyebrow: Vragen
