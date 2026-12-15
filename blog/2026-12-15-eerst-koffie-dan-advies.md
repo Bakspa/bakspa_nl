@@ -105,19 +105,7 @@ Je hoeft niet altijd de hele pot leeg te drinken. Vaak zijn één of twee letter
 
 </div>
 
-Het is trouwens niet alleen iets voor Scrum Masters. Een RTE, Product Owner of People Manager kan het net zo goed gebruiken. Juist als je leidinggeeft, want dan wordt jouw mening al snel als besluit gehoord.
-
-## Wanneer je géén KOFFIE zet
-
-Vragen stellen is niet altijd het beste wat je kunt doen.
-
-<div className="checks">
-
-- **Er is brand.** Ligt productie eruit, dan help je. KOFFIE drink je bij de terugblik.
-- **Iemand mist kennis.** Wie niet weet hoe het releaseproces werkt, heeft uitleg nodig en geen coachvraag.
-- **Het besluit is al genomen.** Vraag dan niet wat het team ervan vindt alsof er nog iets te kiezen valt. Vertel het, leg uit waarom, en vraag wat het team nodig heeft om ermee verder te kunnen.
-
-</div>
+Het is trouwens niet alleen iets voor Scrum Masters. Een RTE, Product Owner of People Manager kan het net zo goed gebruiken. Juist als je leiding geeft, want dan wordt jouw mening al snel als besluit gehoord.
 
 En als iemand na de hele ronde vraagt wat jij zou doen? Geef dan gewoon antwoord. Laat OMA thuis, maar sluit haar niet op.
 
@@ -140,7 +128,7 @@ In de training [AI-Empowered SAFe® Advanced Scrum Master](/#training-ai-empower
 ## Bronnen
 
 - [Het Nieuwe Teamwerken – Coaching vanuit het GROW-model](https://hetnieuweteamwerken.be/tools/coaching-vanuit-het-grow-model)
-- [Association for Manufacturing Excellence – Toyota Kata en de vijf vragen van de Coaching Kata](https://ame.org/node/37665)
+- [Association for Manufacturing Excellence – Toyota Kata en de vijf vragen van de Coaching Kata](https://www.theleansixsigmacompany.com/nl/bibliotheek/coaching-kata/)
 - [Hogeschool Rotterdam / V&VN Magazine – Laat OMA thuis](https://www.hogeschoolrotterdam.nl/contentassets/b28e63cab88943d28a281f963ae290a6/laat-oma-thuis.pdf)
 - [Kent State University – Wait Time: Making Space for Authentic Learning](https://www.kent.edu/ctl/wait-time-making-space-authentic-learning) (over het onderzoek van Mary Budd Rowe)
 - Scaled Agile, Inc. – AI-Empowered SAFe® Advanced Scrum Master (krachtige vragen en stilte) (cursusmateriaal)
