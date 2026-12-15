@@ -20,7 +20,7 @@ Helpen voelt goed, en het is nog snel ook. Maar elke keer dat jij het antwoord g
 
 ## Goed model, lastige afkorting
 
-Coaches hebben hier al lang een antwoord op: BVTROA. De B en de V staan voor bewustzijn en verantwoordelijkheid. Dat is wat je met je vragen wilt bereiken. [TROA](https://associatievoorcoaching.com/de-dynamiek-van-coaching-troa-pijl/) is de route ernaartoe: toekomstbeeld, realiteit, opties en acties.
+Coaches hebben hier al lang een antwoord op: BVTROA. De B en de V staan voor bewustzijn en verantwoordelijkheid. Dat is wat je met je vragen wilt bereiken. TROA is de route ernaartoe: toekomstbeeld, toets aan realiteit, opties en acties.
 
 Inhoudelijk vind ik het een sterk model. Je helpt iemand eerst zien wat er speelt, en daarna zelf kiezen wat hij gaat doen. Maar probeer BVTROA maar eens terug te halen als je midden in een gesprek voor een vol bord staat. Een afkorting die je moet opzoeken, gebruik je niet.
 
@@ -54,7 +54,7 @@ Wie BVTROA kent, herkent de route:
 | BVTROA | KOFFIE |
 |---|---|
 | Toekomstbeeld | Koers |
-| Realiteit | Observatie en Frictie |
+| Toets aan realiteit | Observatie en Frictie |
 | Opties | Focus en Idee |
 | Acties | Eerste stap |
 
@@ -142,7 +142,6 @@ In de training [AI-Empowered SAFe® Advanced Scrum Master](/#training-ai-empower
 
 ## Bronnen
 
-- [Associatie voor Coaching – De dynamiek van coaching: TROA-pijl](https://associatievoorcoaching.com/de-dynamiek-van-coaching-troa-pijl/)
 - [Association for Manufacturing Excellence – Toyota Kata en de vijf vragen van de Coaching Kata](https://ame.org/node/37665)
 - [Hogeschool Rotterdam / V&VN Magazine – Laat OMA thuis](https://www.hogeschoolrotterdam.nl/contentassets/b28e63cab88943d28a281f963ae290a6/laat-oma-thuis.pdf)
 - [Kent State University – Wait Time: Making Space for Authentic Learning](https://www.kent.edu/ctl/wait-time-making-space-authentic-learning) (over het onderzoek van Mary Budd Rowe)
