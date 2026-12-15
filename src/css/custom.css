@@ -290,6 +290,7 @@
 
 /* RACI-tabel: schrijf gewoon A, R, C of I in een cel, de kleur komt vanzelf */
 .raci-tabel { overflow-x: auto; }
+.compare { overflow-x: auto; }
 .raci-tabel table { min-width: 640px; }
 .raci-tabel td, .raci-tabel th { text-align: center; }
 .raci-tabel td:first-child, .raci-tabel th:first-child { text-align: left; color: var(--text-light); font-weight: 500; }

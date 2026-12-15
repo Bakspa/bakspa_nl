@@ -44,12 +44,12 @@ Wil je geen doos op je bureau? Zet er dan zelf een op tafel.
 
 <div className="compare">
 
-| Letter | Wat je vertelt | Wat je níet zegt |
-|---|---|---|
-| **D**oel | Wat willen we allebei? En mag ik er iets over zeggen? | "Ik moet even iets kwijt." |
-| **O**bservatie | Wat heb ik gezien of gehoord? | "Je doet altijd…" |
-| **O**ngemak | Wat doet dat met mij of het team, en wat is er nodig? | "Iedereen vindt dat…" |
-| **S**tap | Welke kleine, concrete stap vraag ik je? | "Je moet gewoon meer vertrouwen geven." |
+| Letter | Wat je vertelt | Wat je níet zegt | Wat je wél kunt zeggen |
+|---|---|---|---|
+| **D**oel | Wat willen we allebei? En mag ik er iets over zeggen? | "Ik moet even iets kwijt." | "We willen allebei dat de release goed gaat. Mag ik iets teruggeven?" |
+| **O**bservatie | Wat heb ik gezien of gehoord? | "Je doet altijd…" | "In de laatste twee overleggen is de planning veranderd." |
+| **O**ngemak | Wat doet dat met mij of het team, en wat is er nodig? | "Iedereen vindt dat…" | "Ik vind dat lastig, want ik wil weten waar ik op kan bouwen." |
+| **S**tap | Welke kleine, concrete stap vraag ik je? | "Je moet gewoon meer vertrouwen geven." | "Wil je een wijziging voortaan eerst even met mij bespreken?" |
 
 </div>
 
