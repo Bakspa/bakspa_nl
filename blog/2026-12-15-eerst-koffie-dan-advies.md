@@ -59,7 +59,7 @@ Wie GROW kent, herkent de route:
 
 </div>
 
-Het verschil zit in de twee F'en: wat zit er in de weg, en welk obstakel komt eerst? In mijn ogen lopen teams namelijk vaker vast op te veel tegelijk dan op te weinig ideeën. Helemaal nieuw is dat niet: je vindt het terug in de [vijf vragen van de Coaching Kata](https://ame.org/node/37665) van Toyota Kata.
+Het verschil zit in de twee F'en: wat zit er in de weg, en welk obstakel komt eerst? In mijn ogen lopen teams namelijk vaker vast op te veel tegelijk dan op te weinig ideeën. Helemaal nieuw is dat niet: je vindt het terug in de [vijf vragen van de Coaching Kata](https://www.theleansixsigmacompany.com/nl/bibliotheek/coaching-kata/) van Toyota Kata.
 
 ## Hetzelfde bord, nu met KOFFIE
 
