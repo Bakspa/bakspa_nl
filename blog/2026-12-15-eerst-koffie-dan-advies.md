@@ -18,13 +18,13 @@ En volgende week sta je er weer, met een andere volle kolom. Het team kijkt niet
 
 Helpen voelt goed, en het is nog snel ook. Maar elke keer dat jij het antwoord geeft, leert je team vooral één ding: wachten op jouw antwoord.
 
-## Goed model, lastige afkorting
+## GROW is een goed begin
 
-Coaches hebben hier al lang een antwoord op: BVTROA. De B en de V staan voor bewustzijn en verantwoordelijkheid. Dat is wat je met je vragen wilt bereiken. TROA is de route ernaartoe: toekomstbeeld, toets aan realiteit, opties en acties.
+Veel coaches werken met [GROW](https://hetnieuweteamwerken.be/tools/coaching-vanuit-het-grow-model): Goal, Reality, Options en Will. Waar wil je naartoe, waar sta je nu, wat zijn je mogelijkheden en wat ga je doen? Een sterk model. Je helpt iemand eerst zien wat er speelt, en daarna zelf kiezen.
 
-Inhoudelijk vind ik het een sterk model. Je helpt iemand eerst zien wat er speelt, en daarna zelf kiezen wat hij gaat doen. Maar probeer BVTROA maar eens terug te halen als je midden in een gesprek voor een vol bord staat. Een afkorting die je moet opzoeken, gebruik je niet.
+Toch mis ik iets als ik met een team voor een vol bord sta. Daar draait het gesprek om wat er in de weg zit, en om wat je als eerste oppakt. In GROW kun je daar best naar vragen, maar het zijn geen eigen stappen. Dan sla je ze makkelijk over.
 
-Dat het ook anders kan, bewijst [OMA](https://www.hogeschoolrotterdam.nl/contentassets/b28e63cab88943d28a281f963ae290a6/laat-oma-thuis.pdf). "Laat OMA thuis": je oordelen, meningen en adviezen. Wie dat één keer hoort, vergeet het niet meer. Alleen vertelt OMA je vooral wat je níet moet doen. Voor wat je wél doet, bedacht ik een afkorting die net zo goed blijft plakken.
+En dan is er nog [OMA](https://www.hogeschoolrotterdam.nl/contentassets/b28e63cab88943d28a281f963ae290a6/laat-oma-thuis.pdf). "Laat OMA thuis": je oordelen, meningen en adviezen. Wie dat één keer hoort, vergeet het niet meer. Alleen vertelt OMA je vooral wat je níet moet doen. Voor wat je wél doet, bedacht ik een afkorting die net zo goed blijft plakken.
 
 **Je laat OMA thuis, en je zet KOFFIE.**
 
@@ -47,22 +47,20 @@ De volgorde helpt je. De meeste gesprekken beginnen bij de I: iemand roept een i
 
 De lastigste vraag is die bij de I. "Heb je al aan extra testers gedacht?" klinkt als een vraag, maar het is een advies met een vraagteken erachter. OMA is dan via de achterdeur toch weer binnen.
 
-Wie BVTROA kent, herkent de route:
+Wie GROW kent, herkent de route:
 
 <div className="compare">
 
-| BVTROA | KOFFIE |
+| GROW | KOFFIE |
 |---|---|
-| Toekomstbeeld | Koers |
-| Toets aan realiteit | Observatie en Frictie |
-| Opties | Focus en Idee |
-| Acties | Eerste stap |
+| Goal | Koers |
+| Reality | Observatie en Frictie |
+| Options | Focus en Idee |
+| Will | Eerste stap |
 
 </div>
 
-En de B en de V? Die zijn geen stap, maar het resultaat. De eerste letters maken het team bewust van wat er speelt. Bij de laatste neemt het zelf de verantwoordelijkheid.
-
-Ik heb twee dingen toegevoegd: wat er in de weg zit, en welk obstakel eerst komt. In mijn ogen lopen teams namelijk vaker vast op te veel tegelijk dan op te weinig ideeën. Ook dat is niet helemaal nieuw: je vindt het terug in de [vijf vragen van de Coaching Kata](https://ame.org/node/37665) van Toyota Kata.
+Het verschil zit in de twee F'en: wat zit er in de weg, en welk obstakel komt eerst? In mijn ogen lopen teams namelijk vaker vast op te veel tegelijk dan op te weinig ideeën. Helemaal nieuw is dat niet: je vindt het terug in de [vijf vragen van de Coaching Kata](https://ame.org/node/37665) van Toyota Kata.
 
 ## Hetzelfde bord, nu met KOFFIE
 
@@ -142,6 +140,7 @@ In de training [AI-Empowered SAFe® Advanced Scrum Master](/#training-ai-empower
 
 ## Bronnen
 
+- [Het Nieuwe Teamwerken – Coaching vanuit het GROW-model](https://hetnieuweteamwerken.be/tools/coaching-vanuit-het-grow-model)
 - [Association for Manufacturing Excellence – Toyota Kata en de vijf vragen van de Coaching Kata](https://ame.org/node/37665)
 - [Hogeschool Rotterdam / V&VN Magazine – Laat OMA thuis](https://www.hogeschoolrotterdam.nl/contentassets/b28e63cab88943d28a281f963ae290a6/laat-oma-thuis.pdf)
 - [Kent State University – Wait Time: Making Space for Authentic Learning](https://www.kent.edu/ctl/wait-time-making-space-authentic-learning) (over het onderzoek van Mary Budd Rowe)
