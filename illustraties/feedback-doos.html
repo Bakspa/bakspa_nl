@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  body { width: 1200px; height: 627px; background: #18191b; font-family: Inter, sans-serif; color: #c9c9c9; overflow: hidden; position: relative; }
+  .glow { position: absolute; left: 20px; top: 190px; width: 560px; height: 560px; border-radius: 50%; background: radial-gradient(circle, rgba(242,140,40,.16), transparent 62%); }
+  .bar { position: absolute; left: 0; right: 0; bottom: 0; height: 10px; background: #f28c28; }
+  .logo { position: absolute; left: 64px; top: 48px; height: 46px; }
+  .eyebrow { position: absolute; left: 64px; top: 124px; color: #f28c28; font-weight: 600; font-size: 17px; letter-spacing: .14em; text-transform: uppercase; }
+  h1 { position: absolute; left: 64px; top: 152px; width: 1080px; color: #fff; font-size: 48px; line-height: 1.1; letter-spacing: -.025em; font-weight: 700; }
+  h1 span { color: #f28c28; }
+  .doos { position: absolute; left: 64px; top: 276px; }
+  .lijst { position: absolute; left: 600px; top: 298px; width: 540px; display: grid; gap: 17px; }
+  .r { display: grid; grid-template-columns: 170px 1fr; align-items: baseline; border-bottom: 1px solid #303236; padding-bottom: 15px; }
+  .r:last-child { border: 0; }
+  .w { color: #fff; font-size: 25px; font-weight: 700; }
+  .w b { color: #f28c28; font-weight: 800; }
+  .q { font-size: 20px; }
+</style></head>
+<body>
+  <div class="glow"></div>
+  <img class="logo" src="bakspa-logo-light.png">
+  <div class="eyebrow">Feedback geven</div>
+  <h1>Feedback geven aan je baas?<br><span>Zet zelf de DOOS op tafel</span></h1>
+  <svg class="doos" width="470" height="330" viewBox="0 0 470 330">
+    <path d="M85 138 L385 138 L372 178 L98 178 Z" fill="#7a4312"/>
+    <g font-family="Inter" font-weight="800" font-size="56" text-anchor="middle" fill="#18191b">
+      <g transform="rotate(-9 130 110)"><rect x="92" y="30" width="76" height="170" rx="8" fill="#e8e6e1"/><text x="130" y="98">D</text></g>
+      <g transform="rotate(-3 200 110)"><rect x="162" y="14" width="76" height="180" rx="8" fill="#fff"/><text x="200" y="82">O</text></g>
+      <g transform="rotate(4 272 110)"><rect x="234" y="18" width="76" height="180" rx="8" fill="#e8e6e1"/><text x="272" y="86">O</text></g>
+      <g transform="rotate(10 342 110)"><rect x="304" y="34" width="76" height="170" rx="8" fill="#fff"/><text x="342" y="102">S</text></g>
+    </g>
+    <path d="M85 152 L24 184 L44 206 L85 186 Z" fill="#d97a1c"/>
+    <path d="M385 152 L446 184 L426 206 L385 186 Z" fill="#d97a1c"/>
+    <path d="M85 152 H385 V306 a8 8 0 0 1 -8 8 H93 a8 8 0 0 1 -8 -8 Z" fill="#f28c28"/>
+    <rect x="203" y="152" width="64" height="162" fill="#f5a14f"/>
+    <rect x="112" y="268" width="62" height="10" rx="5" fill="#c86509"/><rect x="112" y="286" width="40" height="10" rx="5" fill="#c86509"/>
+  </svg>
+  <div class="lijst">
+    <div class="r"><div class="w"><b>D</b>oel</div><div class="q">Wat willen we allebei?</div></div>
+    <div class="r"><div class="w"><b>O</b>bservatie</div><div class="q">Wat heb ik gezien?</div></div>
+    <div class="r"><div class="w"><b>O</b>ngemak</div><div class="q">Wat doet het, en wat is er nodig?</div></div>
+    <div class="r"><div class="w"><b>S</b>tap</div><div class="q">Wat vraag ik je?</div></div>
+  </div>
+  <div class="bar"></div>
+</body></html>
