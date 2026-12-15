@@ -123,7 +123,7 @@ In de training [AI-Empowered SAFe® Advanced Scrum Master](/#training-ai-empower
 
 <DeelOpLinkedIn tekst="Nuttig?" />
 
-*Lees ook:* [Een ART zonder Scrum Masters, maar met AI](/blog/art-zonder-scrum-masters-ai) · [Waar loopt het vast? Zes patronen in je Cumulative Flow Diagram](/blog/cfd-zes-patronen) · [Iedereen vol ingepland, en toch niets af](/blog/plannen-met-specialisten)
+*Lees ook:* [Feedback geven aan je baas? Zet zelf de DOOS op tafel](/blog/feedback-aan-je-leidinggevende) · [Een ART zonder Scrum Masters, maar met AI](/blog/art-zonder-scrum-masters-ai) · [Waar loopt het vast? Zes patronen in je Cumulative Flow Diagram](/blog/cfd-zes-patronen) · [Iedereen vol ingepland, en toch niets af](/blog/plannen-met-specialisten)
 
 ## Bronnen
 

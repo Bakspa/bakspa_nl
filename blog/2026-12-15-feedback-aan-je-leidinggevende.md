@@ -5,7 +5,6 @@ date: 2026-12-15T16:00:00
 description: "Een collega feedback geven lukt meestal wel. Maar hoe zeg je het tegen iemand die over je contract gaat? Met DOOS (Doel, Observatie, Ongemak en Stap), gebaseerd op Nonviolent Communication, breng je het eerlijk én verstandig. Met een voorbeeldgesprek, en wanneer je het beter niet zo doet."
 image: /img/blog/feedback-aan-je-leidinggevende.png
 hide_table_of_contents: true
-unlisted: true
 ---
 
 ![Illustratie: een open kartonnen doos waar vier kaarten uit steken met de letters D, O, O en S. Ernaast de betekenis: Doel, wat willen we allebei? Observatie, wat heb ik gezien? Ongemak, wat doet het en wat is er nodig? Stap, wat vraag ik je?](/img/blog/feedback-aan-je-leidinggevende.png)
