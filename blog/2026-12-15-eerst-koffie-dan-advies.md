@@ -9,7 +9,7 @@ hide_table_of_contents: true
 
 ![Illustratie: zes koffiekopjes op een rij met de letters K, O, F, F, I en E. Onder elk kopje staat de betekenis met een vraag: Koers, Observatie, Frictie, Focus, Idee en Eerste stap. Daaronder: stel je vraag en neem een slok.](/img/blog/eerst-koffie-dan-advies.png)
 
-Stel: je staat met je team bij het (OBEYA) bord. De kolom *Ready for Test* zit vol en iedereen kijkt ernaar. Jij weet al wat er moet gebeuren. Dus je zegt het. Het team knikt, het probleem is opgelost en iedereen gaat weer aan het werk.
+Stel: je staat met je team bij het bord. De kolom *Ready for Test* zit vol en iedereen kijkt ernaar. Jij weet al wat er moet gebeuren. Dus je zegt het. Het team knikt, het probleem is opgelost en iedereen gaat weer aan het werk.
 
 En volgende week sta je er weer, met een andere volle kolom. Het team kijkt niet naar het bord. Het team kijkt naar jou.
 
