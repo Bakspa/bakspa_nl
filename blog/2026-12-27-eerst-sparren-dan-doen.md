@@ -5,7 +5,6 @@ date: 2026-12-27T12:00:00
 description: "\"Leg het dan gewoon op\", hoor je als RTE weleens. Waarom opleggen in een Agile omgeving averechts werkt, en hoe je met een eigen voorstel, een goed gesprek en een helder besluit mensen meekrijgt."
 image: /img/blog/eerst-sparren-dan-doen.png
 hide_table_of_contents: true
-unlisted: true
 ---
 
 ![Illustratie: een uitgewerkt voorstel met de vraag "Wat vind jij ervan?" en twee reacties: "Ja, en als we…" en "Heb je hieraan gedacht?". Ernaast vier stappen: Voorstel, dit heeft mijn voorkeur. Bezinktijd, laat het even bezinken. Besluit, dit gaan we doen en dit is waarom. Afspraak, een PI vasthouden en dan samen kijken.](/img/blog/eerst-sparren-dan-doen.png)

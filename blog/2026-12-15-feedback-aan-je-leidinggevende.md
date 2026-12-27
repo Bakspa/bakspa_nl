@@ -123,7 +123,7 @@ In de micro-credential [Advanced Facilitator: Conflict and Collaboration](/#trai
 
 <DeelOpLinkedIn tekst="Herkenbaar?" />
 
-*Lees ook:* [Eerst KOFFIE, dan advies](/blog/eerst-koffie-dan-advies) · [Een ART zonder Scrum Masters, maar met AI](/blog/art-zonder-scrum-masters-ai) · [Wie doet wat? PM, PO, RTE en SM in één RACI](/blog/raci-pm-po-rte-sm)
+*Lees ook:* [Eerst sparren, dan doen](/blog/eerst-sparren-dan-doen) · [Eerst KOFFIE, dan advies](/blog/eerst-koffie-dan-advies) · [Een ART zonder Scrum Masters, maar met AI](/blog/art-zonder-scrum-masters-ai) · [Wie doet wat? PM, PO, RTE en SM in één RACI](/blog/raci-pm-po-rte-sm)
 
 ## Bronnen
 

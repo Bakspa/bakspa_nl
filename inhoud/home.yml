@@ -105,6 +105,11 @@ blog:
   intro: Artikelen over SAFe®-rollen en verantwoordelijkheden, ook te volgen via LinkedIn.
   # De artikelen die op de homepage staan (houd er drie aan). Nieuw artikel? Zet het bovenaan en haal de onderste weg.
   uitgelicht:
+    - titel: "Eerst sparren, dan doen: dienend leiderschap is de kracht van een RTE"
+      categorie: Dienend leiderschap
+      tekst: Opleggen geeft een snelle start, maar samen gekozen blijft langer staan. Hoe je met een eigen voorstel, een goed gesprek en een helder besluit mensen meekrijgt.
+      link: /blog/eerst-sparren-dan-doen
+      afbeelding: img/blog/eerst-sparren-dan-doen.png
     - titel: "Feedback geven aan je baas? Zet zelf de DOOS op tafel"
       categorie: Lastige gesprekken
       tekst: Hoe zeg je het tegen iemand die over je contract gaat? Met DOOS breng je feedback eerlijk én verstandig, met voorbeeldzinnen die je morgen kunt gebruiken.
@@ -115,11 +120,6 @@ blog:
       tekst: Geef jij steeds het antwoord, dan leert je team wachten op jou. KOFFIE is een geheugensteun met zes coachende vragen. Stel je vraag en neem een slok.
       link: /blog/eerst-koffie-dan-advies
       afbeelding: img/blog/eerst-koffie-dan-advies.png
-    - titel: "Mensen wisselen, teams vormen, rollen blijven: de PO, Scrum Master en RTE bij teaming"
-      categorie: Organiseren rond waarde
-      tekst: Als teams zich per PI rond het werk vormen, wie is dan de PO? De PO schuift mee met het werk, de Scrum Master en RTE werken voor de ART, en het fundament team krijgt een vaste kern.
-      link: /blog/teaming-rollen-po-sm-rte
-      afbeelding: img/blog/teaming-rollen-po-sm-rte.png
 
 faq:
   eyebrow: Vragen
