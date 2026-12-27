@@ -7,7 +7,7 @@ image: /img/blog/eerst-sparren-dan-doen.png
 hide_table_of_contents: true
 ---
 
-![Illustratie: een uitgewerkt voorstel met de vraag "Wat vind jij ervan?" en twee reacties: "Ja, en als we…" en "Heb je hieraan gedacht?". Ernaast vier stappen: Voorstel, dit heeft mijn voorkeur. Bezinktijd, laat het even bezinken. Besluit, dit gaan we doen en dit is waarom. Afspraak, een PI vasthouden en dan samen kijken.](/img/blog/eerst-sparren-dan-doen.png)
+![Illustratie: een uitgewerkt voorstel met de vraag "Wat vind jij ervan?" en twee reacties: "Ja, en als we…" en "Heb je hieraan gedacht?". Ernaast vier stappen: IDEA, dit heeft mijn voorkeur. TALK, wat vind jij ervan? ADAPT, laten bezinken en bijstellen. ACT, dit gaan we doen, en waarom.](/img/blog/eerst-sparren-dan-doen.png)
 
 "Jij bepaalt toch hoe er gewerkt wordt? Leg het dan gewoon op."
 
@@ -49,24 +49,26 @@ Sommige mensen zeggen: "Zeg maar hoe we het moeten doen, dan doen we het zo. En 
 
 Raakt een verandering de hele ART, dan neem ik liever iets meer tijd. Ik denk erover na en leg het aan een paar mensen voor. Mijn doel is stabiliteit: een Way of Working waar teams op kunnen bouwen, en die niet elke maand verandert.
 
-Intussen wil ik wel actie. Te lang stilstaan om na te denken helpt ook niemand. Dat blijft soms balanceren, en juist daar helpt het gesprek bij.
+Intussen wil ik wel actie. Te lang stilstaan om na te denken helpt ook niemand. Een goed gesprek met een duidelijk eind helpt daarbij.
 
 ## Zo houd ik er vaart in
 
 Sparren en besluiten horen bij elkaar. Kim en Mauborgne noemen dat *fair process*: [betrek mensen, leg het besluit uit en maak duidelijk wat je daarna van elkaar verwacht](https://agile-od.com/mmdojo/11684/coaching-fair-process-to-the-impatient-leader). Iedereen is gehoord, ook wie zelf iets anders had gekozen.
 
-In gewone zinnen klinkt dat zo:
+Zelf houd ik het bij vier woorden: **IDEA, TALK, ADAPT, ACT.** In gewone zinnen klinkt dat zo:
 
 <div className="checks">
 
-- **Het voorstel:** "Ik heb iets uitgewerkt en dit heeft mijn voorkeur. Wat zie ik over het hoofd?"
-- **De bezinktijd:** "Laat het even bezinken. Donderdag kiezen we."
-- **Het besluit:** "Dit gaan we doen, en dit is waarom."
-- **De afspraak:** "We houden dit een PI vast en kijken er dan samen naar."
+- **IDEA:** "Ik heb iets uitgewerkt en dit heeft mijn voorkeur."
+- **TALK:** "Wat vind jij ervan? Wat zie ik over het hoofd?"
+- **ADAPT:** "Laat het even bezinken. Ik verwerk wat jullie zeiden, en donderdag kiezen we."
+- **ACT:** "Dit gaan we doen, en dit is waarom. We houden het een PI vast en kijken er dan samen naar."
 
 </div>
 
-Zo'n afspraak is van ons allemaal. Daardoor kunnen we elkaar er ook makkelijk op aanspreken.
+Het blijft balanceren tussen die vier. Blijf je hangen in TALK, dan gebeurt er niets. Sla je TALK en ADAPT over, dan sta je er bij ACT alleen voor.
+
+Wat we zo afspreken, is van ons allemaal. Daardoor kunnen we elkaar er ook makkelijk op aanspreken.
 
 ## Stevig staan kan ook rustig
 
