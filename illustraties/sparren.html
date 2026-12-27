@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  body { width: 1200px; height: 627px; background: #18191b; font-family: Inter, sans-serif; color: #c9c9c9; overflow: hidden; position: relative; }
+  .glow { position: absolute; left: 20px; top: 190px; width: 560px; height: 560px; border-radius: 50%; background: radial-gradient(circle, rgba(242,140,40,.16), transparent 62%); }
+  .bar { position: absolute; left: 0; right: 0; bottom: 0; height: 10px; background: #f28c28; }
+  .logo { position: absolute; left: 64px; top: 48px; height: 46px; }
+  .eyebrow { position: absolute; left: 64px; top: 124px; color: #f28c28; font-weight: 600; font-size: 17px; letter-spacing: .14em; text-transform: uppercase; }
+  h1 { position: absolute; left: 64px; top: 152px; width: 1080px; color: #fff; font-size: 48px; line-height: 1.1; letter-spacing: -.025em; font-weight: 700; }
+  h1 span { color: #f28c28; }
+  .beeld { position: absolute; left: 64px; top: 284px; }
+  .lijst { position: absolute; left: 620px; top: 298px; width: 520px; display: grid; gap: 17px; }
+  .r { display: grid; grid-template-columns: 160px 1fr; align-items: baseline; border-bottom: 1px solid #303236; padding-bottom: 15px; }
+  .r:last-child { border: 0; }
+  .w { color: #fff; font-size: 25px; font-weight: 700; }
+  .q { font-size: 20px; }
+</style></head>
+<body>
+  <div class="glow"></div>
+  <img class="logo" src="bakspa-logo-light.png">
+  <div class="eyebrow">Dienend leiderschap</div>
+  <h1>Eerst sparren, dan doen<br><span>De kracht van een RTE</span></h1>
+  <svg class="beeld" width="510" height="320" viewBox="0 0 510 320" font-family="Inter">
+    <!-- het uitgewerkte voorstel -->
+    <g transform="rotate(-4 120 160)">
+      <rect x="20" y="24" width="200" height="262" rx="12" fill="#fff"/>
+      <text x="42" y="64" font-size="20" font-weight="700" fill="#18191b">Voorstel</text>
+      <rect x="42" y="84" width="150" height="10" rx="5" fill="#cfccc5"/>
+      <rect x="42" y="106" width="126" height="10" rx="5" fill="#cfccc5"/>
+      <rect x="42" y="128" width="142" height="10" rx="5" fill="#cfccc5"/>
+      <rect x="42" y="226" width="150" height="10" rx="5" fill="#cfccc5"/>
+      <rect x="42" y="248" width="96" height="10" rx="5" fill="#cfccc5"/>
+    </g>
+    <!-- de vraag -->
+    <path d="M150 22 H446 a16 16 0 0 1 16 16 V82 a16 16 0 0 1 -16 16 H196 L166 122 V98 H150 a16 16 0 0 1 -16 -16 V38 a16 16 0 0 1 16 -16 Z" fill="#f28c28"/>
+    <text x="298" y="69" font-size="25" font-weight="700" fill="#18191b" text-anchor="middle">Wat vind jij ervan?</text>
+    <!-- de reacties -->
+    <path d="M246 134 H474 a14 14 0 0 1 14 14 V184 a14 14 0 0 1 -14 14 H466 V218 L438 198 H246 a14 14 0 0 1 -14 -14 V148 a14 14 0 0 1 14 -14 Z" fill="#303236"/>
+    <text x="360" y="173" font-size="20" font-weight="600" fill="#fff" text-anchor="middle">Ja, en als we…</text>
+    <path d="M176 230 H444 a14 14 0 0 1 14 14 V280 a14 14 0 0 1 -14 14 H436 V314 L408 294 H176 a14 14 0 0 1 -14 -14 V244 a14 14 0 0 1 14 -14 Z" fill="#303236"/>
+    <text x="310" y="269" font-size="20" font-weight="600" fill="#fff" text-anchor="middle">Heb je hieraan gedacht?</text>
+  </svg>
+  <div class="lijst">
+    <div class="r"><div class="w">Voorstel</div><div class="q">Dit heeft mijn voorkeur</div></div>
+    <div class="r"><div class="w">Bezinktijd</div><div class="q">Laat het even bezinken</div></div>
+    <div class="r"><div class="w">Besluit</div><div class="q">Dit gaan we doen, en waarom</div></div>
+    <div class="r"><div class="w">Afspraak</div><div class="q">Een PI vasthouden, dan samen kijken</div></div>
+  </div>
+  <div class="bar"></div>
+</body></html>
