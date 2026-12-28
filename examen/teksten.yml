@@ -55,7 +55,7 @@ examen:
       - Sneltoetsen ← waar · → niet waar (of J / N)
       - Elke keer andere stellingen, tot je ze allemaal gezien hebt
     privacy: "Anoniem: ik sla geen naam, e-mailadres of IP-adres op. Je browser onthoudt alleen welke stellingen je al zag."
-    disclaimer: "Dit is een oefentoets van Bakspa met eigen stellingen. Het is geen officieel examen en geen examenvraag van Scaled Agile, Inc."
+    disclaimer: "Dit is een oefentoets van BakSpa met eigen stellingen. Het is geen officieel examen en geen examenvraag van Scaled Agile, Inc."
     kies_rol: Kies je rol
     binnenkort: binnenkort
     start: Start het examen
@@ -96,7 +96,7 @@ examen:
       - Shortcuts ← true · → false (or T / F)
       - Different statements every time, until you've seen them all
     privacy: "Anonymous: I don't store your name, email address or IP address. Your browser only remembers which statements you've seen."
-    disclaimer: "This is a Bakspa practice test with original statements. It is not an official exam and contains no Scaled Agile, Inc. exam questions."
+    disclaimer: "This is a BakSpa practice test with original statements. It is not an official exam and contains no Scaled Agile, Inc. exam questions."
     kies_rol: Choose your role
     binnenkort: coming soon
     start: Start the exam

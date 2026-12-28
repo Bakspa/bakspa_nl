@@ -1,0 +1,101 @@
+# Teksten van de trainingspagina (bakspa.nl/trainingen/). De trainingen zelf staan in trainingen.yml.
+#
+# Zo pas je iets aan:
+# - Verander alleen de tekst achter de dubbele punt of na het streepje.
+# - Laat de inspringing (spaties vooraan) en de woorden vóór de dubbele punt staan.
+# - In teksten mag je **vet**, *cursief* en [een link](https://voorbeeld.nl) gebruiken.
+# - Bevat een tekst een dubbele punt, zet de hele tekst dan tussen aanhalingstekens.
+
+seo:
+  titel: SAFe® trainingen, in-house en privé
+  beschrijving: Officiële SAFe®-trainingen op maat, in-house of privé, van iemand die zelf als Release Train Engineer en consultant werkt.
+
+kop:
+  eyebrow: SAFe® Training & Development
+  titel: SAFe® leren van iemand die er *zelf mee werkt*
+  alineas:
+    - Een training krijgt pas waarde als je het geleerde kunt toepassen. Daarom combineer ik de officiële SAFe®-trainingen met mijn praktijkervaring als Release Train Engineer, Scrum Master en consultant.
+    - Geen theorie om de theorie, maar herkenbare situaties en concrete handvatten voor de dagelijkse praktijk.
+  knop: Bekijk het aanbod
+  knop_link: "/trainingen/#trainingen"
+  knop_tweede: Doe het gratis oefenexamen
+  knop_tweede_link: /oefenexamen/
+
+aanbod:
+  eyebrow: Aanbod
+  titel: Welke training past bij jullie?
+  intro: "Ik geef de nieuwste versies, waarin AI per rol een vast onderdeel is geworden: hoe zet je AI verantwoord in als versneller van je werk? Filter op rol of doelgroep. Elke training kan in het Nederlands of Engels, op locatie of online."
+  noot: Duur is indicatief en kan per versie van de training verschillen. Staat je training er niet tussen? [Vraag het gerust.](/contact/)
+
+secties:
+  - eyebrow: Meer dan een certificaat
+    titel: De vragen die in mijn trainingen op tafel komen
+    punten:
+      - Hoe pas je SAFe® toe binnen jullie organisatie?
+      - Hoe verbeter je de samenwerking tussen teams?
+      - Hoe maak je PI Planning echt effectief?
+      - Hoe voorkom je dat Agile extra bureaucratie veroorzaakt?
+      - Hoe vertaal je theorie naar concrete verbeteringen?
+    slot: De beste training is niet die met de meeste theorie, maar die waarmee je morgen beter werkt.
+  - eyebrow: Workshops
+    titel: Liever één onderwerp uitdiepen?
+    alineas:
+      - Naast trainingen geef ik gerichte workshops en begeleiding.
+    punten:
+      - PI Planning en de ontwikkeling van je ART
+      - Rollen en verantwoordelijkheden
+      - Agile volwassenheid
+      - Flow en continue verbetering
+      - Samenwerking tussen business en IT
+
+vormen:
+  eyebrow: Vormen
+  titel: In-house of privé, jij kiest
+  blokken:
+    - titel: In-house training
+      tekst: Voor een team, een Agile Release Train of een groep leidinggevenden binnen één organisatie.
+      punten:
+        - Bij jullie op locatie, op een eigen trainingslocatie of online
+        - Oefeningen met jullie eigen backlog, ART en uitdagingen
+        - Ideaal vlak vóór een eerste PI Planning
+        - Vaste prijs per groep, veel voordeliger dan bij andere bedrijven
+        - "Optioneel: begeleiding van de eerste PI Planning"
+    - titel: Privé training
+      tekst: Voor één persoon of een kleine groep die zich gericht wil certificeren, bijvoorbeeld een nieuwe RTE of Product Manager.
+      punten:
+        - Kleine groep, veel ruimte voor eigen vragen
+        - Planning in overleg, ook in delen of in de avond
+        - Coaching op je eigen situatie als onderdeel van de training
+        - Hulp bij voorbereiding op het examen
+  stappen:
+    - titel: Kennismaking
+      tekst: We bespreken doel, doelgroep en context (30 min.)
+    - titel: Voorstel
+      tekst: Training, vorm, data en een vaste prijs
+    - titel: Afstemming
+      tekst: Ik verwerk jullie casussen in het programma
+    - titel: Training & examen
+      tekst: Deelnemers krijgen toegang tot SAFe® Studio en het examen
+
+faq:
+  eyebrow: Vragen
+  titel: Veelgestelde vragen
+  vragen:
+    - vraag: Zijn de trainingen officieel en krijg je een certificaat?
+      antwoord: Ja. Het zijn de officiële trainingen van Scaled Agile, Inc. Deelnemers krijgen het officiële cursusmateriaal, toegang tot SAFe® Studio en een examenpoging. Na het halen van het examen ontvang je de bijbehorende certificering.
+    - vraag: Hoeveel deelnemers kunnen er meedoen?
+      antwoord: Privé vanaf één deelnemer. In-house werk ik graag met groepen tot ongeveer 25 personen; voor grotere groepen zetten we een tweede trainer in.
+    - vraag: Kan de training online?
+      antwoord: Ja, alle trainingen kunnen live online worden gegeven, eventueel verdeeld over meer, kortere dagdelen.
+    - vraag: Wat kost een training?
+      antwoord: Dat hangt af van de training, het aantal deelnemers en de vorm. Je krijgt altijd een vaste prijs vooraf, inclusief materiaal en examen. [Vraag een voorstel aan.](/contact/)
+    - vraag: Kun je ook helpen na de training?
+      antwoord: Zeker. Ik kan de eerste PI Planning faciliteren, jullie RTE en Product Managers coachen of meekijken waar het nog stokt. Zo landt wat er geleerd is direct in de praktijk.
+    - vraag: SAFe® loopt bij ons niet lekker. Kun je helpen?
+      antwoord: Vaak ligt het niet aan het framework, maar aan een implementatie die halverwege is blijven steken. Rollen lopen door elkaar, besluiten blijven liggen, en uiteindelijk krijgt SAFe® de schuld. Ik kijk mee, benoem wat er schuurt en help jullie het weer te laten lopen. Soms is een gerichte training daarbij de beste stap. [Laten we kennismaken.](/contact/)
+
+contact:
+  titel: Een training bespreken?
+  tekst: Vertel kort wat je zoekt. Je krijgt binnen twee werkdagen een voorstel of een moment om te bellen.
+  knop: Vraag een training aan
+  knop_link: /contact/?onderwerp=in-house

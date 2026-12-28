@@ -12,7 +12,7 @@ import {leesTaal, bewaarTaal, leesParam} from './hulp';
 // Na het examen komt de bezoeker hier met ?rol=rte&score=26&van=30 (en eventueel &lang=en).
 
 export default function Opfrissen({teksten}) {
-  const {home, trainingen} = usePluginData('bakspa-inhoud');
+  const {contact, trainingen} = usePluginData('bakspa-inhoud');
   const [taal, setTaal] = useState('nl');
   const [rol, setRol] = useState('');
   const [score, setScore] = useState(null);
@@ -35,7 +35,7 @@ export default function Opfrissen({teksten}) {
 
   const onderwerp = vul(t.mail_onderwerp, {rol: rolNaam || 'SAFe®'});
   const body = vul(t.mail_tekst, {rol: rolNaam || 'SAFe®', score: scoreTekst || '-'});
-  const mailto = `mailto:${home.contact.email}?subject=${encodeURIComponent(onderwerp)}&body=${encodeURIComponent(body)}`;
+  const mailto = `mailto:${contact.email}?subject=${encodeURIComponent(onderwerp)}&body=${encodeURIComponent(body)}`;
 
   function wisselTaal() {
     const nieuw = taal === 'nl' ? 'en' : 'nl';
@@ -72,7 +72,7 @@ export default function Opfrissen({teksten}) {
             {training && <p className="examen-training"><Tekst>{vul(t.training, {training})}</Tekst></p>}
             <div className="cta-row">
               <a className="btn" href={mailto}>{t.knop}</a>
-              <Link className="btn btn-ghost" to="/#trainingen">{t.knop_tweede}</Link>
+              <Link className="btn btn-ghost" to="/trainingen/">{t.knop_tweede}</Link>
             </div>
             <p className="note">
               <Link to={`/oefenexamen/${rol ? `?rol=${rol}` : ''}`}>← {t.terug}</Link>

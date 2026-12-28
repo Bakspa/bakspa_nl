@@ -117,7 +117,7 @@ Wat heb jij je baas nog niet verteld?
 
 <Cta titel="Lastige gesprekken leren voeren?">
 
-In de micro-credential [Advanced Facilitator: Conflict and Collaboration](/#training-advanced-facilitator-conflict-and-collaboration) en de training [AI-Empowered SAFe® Advanced Scrum Master](/#training-ai-empowered-safe-advanced-scrum-master) ga je aan de slag met conflicten en samenwerking. In-house of privé, met jullie eigen situaties als casus.
+In de micro-credential [Advanced Facilitator: Conflict and Collaboration](/trainingen/#training-advanced-facilitator-conflict-and-collaboration) en de training [AI-Empowered SAFe® Advanced Scrum Master](/trainingen/#training-ai-empowered-safe-advanced-scrum-master) ga je aan de slag met conflicten en samenwerking. In-house of privé, met jullie eigen situaties als casus.
 
 </Cta>
 

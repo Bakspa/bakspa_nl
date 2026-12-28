@@ -1,5 +1,5 @@
 // Configuratie van de Bakspa-site (Docusaurus).
-// Teksten staan NIET hier, maar in de map `inhoud/` (homepage, trainingen)
+// Teksten staan NIET hier, maar in de map `inhoud/` (een bestand per pagina)
 // en in de map `blog/` (artikelen). Zie de readme.
 
 const fs = require('fs');
@@ -9,7 +9,7 @@ const yaml = require('js-yaml');
 // De site draait op het eigen domein bakspa.nl (zie ook static/CNAME).
 const baseUrl = '/';
 
-// Leest alle .yml-bestanden in `inhoud/` en maakt ze beschikbaar voor de homepage.
+// Leest alle .yml-bestanden in `inhoud/` en maakt ze beschikbaar voor de pagina's.
 function inhoudPlugin() {
   const dir = path.join(__dirname, 'inhoud');
   return {
@@ -34,8 +34,8 @@ function inhoudPlugin() {
 
 /** @type {import('@docusaurus/types').Config} */
 const config = {
-  title: 'Bakspa',
-  tagline: 'SAFe® trainingen in-house en privé',
+  title: 'BakSpa',
+  tagline: 'Van strategie naar aantoonbare waarde',
   favicon: 'img/favicon.svg',
 
   url: 'https://bakspa.nl',
@@ -70,7 +70,7 @@ const config = {
         blog: {
           routeBasePath: 'blog',
           blogTitle: 'Blog',
-          blogDescription: 'Artikelen over SAFe®-rollen, verantwoordelijkheden en de praktijk van Agile Release Trains.',
+          blogDescription: 'Praktijkinzichten over Agile, SAFe® en organisatieontwikkeling.',
           showReadingTime: true,
           blogSidebarCount: 0,
           postsPerPage: 'ALL',
@@ -114,27 +114,34 @@ const config = {
     },
     navbar: {
       logo: {
-        alt: 'Bakspa, SAFe Agilisten',
+        alt: 'BakSpa',
         src: 'img/logo/bakspa-logo-light.png',
         height: 40,
       },
-      // Links naast het logo, rechts de aanvraagknop (zoals YottaDots).
-      // activeBaseRegex '^$' voorkomt dat de #-links altijd als "actief" oplichten.
+      // Links naast het logo, rechts de contactknop.
+      // activeBaseRegex '^/$' zorgt dat Home alleen op de homepage oplicht.
       items: [
-        {to: '/#trainingen', label: 'Trainingen', position: 'left', activeBaseRegex: '^$'},
-        {to: '/#vormen', label: 'In-house & privé', position: 'left', activeBaseRegex: '^$'},
-        {to: '/#rollen', label: 'Wat ik doe', position: 'left', activeBaseRegex: '^$'},
+        {to: '/', label: 'Home', position: 'left', activeBaseRegex: '^/$'},
+        {to: '/consulting/', label: 'Consulting', position: 'left'},
+        {to: '/rte-coaching/', label: 'RTE & Coaching', position: 'left'},
+        {to: '/trainingen/', label: 'Trainingen', position: 'left'},
+        {to: '/over-mij/', label: 'Over mij', position: 'left'},
         {to: '/blog', label: 'Blog', position: 'left', activeBasePath: 'blog'},
-        {to: '/oefenexamen/', label: 'Oefenexamen', position: 'left', activeBasePath: 'oefenexamen'},
-        {to: '/#over', label: 'Over mij', position: 'right', activeBaseRegex: '^$'},
-        {to: '/#faq', label: 'Vragen', position: 'right', activeBaseRegex: '^$'},
-        {to: '/#contact', label: 'Training aanvragen', position: 'right', className: 'navbar-cta', activeBaseRegex: '^$'},
+        {to: '/contact/', label: 'Contact', position: 'right', className: 'navbar-cta'},
       ],
     },
     footer: {
       style: 'dark',
+      links: [
+        {label: 'Consulting', to: '/consulting/'},
+        {label: 'RTE & Coaching', to: '/rte-coaching/'},
+        {label: 'Trainingen', to: '/trainingen/'},
+        {label: 'Oefenexamen', to: '/oefenexamen/'},
+        {label: 'Over mij', to: '/over-mij/'},
+        {label: 'Contact', to: '/contact/'},
+      ],
       copyright:
-        '© ' + new Date().getFullYear() + ' Bakspa · Willem-Peter Perquin<br><span class="footer-tm">SAFe® en Scaled Agile Framework® zijn geregistreerde handelsmerken van Scaled Agile, Inc. Bakspa is geen onderdeel van Scaled Agile, Inc.</span>',
+        '© ' + new Date().getFullYear() + ' BakSpa · Willem-Peter Perquin<br><span class="footer-tm">SAFe® en Scaled Agile Framework® zijn geregistreerde handelsmerken van Scaled Agile, Inc. BakSpa is geen onderdeel van Scaled Agile, Inc.</span>',
     },
   },
 };

@@ -1,0 +1,80 @@
+# Teksten van de pagina Over mij (bakspa.nl/over-mij/).
+#
+# Zo pas je iets aan:
+# - Verander alleen de tekst achter de dubbele punt of na het streepje.
+# - Laat de inspringing (spaties vooraan) en de woorden vóór de dubbele punt staan.
+# - In teksten mag je **vet**, *cursief* en [een link](https://voorbeeld.nl) gebruiken.
+# - Bevat een tekst een dubbele punt, zet de hele tekst dan tussen aanhalingstekens.
+
+seo:
+  titel: Over Willem-Peter Perquin
+  beschrijving: Willem-Peter Perquin is Release Train Engineer, Agile Coach en Agile Transformation Consultant, met ervaring bij onder andere CZ, NXP, ASML, Alliander en de Belastingdienst.
+
+foto: img/willem-peter-perquin.jpg
+foto_tekst: Willem-Peter Perquin
+
+kop:
+  eyebrow: Release Train Engineer & Agile Transformation Consultant
+  titel: Willem-Peter Perquin
+  alineas:
+    - Ik geloof dat organisaties niet beter worden door méér processen, maar door betere samenwerking, duidelijke keuzes en eigenaarschap.
+    - Als ervaren Release Train Engineer (RTE), Agile Coach en Advanced SAFe® Practice Consultant (ASPC) help ik organisaties om complexe veranderingen praktisch en uitvoerbaar te maken. Mijn kracht ligt in het verbinden van mensen, teams en organisatieniveaus.
+    - Daarbij kijk ik verder dan frameworks. Uiteindelijk gaat het er niet om hoe goed je Scrum of SAFe® toepast, maar wat het oplevert.
+  knop: Neem contact op
+  knop_link: /contact/
+
+secties:
+  - eyebrow: Mijn achtergrond
+    titel: Van techniek naar organisatieontwikkeling
+    alineas:
+      - Mijn loopbaan begon in de techniek. Na mijn opleiding Werktuigbouwkunde studeerde ik Bedrijfskunde, met als specialisatie Management van Verandering. Die combinatie is nog altijd de basis van hoe ik werk.
+      - Ik wil begrijpen hoe iets functioneert, waarom het niet werkt zoals bedoeld en wat nodig is om het te verbeteren. Daarbij kijk ik naar de techniek en het proces, en net zo goed naar de mensen en de organisatie eromheen.
+      - In de loop der jaren verschoof mijn werk van technische projecten en projectmanagement naar Agile coaching, Release Train Engineering en organisatieontwikkeling. Wat gebleven is, is mijn nieuwsgierigheid naar hoe dingen slimmer, eenvoudiger en effectiever kunnen.
+  - id: ervaring
+    eyebrow: Mijn ervaring
+    titel: Waar ik heb meegewerkt
+    kaarten:
+      - titel: CZ
+        tekst: Waardestroomontwikkeling, Agile Operating Model, portfoliosturing en het verbinden van strategie met uitvoering.
+      - titel: NXP Semiconductors
+        tekst: Begeleiding van R&D-teams en ondersteuning bij de verdere uitrol van SAFe®.
+      - titel: ASML
+        tekst: Teamontwikkeling, Agile coaching en betere samenwerking binnen Agile Release Trains.
+      - titel: Klaverblad Verzekeringen
+        tekst: Professionalisering van Scrum Masters en begeleiding bij de invoering van SAFe®.
+      - titel: Belastingdienst
+        tekst: Ontwikkeling van een virtuele Agile Release Train en het verbinden van Agile en DevOps met traditionele IT-processen.
+      - titel: Alliander
+        tekst: Release Train Engineering, Agile coaching en verbetering van samenwerking en ontwikkelprocessen.
+    slot: Wat bij de ene organisatie werkt, hoeft bij de andere niet de juiste aanpak te zijn.
+  - eyebrow: Hoe ik werk
+    titel: Eerst begrijpen, dan verbeteren
+    kaarten:
+      - titel: Begrijpen wat er speelt
+        tekst: Ik begin bij de vraag wat een organisatie wil bereiken en wat haar daarbij belemmert. Soms ligt de oplossing in betere samenwerking, duidelijker eigenaarschap of een keuze die te lang is uitgesteld.
+      - titel: Kritisch en praktisch
+        tekst: Ik stel vragen, denk inhoudelijk mee en durf bestaande werkwijzen ter discussie te stellen. Niet om verandering af te dwingen, maar om samen te ontdekken wat beter kan.
+      - titel: Veranderen met mensen
+        tekst: Verbetering blijft als mensen begrijpen waarom ze nodig is, invloed hebben op de aanpak en verantwoordelijkheid nemen voor het resultaat. Ik begeleid dat proces en verbind mensen met elkaar.
+    slot: Het mooiste resultaat is een organisatie die steeds beter in staat is zichzelf te verbeteren.
+  - eyebrow: Waarom BakSpa?
+    titel: Persoonlijk en direct
+    alineas:
+      - Met BakSpa combineer ik mijn ervaring als RTE, Agile Coach en consultant met mijn passie voor organisatieontwikkeling. Je werkt rechtstreeks met mij, zonder onnodige managementtaal of ingewikkelde modellen.
+    punten_kop: "Ik ondersteun organisaties bij:"
+    punten:
+      - "[Agile transformaties en waardestroomontwikkeling](/consulting/)"
+      - "[Release Train Engineering en Agile coaching](/rte-coaching/)"
+      - "[Het verbinden van strategie, portfolio en uitvoering](/consulting/)"
+      - Het verbeteren van samenwerking, eigenaarschap en besluitvorming
+      - "[Praktijkgerichte SAFe®-trainingen en workshops](/trainingen/)"
+  - eyebrow: Over de artikelen
+    titel: Schrijven met AI
+    alineas:
+      - "Alle artikelen op deze site maak ik met behulp van AI. De ervaring, de voorbeelden en de standpunten zijn van mij, maar schrijven is niet mijn sterkste kant. AI helpt me de informatie te ordenen, vult bronnen aan en verbetert taal en zinsbouw. Ik gebruik het ook als controle, en om bewust te zoeken naar een ander geluid. Verschillende gedachten en meningen naast elkaar leggen maakt mijn eigen mening sterker, en het artikel beter. AI doet een deel van het werk; voor wat er staat, sta ik zelf."
+
+contact:
+  titel: Kennismaken?
+  tekst: Geen standaardoplossing, maar een eerlijk gesprek over wat jullie organisatie verder helpt.
+  knop: Neem contact op met Willem-Peter
+  knop_link: /contact/

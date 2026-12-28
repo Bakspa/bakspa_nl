@@ -53,7 +53,7 @@ Twee dingen om op te letten:
 
 Een beetje wel. En dat is geen slecht nieuws.
 
-De [AI-Empowered SAFe® Product Owner / Product Manager-training](/#training-ai-empowered-safe-product-owner-product-manager) (POPM) noemt vijf verantwoordelijkheden van de PO: verbinding met de klant, bijdragen aan visie en roadmap, de teambacklog beheren en op volgorde zetten, het team helpen waarde te leveren, en feedback ophalen en gebruiken. Kijk je daar met teaming naar, dan verschuift het gewicht:
+De [AI-Empowered SAFe® Product Owner / Product Manager-training](/trainingen/#training-ai-empowered-safe-product-owner-product-manager) (POPM) noemt vijf verantwoordelijkheden van de PO: verbinding met de klant, bijdragen aan visie en roadmap, de teambacklog beheren en op volgorde zetten, het team helpen waarde te leveren, en feedback ophalen en gebruiken. Kijk je daar met teaming naar, dan verschuift het gewicht:
 
 <div className="checks">
 
@@ -196,7 +196,7 @@ Hoe is het in jouw ART: hoort de PO bij het team, of bij het werk?
 
 <Cta titel="Rollen opnieuw beschrijven in jullie ART?">
 
-In [AI-Empowered SAFe® Product Owner / Product Manager](/#training-ai-empowered-safe-product-owner-product-manager) gaat het over de rol van PO en PM, van feature tot geaccepteerde story. In AI-Empowered SAFe® Advanced Scrum Master staan high-performing teams en de fasen van teamvorming centraal, en in AI-Empowered SAFe® Release Train Engineer het inrichten van ART's, teams en de PI Planning. In-house of privé, met jullie eigen ART en rollen als casus.
+In [AI-Empowered SAFe® Product Owner / Product Manager](/trainingen/#training-ai-empowered-safe-product-owner-product-manager) gaat het over de rol van PO en PM, van feature tot geaccepteerde story. In AI-Empowered SAFe® Advanced Scrum Master staan high-performing teams en de fasen van teamvorming centraal, en in AI-Empowered SAFe® Release Train Engineer het inrichten van ART's, teams en de PI Planning. In-house of privé, met jullie eigen ART en rollen als casus.
 
 </Cta>
 

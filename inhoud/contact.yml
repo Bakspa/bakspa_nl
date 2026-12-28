@@ -1,0 +1,35 @@
+# Teksten van de contactpagina (bakspa.nl/contact/). Het e-mailadres wordt op de hele site gebruikt.
+#
+# Zo pas je iets aan:
+# - Verander alleen de tekst achter de dubbele punt of na het streepje.
+# - Laat de inspringing (spaties vooraan) en de woorden vóór de dubbele punt staan.
+# - In teksten mag je **vet**, *cursief* en [een link](https://voorbeeld.nl) gebruiken.
+# - Bevat een tekst een dubbele punt, zet de hele tekst dan tussen aanhalingstekens.
+
+seo:
+  titel: Contact
+  beschrijving: Maak kennis met Willem-Peter Perquin en bespreek je opdracht, organisatievraagstuk of SAFe®-training.
+
+eyebrow: Contact
+titel: Laten we kennismaken
+intro: Zoek je een RTE, Agile Coach of consultant, of wil je een training bespreken? Vertel kort wat er speelt. Ik reageer binnen twee werkdagen met een moment om te bellen of een voorstel.
+email: perquin@bakspa.nl
+linkedin: https://nl.linkedin.com/in/perquin
+
+# De keuzes in het formulier. code = wat er in links staat (/contact/?onderwerp=rte).
+# training: ja = het formulier vraagt ook welke training en hoeveel deelnemers.
+onderwerpen:
+  - code: consulting
+    label: Agile Transformation & Consulting
+  - code: rte
+    label: Opdracht als Release Train Engineer
+  - code: coaching
+    label: Agile coaching
+  - code: in-house
+    label: SAFe® training in-house
+    training: ja
+  - code: prive
+    label: SAFe® training privé
+    training: ja
+  - code: anders
+    label: Iets anders

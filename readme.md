@@ -1,6 +1,6 @@
 # bakspa.nl
 
-Website van Bakspa: SAFe® trainingen (in-house en privé) en SAFe® consultancy.
+Website van BakSpa: Agile Transformation & Consulting, Release Train Engineering en coaching, met SAFe®-trainingen als aanvulling.
 Gebouwd met [Docusaurus](https://docusaurus.io), net als YottaDots, en gepubliceerd op GitHub Pages.
 
 ## Teksten aanpassen
@@ -9,7 +9,12 @@ Alle teksten staan in gewone tekstbestanden. Je hoeft geen HTML of code aan te r
 
 | Wat | Bestand |
 |---|---|
-| Homepage: hero, voordelen, vormen, rollen, over mij, blogkaarten, FAQ, contact | [`inhoud/home.yml`](inhoud/home.yml) |
+| Homepage, met de blogkaarten | [`inhoud/home.yml`](inhoud/home.yml) |
+| Consulting | [`inhoud/consulting.yml`](inhoud/consulting.yml) |
+| RTE & Coaching | [`inhoud/rte-coaching.yml`](inhoud/rte-coaching.yml) |
+| Trainingspagina: inleiding, workshops, vormen, FAQ | [`inhoud/trainingspagina.yml`](inhoud/trainingspagina.yml) |
+| Over mij | [`inhoud/over-mij.yml`](inhoud/over-mij.yml) |
+| Contact: tekst, e-mailadres, keuzes in het formulier | [`inhoud/contact.yml`](inhoud/contact.yml) |
 | Trainingsaanbod (titel, dagen, categorie, AI-label, tekst) | [`inhoud/trainingen.yml`](inhoud/trainingen.yml) |
 | Blogartikelen | [`blog/`](blog/) (één `.md`-bestand per artikel) |
 | Oefenexamen: vragen, teksten (NL en EN) en instellingen | [`examen/`](examen/), zie de [uitleg](examen/README.md) |
@@ -74,13 +79,13 @@ npm run build    # bouwt de site in de map build/
 
 | Map / bestand | Inhoud |
 |---|---|
-| `inhoud/` | Teksten van de homepage en het trainingsaanbod |
+| `inhoud/` | Teksten van alle pagina's en het trainingsaanbod |
 | `blog/` | Blogartikelen |
 | `examen/` | Vragen en teksten van het oefenexamen |
 | `src/plugins/examenPlugin.js`, `src/components/examen/` | Werking van het oefenexamen |
 | `static/img/` | Logo, foto, blogillustraties, preview-afbeelding |
 | `illustraties/` | Bronbestanden (HTML) van de blogillustraties |
-| `src/pages/index.js` | Opbouw van de homepage (leest `inhoud/`) |
+| `src/pages/` | Opbouw van de pagina's (lezen `inhoud/`) |
 | `src/components/`, `src/theme/` | Bouwstenen en aanpassingen aan Docusaurus |
 | `src/css/custom.css` | Vormgeving (kleuren volgen het YottaDots-thema) |
 | `docusaurus.config.js` | Instellingen: menu, footer, adres van de site |
