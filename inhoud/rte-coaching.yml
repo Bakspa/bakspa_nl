@@ -50,9 +50,10 @@ secties:
       - Niet ieder probleem vraagt om een nieuw overleg, een extra processtap of een extra rol. Soms begint verbetering gewoon bij duidelijke afspraken en het juiste gesprek.
     slot: Mijn doel is niet om onmisbaar te worden, maar om jullie steeds zelfstandiger te laten werken.
   - eyebrow: Ervaring
-    titel: Van R&D tot verzekeringen en overheid
+    titel: Voor wie ik heb gewerkt
     alineas:
-      - Ik werkte als RTE, Scrum Master en Agile Coach bij onder andere CZ, NXP, ASML, Klaverblad, Alliander en de Belastingdienst. Die ervaring helpt me om aan te sluiten bij jullie cultuur, techniek en Agile volwassenheid. [Lees wat ik daar deed →](/over-mij/#ervaring)
+      - Mijn ervaring in verschillende organisaties helpt me om aan te sluiten bij jullie cultuur, techniek en Agile volwassenheid.
+    organisaties: ja   # toont de lijst uit organisaties.yml
 
 contact:
   titel: Op zoek naar een RTE of Agile Coach?

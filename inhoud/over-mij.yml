@@ -8,7 +8,7 @@
 
 seo:
   titel: Over Willem-Peter Perquin
-  beschrijving: Willem-Peter Perquin is Release Train Engineer, Agile Coach en Agile Transformation Consultant, met ervaring bij onder andere CZ, NXP, ASML, Alliander en de Belastingdienst.
+  beschrijving: Willem-Peter Perquin is Release Train Engineer, Agile Coach en Agile Transformation Consultant, met een achtergrond in werktuigbouwkunde en bedrijfskunde.
 
 foto: img/willem-peter-perquin.jpg
 foto_tekst: Willem-Peter Perquin
@@ -32,20 +32,8 @@ secties:
       - In de loop der jaren verschoof mijn werk van technische projecten en projectmanagement naar Agile coaching, Release Train Engineering en organisatieontwikkeling. Wat gebleven is, is mijn nieuwsgierigheid naar hoe dingen slimmer, eenvoudiger en effectiever kunnen.
   - id: ervaring
     eyebrow: Mijn ervaring
-    titel: Waar ik heb meegewerkt
-    kaarten:
-      - titel: CZ
-        tekst: Waardestroomontwikkeling, Agile Operating Model, portfoliosturing en het verbinden van strategie met uitvoering.
-      - titel: NXP Semiconductors
-        tekst: Begeleiding van R&D-teams en ondersteuning bij de verdere uitrol van SAFe®.
-      - titel: ASML
-        tekst: Teamontwikkeling, Agile coaching en betere samenwerking binnen Agile Release Trains.
-      - titel: Klaverblad Verzekeringen
-        tekst: Professionalisering van Scrum Masters en begeleiding bij de invoering van SAFe®.
-      - titel: Belastingdienst
-        tekst: Ontwikkeling van een virtuele Agile Release Train en het verbinden van Agile en DevOps met traditionele IT-processen.
-      - titel: Alliander
-        tekst: Release Train Engineering, Agile coaching en verbetering van samenwerking en ontwikkelprocessen.
+    titel: Voor wie ik heb gewerkt
+    organisaties: ja   # toont de lijst uit organisaties.yml
     slot: Wat bij de ene organisatie werkt, hoeft bij de andere niet de juiste aanpak te zijn.
   - eyebrow: Hoe ik werk
     titel: Eerst begrijpen, dan verbeteren

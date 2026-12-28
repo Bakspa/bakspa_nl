@@ -63,17 +63,11 @@ expertise:
 
 ervaring:
   eyebrow: Ervaring
-  titel: Waar ik heb meegewerkt
-  tekst: "Als RTE, Scrum Master, Agile Coach en consultant werkte ik onder andere bij:"
-  organisaties:
-    - CZ
-    - NXP Semiconductors
-    - ASML
-    - Klaverblad Verzekeringen
-    - Belastingdienst
-    - Alliander
-  link_tekst: Lees wat ik daar deed →
-  link: "/over-mij/#ervaring"
+  titel: Voor wie ik heb gewerkt
+  tekst: "In de loop der jaren werkte ik onder andere voor:"
+  # De lijst zelf staat in organisaties.yml.
+  link_tekst: Meer over mijn achtergrond →
+  link: /over-mij/
 
 blog:
   eyebrow: Blog

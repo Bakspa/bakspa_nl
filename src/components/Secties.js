@@ -1,5 +1,6 @@
 import React from 'react';
 import Link from '@docusaurus/Link';
+import {usePluginData} from '@docusaurus/useGlobalData';
 import useBrokenLinks from '@docusaurus/useBrokenLinks';
 import Tekst from '@site/src/components/Tekst';
 
@@ -76,8 +77,14 @@ export function Stappen({stappen}) {
   );
 }
 
+// De lijst met organisaties uit inhoud/organisaties.yml.
+export function Organisaties() {
+  const {organisaties} = usePluginData('bakspa-inhoud');
+  return <ul className="organisaties">{organisaties.map((o) => <li key={o}>{o}</li>)}</ul>;
+}
+
 // Een sectie toont alleen de onderdelen die in het .yml-bestand staan:
-// alineas, punten (met punten_kop), kaarten, panelen, stappen en slot (een kernzin).
+// alineas, punten (met punten_kop), kaarten, organisaties, panelen, stappen en slot (een kernzin).
 function Sectie({s, alt}) {
   const brokenLinks = useBrokenLinks();
   if (s.id) brokenLinks.collectAnchor(s.id);
@@ -101,6 +108,7 @@ function Sectie({s, alt}) {
           {punten}
         </div>
         {s.kaarten && <Kaarten kaarten={s.kaarten} />}
+        {s.organisaties && <Organisaties />}
         {s.panelen && <Panelen panelen={s.panelen} />}
         {s.stappen && <Stappen stappen={s.stappen} />}
         {s.slot && <p className="slot"><Tekst>{s.slot}</Tekst></p>}

@@ -5,7 +5,7 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 import {usePluginData} from '@docusaurus/useGlobalData';
 import useBrokenLinks from '@docusaurus/useBrokenLinks';
 import Tekst from '@site/src/components/Tekst';
-import {Kop, Kaarten, Secties, ContactBlok} from '@site/src/components/Secties';
+import {Kop, Kaarten, Organisaties, Secties, ContactBlok} from '@site/src/components/Secties';
 
 // De opbouw van de homepage. Alle teksten staan in inhoud/home.yml.
 
@@ -75,7 +75,7 @@ function Ervaring({e}) {
     <section id="ervaring" className="section section-alt ervaring">
       <div className="wrap">
         <Kop eyebrow={e.eyebrow} titel={e.titel} intro={e.tekst} />
-        <ul className="organisaties">{e.organisaties.map((o) => <li key={o}>{o}</li>)}</ul>
+        <Organisaties />
         <Link className="link" to={e.link}>{e.link_tekst}</Link>
       </div>
     </section>

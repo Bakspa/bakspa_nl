@@ -15,6 +15,7 @@ Alle teksten staan in gewone tekstbestanden. Je hoeft geen HTML of code aan te r
 | Trainingspagina: inleiding, workshops, vormen, FAQ | [`inhoud/trainingspagina.yml`](inhoud/trainingspagina.yml) |
 | Over mij | [`inhoud/over-mij.yml`](inhoud/over-mij.yml) |
 | Contact: tekst, e-mailadres, keuzes in het formulier | [`inhoud/contact.yml`](inhoud/contact.yml) |
+| Organisaties waarvoor ik werkte (Home, RTE & Coaching, Over mij) | [`inhoud/organisaties.yml`](inhoud/organisaties.yml) |
 | Trainingsaanbod (titel, dagen, categorie, AI-label, tekst) | [`inhoud/trainingen.yml`](inhoud/trainingen.yml) |
 | Blogartikelen | [`blog/`](blog/) (één `.md`-bestand per artikel) |
 | Oefenexamen: vragen, teksten (NL en EN) en instellingen | [`examen/`](examen/), zie de [uitleg](examen/README.md) |

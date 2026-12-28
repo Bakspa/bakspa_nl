@@ -147,7 +147,8 @@
 .punten-kop { font-weight: 600; color: var(--text-light); margin: 0 0 .6rem; }
 .slot { margin: 2.2rem 0 0; padding-left: 1.2rem; border-left: 4px solid var(--orange); font-size: 1.2rem; font-weight: 600; line-height: 1.45; color: var(--white); max-width: 60ch; }
 .organisaties { list-style: none; padding: 0; margin: 0 0 1.5rem; display: flex; flex-wrap: wrap; gap: .8rem; }
-.organisaties li { border: 1px solid var(--border-light); background: var(--bg); border-radius: var(--radius); padding: .8rem 1.3rem; font-weight: 600; color: var(--text-light); }
+.organisaties li { border: 1px solid var(--border-light); background: var(--surface); border-radius: var(--radius); padding: .7rem 1.15rem; font-weight: 600; color: var(--text-light); }
+.section-alt .organisaties li { background: var(--bg); }
 .ervaring .section-head { margin-bottom: 1.4rem; }
 
 /* Afsluitend blok met knop */

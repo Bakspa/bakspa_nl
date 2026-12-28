@@ -127,6 +127,7 @@ const config = {
         {to: '/trainingen/', label: 'Trainingen', position: 'left'},
         {to: '/over-mij/', label: 'Over mij', position: 'left'},
         {to: '/blog', label: 'Blog', position: 'left', activeBasePath: 'blog'},
+        {to: '/oefenexamen/', label: 'Oefenexamen', position: 'left', activeBasePath: 'oefenexamen'},
         {to: '/contact/', label: 'Contact', position: 'right', className: 'navbar-cta'},
       ],
     },
