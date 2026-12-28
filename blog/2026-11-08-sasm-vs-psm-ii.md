@@ -8,7 +8,7 @@ hide_table_of_contents: true
 unlisted: true
 ---
 
-![Illustratie: SAFe SASM en PSM II naast elkaar. SASM: teams in een Agile Release Train, focus op flow, teams, conflict en de trein, AI als vast onderdeel, certificaat via de training en jaarlijks verlengen. PSM II: Scrum in elke organisatie, focus op Scrum, stances, coaching en organisatie, AI geen examenonderwerp, los examen en levenslang geldig.](/img/blog/sasm-vs-psm-ii.png)
+![Illustratie: SAFe SASM en PSM II naast elkaar. SASM: teams in een Agile Release Train, focus op flow, teams, conflict en de ART, AI als vast onderdeel, certificaat via de training en jaarlijks verlengen. PSM II: Scrum in elke organisatie, focus op Scrum, stances, coaching en organisatie, AI geen examenonderwerp, los examen en levenslang geldig.](/img/blog/sasm-vs-psm-ii.png)
 
 "Ik ben al een tijdje Scrum Master. Wat is de volgende stap: de SAFe® Advanced Scrum Master of de PSM II?" Die vraag krijg ik regelmatig. Ze lijken op elkaar: allebei een vervolg voor ervaren Scrum Masters, allebei met "advanced" in de naam. Maar ze beantwoorden een heel andere vraag.
 
