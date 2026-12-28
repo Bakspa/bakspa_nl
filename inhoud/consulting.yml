@@ -1,0 +1,65 @@
+# Teksten van de pagina Consulting (bakspa.nl/consulting/).
+#
+# Zo pas je iets aan:
+# - Verander alleen de tekst achter de dubbele punt of na het streepje.
+# - Laat de inspringing (spaties vooraan) en de woorden vóór de dubbele punt staan.
+# - In teksten mag je **vet**, *cursief* en [een link](https://voorbeeld.nl) gebruiken.
+# - Bevat een tekst een dubbele punt, zet de hele tekst dan tussen aanhalingstekens.
+
+seo:
+  titel: Agile Transformation & Consulting
+  beschrijving: Hulp bij Agile transformaties, waardestromen, Agile Operating Models, portfoliosturing en besluitvorming. Praktisch, en zonder onnodige bureaucratie.
+
+kop:
+  eyebrow: Agile Transformation & Consulting
+  titel: Van Agile werken naar een organisatie die *echt wendbaar* is
+  alineas:
+    - Agile invoeren is relatief eenvoudig. Een organisatie zo inrichten dat strategie, besluiten en uitvoering elkaar versterken, is een stuk lastiger.
+    - Veel organisaties hebben Scrumteams, een portfolio en een planningsritme. Toch blijven afhankelijkheden bestaan, verlopen besluiten moeizaam en is niet altijd duidelijk welke waarde er wordt gerealiseerd. Daar ligt mijn expertise.
+  knop: Bespreek jullie vraagstuk
+  knop_link: /contact/?onderwerp=consulting
+
+secties:
+  - eyebrow: Wat ik doe
+    titel: Wat ik voor jullie kan betekenen
+    alineas:
+      - Ik help Agile organisaties ontwikkelen en verbeteren, met aandacht voor de inrichting én voor de mensen die ermee moeten werken.
+    kaarten:
+      - titel: Waardestroomontwikkeling
+        tekst: Waardestromen ontwerpen, opzetten en verbeteren, waarin teams samen verantwoordelijkheid nemen voor het leveren van klantwaarde.
+      - titel: Agile Operating Models
+        tekst: Agile principes vertalen naar concrete rollen, verantwoordelijkheden, overleggen en werkafspraken.
+      - titel: Strategie, portfolio en uitvoering
+        tekst: Strategische doelen verbinden met portfolio, roadmaps, prioriteiten en het dagelijkse werk.
+      - titel: Governance en besluitvorming
+        tekst: Duidelijk maken wie waarvan eigenaar is en wie wat besluit, zonder onnodige bureaucratie.
+      - titel: Datagedreven verbeteren
+        tekst: Voortgang, afhankelijkheden, doorlooptijden en resultaten zichtbaar maken, bijvoorbeeld met Azure DevOps en Power BI.
+      - titel: SAFe® weer laten lopen
+        tekst: Loopt jullie implementatie maar half, en krijgt het framework de schuld? Ik kijk mee waar het schuurt en help het weer in beweging te krijgen.
+  - eyebrow: Mijn aanpak
+    titel: Geen framework kopiëren
+    alineas:
+      - Iedere organisatie heeft haar eigen geschiedenis, cultuur, uitdagingen en ambities. Daarom werk ik vanuit drie uitgangspunten, met mijn technische en bedrijfskundige achtergrond en praktijkervaring in complexe organisaties als basis.
+    stappen:
+      - titel: Begrijpen
+        tekst: Wat belemmert de organisatie daadwerkelijk?
+      - titel: Verbinden
+        tekst: Hoe brengen we mensen, processen en verantwoordelijkheden samen?
+      - titel: Verbeteren
+        tekst: Welke concrete veranderingen leveren aantoonbare waarde op?
+  - eyebrow: Resultaat
+    titel: Waar we naartoe werken
+    punten:
+      - Duidelijkere prioriteiten en verantwoordelijkheden
+      - Betere samenwerking tussen business en IT
+      - Meer transparantie in planning en voortgang
+      - Minder onnodige overdrachten en afhankelijkheden
+      - Een betere verbinding tussen strategie en uitvoering
+    slot: Agile is een middel. Een organisatie die beter werkt, is het doel.
+
+contact:
+  titel: Waar loopt het bij jullie vast?
+  tekst: Ik denk graag mee over wat er speelt en welke aanpak daarbij past.
+  knop: Bespreek jullie vraagstuk
+  knop_link: /contact/?onderwerp=consulting

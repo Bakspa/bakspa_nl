@@ -80,7 +80,7 @@ Hoe krijg jij mensen mee in een verandering?
 
 <Cta titel="Oefenen met jullie eigen Way of Working?">
 
-In de training [AI-Empowered SAFe® Release Train Engineer](/#training-ai-empowered-safe-release-train-engineer) werk je aan dienend leiderschap voor een hele ART. Begeleid je een team, dan past [AI-Empowered SAFe® Advanced Scrum Master](/#training-ai-empowered-safe-advanced-scrum-master) beter. In-house of privé, met jullie eigen Way of Working als casus.
+In de training [AI-Empowered SAFe® Release Train Engineer](/trainingen/#training-ai-empowered-safe-release-train-engineer) werk je aan dienend leiderschap voor een hele ART. Begeleid je een team, dan past [AI-Empowered SAFe® Advanced Scrum Master](/trainingen/#training-ai-empowered-safe-advanced-scrum-master) beter. In-house of privé, met jullie eigen Way of Working als casus.
 
 </Cta>
 

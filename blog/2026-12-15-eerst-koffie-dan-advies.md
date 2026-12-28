@@ -117,7 +117,7 @@ Welke letter sla jij meestal over?
 
 <Cta titel="Zelf leren coachen met vragen?">
 
-In de training [AI-Empowered SAFe® Advanced Scrum Master](/#training-ai-empowered-safe-advanced-scrum-master) oefen je met krachtige vragen, stilte en lastige teamsituaties. Begeleid je een hele ART, dan past [AI-Empowered SAFe® Release Train Engineer](/#training-ai-empowered-safe-release-train-engineer) beter. In-house of privé, met jullie eigen teams als casus.
+In de training [AI-Empowered SAFe® Advanced Scrum Master](/trainingen/#training-ai-empowered-safe-advanced-scrum-master) oefen je met krachtige vragen, stilte en lastige teamsituaties. Begeleid je een hele ART, dan past [AI-Empowered SAFe® Release Train Engineer](/trainingen/#training-ai-empowered-safe-release-train-engineer) beter. In-house of privé, met jullie eigen teams als casus.
 
 </Cta>
 

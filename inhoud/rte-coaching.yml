@@ -1,0 +1,62 @@
+# Teksten van de pagina RTE & Coaching (bakspa.nl/rte-coaching/).
+#
+# Zo pas je iets aan:
+# - Verander alleen de tekst achter de dubbele punt of na het streepje.
+# - Laat de inspringing (spaties vooraan) en de woorden vóór de dubbele punt staan.
+# - In teksten mag je **vet**, *cursief* en [een link](https://voorbeeld.nl) gebruiken.
+# - Bevat een tekst een dubbele punt, zet de hele tekst dan tussen aanhalingstekens.
+
+seo:
+  titel: Release Train Engineer & Agile Coach
+  beschrijving: Ervaren Release Train Engineer en Agile Coach voor je Agile Release Train. PI Planning, Inspect & Adapt, afhankelijkheden en coaching van teams, RTE's en management.
+
+kop:
+  eyebrow: Release Train Engineering & Agile Coaching
+  titel: Teams verbinden. Afhankelijkheden verminderen. *Waarde leveren.*
+  alineas:
+    - Een Agile Release Train (ART) werkt niet vanzelf doordat teams hetzelfde ritme volgen. Goed samenwerken vraagt om duidelijke prioriteiten, transparantie, eigenaarschap en een gezamenlijke focus op resultaat.
+    - Als ervaren Release Train Engineer en Agile Coach help ik organisaties om die samenwerking vorm te geven en te verbeteren.
+  knop: Bespreek een opdracht
+  knop_link: /contact/?onderwerp=rte
+  knop_tweede: Bekijk mijn ervaring
+  knop_tweede_link: "/over-mij/#ervaring"
+
+secties:
+  - eyebrow: Wat ik doe
+    titel: RTE voor je ART, coach voor je mensen
+    panelen:
+      - titel: Release Train Engineering
+        tekst: Ik begeleid ART's en waardestromen bij het organiseren en verbeteren van hun gezamenlijke uitvoering.
+        punten:
+          - ART's opzetten en doorontwikkelen
+          - PI Planning en Inspect & Adapt faciliteren en verbeteren
+          - Samenwerking tussen teams en stakeholders verbeteren
+          - Afhankelijkheden inzichtelijk maken en beheersen
+          - Portfolio- en waardestroomplanning ondersteunen
+          - Structurele belemmeringen signaleren en oplossen
+          - Continue verbetering en sturen op waarde stimuleren
+      - titel: Agile Coaching
+        tekst: Een framework invoeren betekent niet dat teams beter samenwerken. Daarom kijk ik ook naar gedrag, eigenaarschap en hoe mensen samen besluiten nemen.
+        punten:
+          - Scrum Masters in hun professionele ontwikkeling
+          - Product Owners bij prioriteren en samenwerken
+          - Agile teams bij het verbeteren van hun werkwijze
+          - RTE's bij het ontwikkelen van hun rol
+          - Management bij het scheppen van de juiste voorwaarden
+  - eyebrow: Mijn werkwijze
+    titel: Ik faciliteer, en ik denk inhoudelijk mee
+    alineas:
+      - Ik stel kritische vragen, maak knelpunten bespreekbaar en help mensen om zelf verantwoordelijkheid te nemen voor verbetering. Daarbij zoek ik steeds de balans tussen structuur en flexibiliteit.
+      - Niet ieder probleem vraagt om een nieuw overleg, een extra processtap of een extra rol. Soms begint verbetering gewoon bij duidelijke afspraken en het juiste gesprek.
+    slot: Mijn doel is niet om onmisbaar te worden, maar om jullie steeds zelfstandiger te laten werken.
+  - eyebrow: Ervaring
+    titel: Voor wie ik heb gewerkt
+    alineas:
+      - Mijn ervaring in verschillende organisaties helpt me om aan te sluiten bij jullie cultuur, techniek en Agile volwassenheid.
+    organisaties: ja   # toont de lijst uit organisaties.yml
+
+contact:
+  titel: Op zoek naar een RTE of Agile Coach?
+  tekst: Vertel kort over je ART, je teams en wat er beter moet. Dan plannen we een kennismaking.
+  knop: Maak kennis
+  knop_link: /contact/?onderwerp=rte

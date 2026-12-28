@@ -1,108 +1,78 @@
-# Teksten van de homepage.
+# Teksten van de homepage (bakspa.nl).
 #
 # Zo pas je iets aan:
 # - Verander alleen de tekst achter de dubbele punt of na het streepje.
 # - Laat de inspringing (spaties vooraan) en de woorden vóór de dubbele punt staan.
 # - In teksten mag je **vet**, *cursief* en [een link](https://voorbeeld.nl) gebruiken.
-# - Begint een tekst met een aanhalingsteken, eindig hem dan ook met een aanhalingsteken.
+# - Bevat een tekst een dubbele punt, zet de hele tekst dan tussen aanhalingstekens.
+
+seo:
+  titel: Agile Transformation & Consulting
+  beschrijving: "Van strategie naar aantoonbare waarde. Willem-Peter Perquin helpt organisaties als Release Train Engineer, Agile Coach en Agile Transformation Consultant om verandering praktisch en uitvoerbaar te maken."
 
 hero:
-  eyebrow: Advanced SAFe® Practice Consultant
-  titel: SAFe® trainingen die aansluiten op *jouw* organisatie.
-  intro: Ik geef alle officiële SAFe®-trainingen, in-house voor je teams of privé voor een kleine groep. Met voorbeelden uit jullie eigen praktijk, op een moment dat jullie uitkomt, en met de ervaring van iemand die zelf ART's heeft laten rijden.
-  knop: Vraag een training aan
-  knop_tweede: Bekijk het aanbod
-  rollen:
-    - SAFe® trainer (ASPC)
-    - SAFe® consultant
-
-usp:
-  - titel: Alle trainingen
-    tekst: Van AI-Empowered Leading SAFe® tot Large Solution SAFe®
-  - titel: Op maat
-    tekst: Casussen en oefeningen uit jullie eigen context
-  - titel: Officieel
-    tekst: Inclusief SAFe® Studio-toegang en examenpoging
-  - titel: Uit de praktijk
-    tekst: Trainer met praktijkervaring als Scrum Master, RTE en Agile Consultant
-
-trainingen:
-  eyebrow: Aanbod
-  titel: Welke training past bij jullie?
-  intro: "Ik geef de nieuwste versies, waarin AI per rol een vast onderdeel is geworden: hoe zet je AI verantwoord in als versneller van je werk? Filter op rol of doelgroep. Elke training kan in het Nederlands of Engels, op locatie of online."
-  noot: Duur is indicatief en kan per versie van de training verschillen. Staat je training er niet tussen? [Vraag het gerust.](#contact)
-
-vormen:
-  eyebrow: Vormen
-  titel: In-house of privé, jij kiest
-  blokken:
-    - titel: In-house training
-      tekst: Voor een team, een Agile Release Train of een groep leidinggevenden binnen één organisatie.
-      punten:
-        - Bij jullie op locatie, op een eigen trainingslocatie of online
-        - Oefeningen met jullie eigen backlog, ART en uitdagingen
-        - Ideaal vlak vóór een eerste PI Planning
-        - Vaste prijs per groep, veel voordeliger dan bij andere bedrijven
-        - "Optioneel: begeleiding van de eerste PI Planning"
-    - titel: Privé training
-      tekst: Voor één persoon of een kleine groep die zich gericht wil certificeren, bijvoorbeeld een nieuwe RTE of Product Manager.
-      punten:
-        - Kleine groep, veel ruimte voor eigen vragen
-        - Planning in overleg, ook in delen of in de avond
-        - Coaching op je eigen situatie als onderdeel van de training
-        - Hulp bij voorbereiding op het examen
-  stappen:
-    - titel: Kennismaking
-      tekst: We bespreken doel, doelgroep en context (30 min.)
-    - titel: Voorstel
-      tekst: Training, vorm, data en een vaste prijs
-    - titel: Afstemming
-      tekst: Ik verwerk jullie casussen in het programma
-    - titel: Training & examen
-      tekst: Deelnemers krijgen toegang tot SAFe® Studio en het examen
-
-rollen:
-  eyebrow: Wat ik doe
-  titel: Trainer en consultant
-  intro: Trainen werkt het best als het gevoed wordt door de praktijk. Daarom combineer ik trainen met advies over hoe SAFe® in jullie organisatie écht gaat werken.
-  blokken:
-    - icoon: "◎"
-      titel: SAFe® trainer
-      tekst: Als Advanced SAFe® Practice Consultant (ASPC) ben ik bevoegd om alle SAFe®-trainingen te geven. Ik train leiders, teams en specialisten, en help organisaties een eigen trainingsritme op te zetten.
-      link_tekst: Naar het aanbod →
-      link: "#trainingen"
-    - icoon: "⇄"
-      titel: SAFe® consultant
-      tekst: "Loopt jullie SAFe®-implementatie maar half, en krijgt het framework de schuld? Ik kijk mee waar het schuurt: rollen en verantwoordelijkheden die door elkaar lopen, besluiten die blijven liggen, een PI Planning die niet landt. En ik coach RTE's, Product Managers en leiders bij het invullen van hun rol, zodat het weer gaat lopen."
-      link_tekst: Consultancy bespreken →
-      link: "#contact"
-    - icoon: "⁘"
-      titel: YottaDots consultant
-      tekst: YottaDots is een open, federatieve manier van organiseren die ik heb opgezet. Het centrum beslist over het *wat* met heldere, gerangschikte prioriteiten; de waardestromen bepalen het *hoe*, binnen guardrails die voor iedereen gelden. Ik help organisaties ermee aan de slag te gaan.
-      link_tekst: Naar YottaDots →
-      link: https://yottadots.github.io/yottadots.com/
-
-over:
-  eyebrow: Over mij
-  titel: Praktijk eerst, dan de theorie
-  foto: img/willem-peter-perquin.jpg
-  foto_tekst: Willem-Peter Perquin
+  eyebrow: Agile Transformation & Consulting
+  titel: Van strategie naar *aantoonbare waarde*.
+  ondertitel: Betere samenwerking. Duidelijke keuzes. Meer eigenaarschap.
   alineas:
-    - "Ik ben Willem-Peter Perquin. Ik werk al jaren met SAFe® in grote organisaties, als trainer, consultant en Release Train Engineer. In mijn trainingen draait het niet om het uit je hoofd leren van het framework, maar om de vraag: wat betekent dit morgen voor jouw team, jouw ART en jouw portfolio?"
-    - Deelnemers gaan naar huis met een certificaat, maar vooral met concrete afspraken over wat ze anders gaan doen.
-    - "Alle artikelen op deze site maak ik met behulp van AI. De ervaring, de voorbeelden en de standpunten zijn van mij, maar schrijven is niet mijn sterkste kant. AI helpt me de informatie te ordenen, vult bronnen aan en verbetert taal en zinsbouw. Ik gebruik het ook als controle, en om bewust te zoeken naar een ander geluid. Verschillende gedachten en meningen naast elkaar leggen maakt mijn eigen mening sterker, en het artikel beter. AI doet een deel van het werk; voor wat er staat, sta ik zelf."
-  feiten:
-    - titel: ASPC
-      tekst: Advanced SAFe® Practice Consultant
-    - titel: RTE
-      tekst: Praktijkervaring als Release Train Engineer
-    - titel: NL / EN
-      tekst: Trainingen in beide talen
+    - Organisaties worden niet beter door méér processen, maar door mensen, strategie en uitvoering met elkaar te verbinden.
+    - Ik help organisaties om complexe veranderingen praktisch en uitvoerbaar te maken. Ik breng structuur, verbeter de samenwerking en help teams en management om samen resultaat te boeken. Van teamontwikkeling tot de inrichting van waardestromen en organisatiebrede transformaties.
+  knop: Ontdek mijn expertise
+  knop_link: "/#expertise"
+  knop_tweede: Maak kennis met Willem-Peter
+  knop_tweede_link: /over-mij/
+  rollen:
+    - Release Train Engineer
+    - Agile Transformation Consultant
+    - Advanced SAFe® Practice Consultant (ASPC)
+
+secties:
+  - eyebrow: Herkenbaar?
+    titel: Agile werken is geen doel op zich
+    alineas:
+      - Veel organisaties hebben Agile werkwijzen ingevoerd, maar lopen nog steeds tegen dezelfde dingen aan. Teams werken hard, terwijl afhankelijkheden de voortgang belemmeren. Prioriteiten veranderen, besluiten kosten tijd en het verband tussen strategische doelen en het dagelijkse werk is niet altijd duidelijk.
+      - Mijn aanpak begint niet bij een framework, maar bij de vraag wat er daadwerkelijk beter moet.
+    punten_kop: "Ik help organisaties om:"
+    punten:
+      - Strategie te vertalen naar duidelijke prioriteiten en uitvoerbaar werk
+      - Samenwerking tussen teams, management en business te verbeteren
+      - Afhankelijkheden en belemmeringen zichtbaar en bespreekbaar te maken
+      - Eigenaarschap en besluiten op de juiste plek te beleggen
+      - Voortgang en gerealiseerde waarde inzichtelijk te maken
+    slot: Niet meer organiseren dan nodig, maar beter organiseren wat ertoe doet.
+
+expertise:
+  eyebrow: Mijn expertise
+  titel: Waarmee kan ik je helpen?
+  kaarten:
+    - kop: Agile Transformation & Consulting
+      titel: Van organisatiedoelen naar een werkbare inrichting
+      tekst: Ik ondersteun organisaties bij Agile transformaties, het ontwikkelen van waardestromen en het verbinden van strategie, portfolio en uitvoering.
+      link_tekst: Meer over consulting →
+      link: /consulting/
+    - kop: Release Train Engineering & Coaching
+      titel: Samenwerking en resultaat over teamgrenzen heen
+      tekst: Als RTE en Agile Coach help ik teams, Product Owners, Scrum Masters en management om goed samen te werken, afhankelijkheden te beheersen en steeds te verbeteren.
+      link_tekst: Meer over RTE & coaching →
+      link: /rte-coaching/
+    - kop: SAFe® Training & Development
+      titel: Leren vanuit de praktijk
+      tekst: Ik verzorg officiële SAFe®-trainingen en workshops, afgestemd op de uitdagingen en context van jullie organisatie.
+      link_tekst: Bekijk de trainingen →
+      link: /trainingen/
+
+ervaring:
+  eyebrow: Ervaring
+  titel: Voor wie ik heb gewerkt
+  tekst: "In de loop der jaren werkte ik onder andere voor:"
+  # De lijst zelf staat in organisaties.yml.
+  link_tekst: Meer over mijn achtergrond →
+  link: /over-mij/
 
 blog:
   eyebrow: Blog
   titel: Uit de praktijk
-  intro: Artikelen over SAFe®-rollen en verantwoordelijkheden, ook te volgen via LinkedIn.
+  intro: Artikelen over Agile, SAFe® en organisatieontwikkeling, ook te volgen via LinkedIn.
   # De artikelen die op de homepage staan (houd er drie aan). Nieuw artikel? Zet het bovenaan en haal de onderste weg.
   uitgelicht:
     - titel: "Eerst sparren, dan doen: dienend leiderschap is de kracht van een RTE"
@@ -121,30 +91,8 @@ blog:
       link: /blog/eerst-koffie-dan-advies
       afbeelding: img/blog/eerst-koffie-dan-advies.png
 
-faq:
-  eyebrow: Vragen
-  titel: Veelgestelde vragen
-  vragen:
-    - vraag: Zijn de trainingen officieel en krijg je een certificaat?
-      antwoord: Ja. Het zijn de officiële trainingen van Scaled Agile, Inc. Deelnemers krijgen het officiële cursusmateriaal, toegang tot SAFe® Studio en een examenpoging. Na het halen van het examen ontvang je de bijbehorende certificering.
-    - vraag: Hoeveel deelnemers kunnen er meedoen?
-      antwoord: Privé vanaf één deelnemer. In-house werk ik graag met groepen tot ongeveer 25 personen; voor grotere groepen zetten we een tweede trainer in.
-    - vraag: Kan de training online?
-      antwoord: Ja, alle trainingen kunnen live online worden gegeven, eventueel verdeeld over meer, kortere dagdelen.
-    - vraag: Wat kost een training?
-      antwoord: Dat hangt af van de training, het aantal deelnemers en de vorm. Je krijgt altijd een vaste prijs vooraf, inclusief materiaal en examen. [Vraag een voorstel aan.](#contact)
-    - vraag: Kun je ook helpen na de training?
-      antwoord: Zeker. Ik kan de eerste PI Planning faciliteren, jullie RTE en Product Managers coachen of meekijken waar het nog stokt. Zo landt wat er geleerd is direct in de praktijk.
-    - vraag: SAFe® loopt bij ons niet lekker. Kun je helpen?
-      antwoord: Vaak ligt het niet aan het framework, maar aan een implementatie die halverwege is blijven steken. Rollen lopen door elkaar, besluiten blijven liggen, en uiteindelijk krijgt SAFe® de schuld. Ik kijk mee, benoem wat er schuurt en help jullie het weer te laten lopen. Soms is een gerichte training daarbij de beste stap. [Laten we kennismaken.](#contact)
-
 contact:
-  eyebrow: Contact
   titel: Laten we kennismaken
-  intro: Vertel kort wat je zoekt. Ik reageer binnen twee werkdagen met een voorstel of een moment om te bellen.
-  email: perquin@bakspa.nl
-  linkedin: https://nl.linkedin.com/in/perquin
-  vormen:
-    - In-house
-    - Privé
-    - SAFe® consultancy
+  tekst: Zoek je een RTE, Agile Coach of consultant? Ik denk graag mee over wat er speelt en welke aanpak daarbij past.
+  knop: Neem contact op
+  knop_link: /contact/
