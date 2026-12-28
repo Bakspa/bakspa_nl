@@ -1,6 +1,6 @@
 # bakspa.nl
 
-Website van BakSpa: Agile Transformation & Consulting, Release Train Engineering en coaching, met SAFe®-trainingen als aanvulling.
+Website van BakSpa: Agile Transformation & Consulting, opdrachten als Release Train Engineer en Agile Coach, met SAFe®-trainingen als aanvulling.
 Gebouwd met [Docusaurus](https://docusaurus.io), net als YottaDots, en gepubliceerd op GitHub Pages.
 
 ## Teksten aanpassen
