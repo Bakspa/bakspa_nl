@@ -29,7 +29,7 @@ secties:
     alineas:
       - Mijn loopbaan begon in de techniek. Na mijn opleiding Werktuigbouwkunde studeerde ik Bedrijfskunde, met als specialisatie Management van Verandering. Die combinatie is nog altijd de basis van hoe ik werk.
       - Ik wil begrijpen hoe iets functioneert, waarom het niet werkt zoals bedoeld en wat nodig is om het te verbeteren. Daarbij kijk ik naar de techniek en het proces, en net zo goed naar de mensen en de organisatie eromheen.
-      - In de loop der jaren verschoof mijn werk van technische projecten en projectmanagement naar Agile coaching, Release Train Engineering en organisatieontwikkeling. Wat gebleven is, is mijn nieuwsgierigheid naar hoe dingen slimmer, eenvoudiger en effectiever kunnen.
+      - In de loop der jaren verschoof mijn werk van technische projecten en projectmanagement naar Agile coaching, de rol van Release Train Engineer en organisatieontwikkeling. Wat gebleven is, is mijn nieuwsgierigheid naar hoe dingen slimmer, eenvoudiger en effectiever kunnen.
   - id: ervaring
     eyebrow: Mijn ervaring
     titel: Voor wie ik heb gewerkt
@@ -52,7 +52,7 @@ secties:
     punten_kop: "Ik ondersteun organisaties bij:"
     punten:
       - "[Agile transformaties en waardestroomontwikkeling](/consulting/)"
-      - "[Release Train Engineering en Agile coaching](/rte-coaching/)"
+      - "[De rol van Release Train Engineer en Agile coaching](/rte-coaching/)"
       - "[Het verbinden van strategie, portfolio en uitvoering](/consulting/)"
       - Het verbeteren van samenwerking, eigenaarschap en besluitvorming
       - "[Praktijkgerichte SAFe®-trainingen en workshops](/trainingen/)"
