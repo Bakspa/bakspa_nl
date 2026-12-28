@@ -115,7 +115,7 @@ const config = {
     navbar: {
       logo: {
         alt: 'BakSpa',
-        src: 'img/logo/bakspa-logo-light.png',
+        src: 'img/logo/bakspa-logo.svg',
         height: 40,
       },
       // Links naast het logo, rechts de contactknop.

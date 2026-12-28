@@ -84,7 +84,8 @@ npm run build    # bouwt de site in de map build/
 | `blog/` | Blogartikelen |
 | `examen/` | Vragen en teksten van het oefenexamen |
 | `src/plugins/examenPlugin.js`, `src/components/examen/` | Werking van het oefenexamen |
-| `static/img/` | Logo, foto, blogillustraties, preview-afbeelding |
+| `static/img/logo/` | Logo als svg: zonder onderregel (menu), met onderregel, en met onderregel op wit |
+| `static/img/` | Foto, favicon, blogillustraties, preview-afbeelding |
 | `illustraties/` | Bronbestanden (HTML) van de blogillustraties |
 | `src/pages/` | Opbouw van de pagina's (lezen `inhoud/`) |
 | `src/components/`, `src/theme/` | Bouwstenen en aanpassingen aan Docusaurus |
