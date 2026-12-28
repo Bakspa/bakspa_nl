@@ -26,7 +26,7 @@ SAFe® beschrijft per rol wat er van je verwacht wordt, maar publiceert geen RAC
 - **Release Train Engineer (RTE)** is de servant leader en *chief coach* van de ART. Waar PM over het *wat* gaat, gaat de RTE over *hoe de waarde door het systeem stroomt*: de ART-events faciliteren, risico's en afhankelijkheden zichtbaar maken en obstakels op ART-niveau wegnemen.
 - **Scrum Master/Team Coach (SM/TC)** doet dat voor het team. De basis is PI Planning faciliteren en de iteraties ondersteunen. Een ervaren SM werkt daarnaast aan flow, aan een high-performing team en aan de prestaties van de hele ART.
 - **Het team** plant zelf, committeert zich zelf aan zijn PI-doelen en is zelf verantwoordelijk voor het integreren en opleveren van werkende software. Een tabel met alleen "de rollen" vergeet vaak dat de A hier meestal bij het team ligt.
-- **Business Owners (BO)** zijn de belangrijkste stakeholders van de ART. Ze presenteren de business context, kennen business value toe aan de PI-doelen, worden eigenaar van risico's en helpen obstakels oplossen die boven de trein uitgaan. Ook na PI Planning blijven ze betrokken, bijvoorbeeld bij demo's en bij de keuze wanneer er gereleased wordt.
+- **Business Owners (BO)** zijn de belangrijkste stakeholders van de ART. Ze presenteren de business context, kennen business value toe aan de PI-doelen, worden eigenaar van risico's en helpen obstakels oplossen die boven de ART uitgaan. Ook na PI Planning blijven ze betrokken, bijvoorbeeld bij demo's en bij de keuze wanneer er gereleased wordt.
 
 </div>
 
@@ -77,7 +77,7 @@ Een paar keuzes die ik bewust heb gemaakt:
 
 - **Management review** aan het eind van dag één: de RTE faciliteert en houdt de juiste mensen bij elkaar, Business Owners denken mee en beslissen mee. De A voor de scope leg ik bij PM, omdat PM eigenaar is van de ART-backlog. Het plan zelf blijft van de teams; management past alleen de input aan, zoals scope, backlog of teamindeling.
 - **Risico's ROAM'en:** de RTE faciliteert, maar wijst geen eigenaren aan. Business Owners doen actief mee en nemen zelf risico's in eigendom. Daarom staan zij op R.
-- **Obstakels op ART-niveau:** wat buiten de bevoegdheid van de trein valt, lossen Business Owners mee op. De RTE kaart het aan en escaleert.
+- **Obstakels op ART-niveau:** wat buiten de bevoegdheid van de ART valt, lossen Business Owners mee op. De RTE kaart het aan en escaleert.
 - **PO Sync:** de trainingen laten de RTE óf PM faciliteren. Ik leg de A bij PM, omdat het over scope en prioriteit gaat.
 - **Releasemoment:** PM en PO's bepalen samen wanneer er gereleased wordt; Business Owners helpen mee de juiste timing te kiezen.
 
